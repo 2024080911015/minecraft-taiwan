@@ -1,0 +1,6917 @@
+fill 192 20 313 239 260 360 air
+fill 192 20 313 239 54 360 stone
+fill 192 55 313 239 55 360 sand
+fill 192 56 313 239 62 360 water
+fill 192 20 360 192 89 360 stone
+fill 192 90 360 192 91 360 dirt
+setblock 192 92 360 stone
+fill 193 20 360 193 91 360 stone
+fill 193 92 360 193 93 360 dirt
+setblock 193 94 360 stone
+fill 194 20 360 194 93 360 stone
+fill 194 94 360 194 95 360 dirt
+setblock 194 96 360 stone
+fill 195 20 360 195 95 360 stone
+fill 195 96 360 195 97 360 dirt
+setblock 195 98 360 stone
+fill 196 20 360 196 97 360 stone
+fill 196 98 360 196 99 360 dirt
+setblock 196 100 360 stone
+fill 197 20 360 197 100 360 stone
+fill 197 101 360 197 102 360 dirt
+setblock 197 103 360 stone
+fill 198 20 360 198 102 360 stone
+fill 198 103 360 198 104 360 dirt
+setblock 198 105 360 stone
+fill 199 20 360 199 105 360 stone
+fill 199 106 360 199 107 360 dirt
+setblock 199 108 360 snow
+fill 200 20 360 200 107 360 stone
+fill 200 108 360 200 109 360 dirt
+setblock 200 110 360 snow
+fill 201 20 360 201 108 360 stone
+fill 201 109 360 201 110 360 dirt
+setblock 201 111 360 snow
+fill 202 20 360 202 109 360 stone
+fill 202 110 360 202 111 360 dirt
+setblock 202 112 360 snow
+fill 203 20 360 203 110 360 stone
+fill 203 111 360 203 112 360 dirt
+setblock 203 113 360 snow
+fill 204 20 360 204 111 360 stone
+fill 204 112 360 204 113 360 dirt
+setblock 204 114 360 snow
+fill 205 20 360 205 112 360 stone
+fill 205 113 360 205 114 360 dirt
+setblock 205 115 360 snow
+fill 206 20 360 206 114 360 stone
+fill 206 115 360 206 116 360 dirt
+setblock 206 117 360 snow
+fill 207 20 360 207 115 360 stone
+fill 207 116 360 207 117 360 dirt
+setblock 207 118 360 snow
+fill 208 20 360 208 115 360 stone
+fill 208 116 360 208 117 360 dirt
+setblock 208 118 360 snow
+fill 209 20 360 209 115 360 stone
+fill 209 116 360 209 117 360 dirt
+setblock 209 118 360 snow
+fill 210 20 360 210 115 360 stone
+fill 210 116 360 210 117 360 dirt
+setblock 210 118 360 snow
+fill 211 20 360 211 115 360 stone
+fill 211 116 360 211 117 360 dirt
+setblock 211 118 360 snow
+fill 212 20 360 212 115 360 stone
+fill 212 116 360 212 117 360 dirt
+setblock 212 118 360 snow
+fill 213 20 360 213 115 360 stone
+fill 213 116 360 213 117 360 dirt
+setblock 213 118 360 snow
+fill 214 20 360 214 115 360 stone
+fill 214 116 360 214 117 360 dirt
+setblock 214 118 360 snow
+fill 215 20 360 215 115 360 stone
+fill 215 116 360 215 117 360 dirt
+setblock 215 118 360 snow
+fill 216 20 360 216 115 360 stone
+fill 216 116 360 216 117 360 dirt
+setblock 216 118 360 snow
+fill 217 20 360 217 112 360 stone
+fill 217 113 360 217 114 360 dirt
+setblock 217 115 360 snow
+fill 218 20 360 218 109 360 stone
+fill 218 110 360 218 111 360 dirt
+setblock 218 112 360 snow
+fill 219 20 360 219 105 360 stone
+fill 219 106 360 219 107 360 dirt
+setblock 219 108 360 snow
+fill 220 20 360 220 102 360 stone
+fill 220 103 360 220 104 360 dirt
+setblock 220 105 360 stone
+fill 221 20 360 221 100 360 stone
+fill 221 101 360 221 102 360 dirt
+setblock 221 103 360 stone
+fill 222 20 360 222 99 360 stone
+fill 222 100 360 222 101 360 dirt
+setblock 222 102 360 stone
+fill 223 20 360 223 98 360 stone
+fill 223 99 360 223 100 360 dirt
+setblock 223 101 360 stone
+fill 224 20 360 224 97 360 stone
+fill 224 98 360 224 99 360 dirt
+setblock 224 100 360 stone
+fill 225 20 360 225 97 360 stone
+fill 225 98 360 225 99 360 dirt
+setblock 225 100 360 stone
+fill 226 20 360 226 97 360 stone
+fill 226 98 360 226 99 360 dirt
+setblock 226 100 360 stone
+fill 227 20 360 227 97 360 stone
+fill 227 98 360 227 99 360 dirt
+setblock 227 100 360 stone
+fill 228 20 360 228 97 360 stone
+fill 228 98 360 228 99 360 dirt
+setblock 228 100 360 stone
+fill 229 20 360 229 97 360 stone
+fill 229 98 360 229 99 360 dirt
+setblock 229 100 360 stone
+fill 230 20 360 230 97 360 stone
+fill 230 98 360 230 99 360 dirt
+setblock 230 100 360 stone
+fill 231 20 360 231 98 360 stone
+fill 231 99 360 231 100 360 dirt
+setblock 231 101 360 stone
+fill 232 20 360 232 99 360 stone
+fill 232 100 360 232 101 360 dirt
+setblock 232 102 360 stone
+fill 233 20 360 233 101 360 stone
+fill 233 102 360 233 103 360 dirt
+setblock 233 104 360 stone
+fill 234 20 360 234 104 360 stone
+fill 234 105 360 234 106 360 dirt
+setblock 234 107 360 stone
+fill 235 20 360 235 108 360 stone
+fill 235 109 360 235 110 360 dirt
+setblock 235 111 360 snow
+fill 236 20 360 236 111 360 stone
+fill 236 112 360 236 113 360 dirt
+setblock 236 114 360 snow
+fill 237 20 360 237 115 360 stone
+fill 237 116 360 237 117 360 dirt
+setblock 237 118 360 snow
+fill 238 20 360 238 115 360 stone
+fill 238 116 360 238 117 360 dirt
+setblock 238 118 360 snow
+fill 239 20 360 239 115 360 stone
+fill 239 116 360 239 117 360 dirt
+setblock 239 118 360 snow
+fill 192 20 359 192 91 359 stone
+fill 192 92 359 192 93 359 dirt
+setblock 192 94 359 stone
+fill 193 20 359 193 93 359 stone
+fill 193 94 359 193 95 359 dirt
+setblock 193 96 359 stone
+fill 194 20 359 194 95 359 stone
+fill 194 96 359 194 97 359 dirt
+setblock 194 98 359 stone
+fill 195 20 359 195 97 359 stone
+fill 195 98 359 195 99 359 dirt
+setblock 195 100 359 stone
+fill 196 20 359 196 100 359 stone
+fill 196 101 359 196 102 359 dirt
+setblock 196 103 359 stone
+fill 197 20 359 197 103 359 stone
+fill 197 104 359 197 105 359 dirt
+setblock 197 106 359 stone
+fill 198 20 359 198 106 359 stone
+fill 198 107 359 198 108 359 dirt
+setblock 198 109 359 snow
+fill 199 20 359 199 109 359 stone
+fill 199 110 359 199 111 359 dirt
+setblock 199 112 359 snow
+fill 200 20 359 200 111 359 stone
+fill 200 112 359 200 113 359 dirt
+setblock 200 114 359 snow
+fill 201 20 359 201 112 359 stone
+fill 201 113 359 201 114 359 dirt
+setblock 201 115 359 snow
+fill 202 20 359 202 113 359 stone
+fill 202 114 359 202 115 359 dirt
+setblock 202 116 359 snow
+fill 203 20 359 203 113 359 stone
+fill 203 114 359 203 115 359 dirt
+setblock 203 116 359 snow
+fill 204 20 359 204 114 359 stone
+fill 204 115 359 204 116 359 dirt
+setblock 204 117 359 snow
+fill 205 20 359 205 115 359 stone
+fill 205 116 359 205 117 359 dirt
+setblock 205 118 359 snow
+fill 206 20 359 206 115 359 stone
+fill 206 116 359 206 117 359 dirt
+setblock 206 118 359 snow
+fill 207 20 359 207 115 359 stone
+fill 207 116 359 207 117 359 dirt
+setblock 207 118 359 snow
+fill 208 20 359 208 115 359 stone
+fill 208 116 359 208 117 359 dirt
+setblock 208 118 359 snow
+fill 209 20 359 209 115 359 stone
+fill 209 116 359 209 117 359 dirt
+setblock 209 118 359 snow
+fill 210 20 359 210 115 359 stone
+fill 210 116 359 210 117 359 dirt
+setblock 210 118 359 snow
+fill 211 20 359 211 115 359 stone
+fill 211 116 359 211 117 359 dirt
+setblock 211 118 359 snow
+fill 212 20 359 212 115 359 stone
+fill 212 116 359 212 117 359 dirt
+setblock 212 118 359 snow
+fill 213 20 359 213 115 359 stone
+fill 213 116 359 213 117 359 dirt
+setblock 213 118 359 snow
+fill 214 20 359 214 115 359 stone
+fill 214 116 359 214 117 359 dirt
+setblock 214 118 359 snow
+fill 215 20 359 215 115 359 stone
+fill 215 116 359 215 117 359 dirt
+setblock 215 118 359 snow
+fill 216 20 359 216 112 359 stone
+fill 216 113 359 216 114 359 dirt
+setblock 216 115 359 snow
+fill 217 20 359 217 110 359 stone
+fill 217 111 359 217 112 359 dirt
+setblock 217 113 359 snow
+fill 218 20 359 218 106 359 stone
+fill 218 107 359 218 108 359 dirt
+setblock 218 109 359 snow
+fill 219 20 359 219 103 359 stone
+fill 219 104 359 219 105 359 dirt
+setblock 219 106 359 stone
+fill 220 20 359 220 101 359 stone
+fill 220 102 359 220 103 359 dirt
+setblock 220 104 359 stone
+fill 221 20 359 221 99 359 stone
+fill 221 100 359 221 101 359 dirt
+setblock 221 102 359 stone
+fill 222 20 359 222 97 359 stone
+fill 222 98 359 222 99 359 dirt
+setblock 222 100 359 stone
+fill 223 20 359 223 97 359 stone
+fill 223 98 359 223 99 359 dirt
+setblock 223 100 359 stone
+fill 224 20 359 224 96 359 stone
+fill 224 97 359 224 98 359 dirt
+setblock 224 99 359 stone
+fill 225 20 359 225 97 359 stone
+fill 225 98 359 225 99 359 dirt
+setblock 225 100 359 stone
+fill 226 20 359 226 97 359 stone
+fill 226 98 359 226 99 359 dirt
+setblock 226 100 359 stone
+fill 227 20 359 227 97 359 stone
+fill 227 98 359 227 99 359 dirt
+setblock 227 100 359 stone
+fill 228 20 359 228 98 359 stone
+fill 228 99 359 228 100 359 dirt
+setblock 228 101 359 stone
+fill 229 20 359 229 99 359 stone
+fill 229 100 359 229 101 359 dirt
+setblock 229 102 359 stone
+fill 230 20 359 230 99 359 stone
+fill 230 100 359 230 101 359 dirt
+setblock 230 102 359 stone
+fill 231 20 359 231 100 359 stone
+fill 231 101 359 231 102 359 dirt
+setblock 231 103 359 stone
+fill 232 20 359 232 101 359 stone
+fill 232 102 359 232 103 359 dirt
+setblock 232 104 359 stone
+fill 233 20 359 233 103 359 stone
+fill 233 104 359 233 105 359 dirt
+setblock 233 106 359 stone
+fill 234 20 359 234 106 359 stone
+fill 234 107 359 234 108 359 dirt
+setblock 234 109 359 snow
+fill 235 20 359 235 110 359 stone
+fill 235 111 359 235 112 359 dirt
+setblock 235 113 359 snow
+fill 236 20 359 236 113 359 stone
+fill 236 114 359 236 115 359 dirt
+setblock 236 116 359 snow
+fill 237 20 359 237 115 359 stone
+fill 237 116 359 237 117 359 dirt
+setblock 237 118 359 snow
+fill 238 20 359 238 115 359 stone
+fill 238 116 359 238 117 359 dirt
+setblock 238 118 359 snow
+fill 239 20 359 239 115 359 stone
+fill 239 116 359 239 117 359 dirt
+setblock 239 118 359 snow
+fill 192 20 358 192 94 358 stone
+fill 192 95 358 192 96 358 dirt
+setblock 192 97 358 stone
+fill 193 20 358 193 96 358 stone
+fill 193 97 358 193 98 358 dirt
+setblock 193 99 358 stone
+fill 194 20 358 194 98 358 stone
+fill 194 99 358 194 100 358 dirt
+setblock 194 101 358 stone
+fill 195 20 358 195 101 358 stone
+fill 195 102 358 195 103 358 dirt
+setblock 195 104 358 stone
+fill 196 20 358 196 103 358 stone
+fill 196 104 358 196 105 358 dirt
+setblock 196 106 358 stone
+fill 197 20 358 197 106 358 stone
+fill 197 107 358 197 108 358 dirt
+setblock 197 109 358 snow
+fill 198 20 358 198 109 358 stone
+fill 198 110 358 198 111 358 dirt
+setblock 198 112 358 snow
+fill 199 20 358 199 111 358 stone
+fill 199 112 358 199 113 358 dirt
+setblock 199 114 358 snow
+fill 200 20 358 200 113 358 stone
+fill 200 114 358 200 115 358 dirt
+setblock 200 116 358 snow
+fill 201 20 358 201 115 358 stone
+fill 201 116 358 201 117 358 dirt
+setblock 201 118 358 snow
+fill 202 20 358 202 115 358 stone
+fill 202 116 358 202 117 358 dirt
+setblock 202 118 358 snow
+fill 203 20 358 203 115 358 stone
+fill 203 116 358 203 117 358 dirt
+setblock 203 118 358 snow
+fill 204 20 358 204 115 358 stone
+fill 204 116 358 204 117 358 dirt
+setblock 204 118 358 snow
+fill 205 20 358 205 115 358 stone
+fill 205 116 358 205 117 358 dirt
+setblock 205 118 358 snow
+fill 206 20 358 206 115 358 stone
+fill 206 116 358 206 117 358 dirt
+setblock 206 118 358 snow
+fill 207 20 358 207 115 358 stone
+fill 207 116 358 207 117 358 dirt
+setblock 207 118 358 snow
+fill 208 20 358 208 115 358 stone
+fill 208 116 358 208 117 358 dirt
+setblock 208 118 358 snow
+fill 209 20 358 209 115 358 stone
+fill 209 116 358 209 117 358 dirt
+setblock 209 118 358 snow
+fill 210 20 358 210 115 358 stone
+fill 210 116 358 210 117 358 dirt
+setblock 210 118 358 snow
+fill 211 20 358 211 115 358 stone
+fill 211 116 358 211 117 358 dirt
+setblock 211 118 358 snow
+fill 212 20 358 212 115 358 stone
+fill 212 116 358 212 117 358 dirt
+setblock 212 118 358 snow
+fill 213 20 358 213 115 358 stone
+fill 213 116 358 213 117 358 dirt
+setblock 213 118 358 snow
+fill 214 20 358 214 114 358 stone
+fill 214 115 358 214 116 358 dirt
+setblock 214 117 358 snow
+fill 215 20 358 215 112 358 stone
+fill 215 113 358 215 114 358 dirt
+setblock 215 115 358 snow
+fill 216 20 358 216 110 358 stone
+fill 216 111 358 216 112 358 dirt
+setblock 216 113 358 snow
+fill 217 20 358 217 107 358 stone
+fill 217 108 358 217 109 358 dirt
+setblock 217 110 358 snow
+fill 218 20 358 218 104 358 stone
+fill 218 105 358 218 106 358 dirt
+setblock 218 107 358 stone
+fill 219 20 358 219 101 358 stone
+fill 219 102 358 219 103 358 dirt
+setblock 219 104 358 stone
+fill 220 20 358 220 99 358 stone
+fill 220 100 358 220 101 358 dirt
+setblock 220 102 358 stone
+fill 221 20 358 221 97 358 stone
+fill 221 98 358 221 99 358 dirt
+setblock 221 100 358 stone
+fill 222 20 358 222 96 358 stone
+fill 222 97 358 222 98 358 dirt
+setblock 222 99 358 stone
+fill 223 20 358 223 96 358 stone
+fill 223 97 358 223 98 358 dirt
+setblock 223 99 358 stone
+fill 224 20 358 224 96 358 stone
+fill 224 97 358 224 98 358 dirt
+setblock 224 99 358 stone
+fill 225 20 358 225 96 358 stone
+fill 225 97 358 225 98 358 dirt
+setblock 225 99 358 stone
+fill 226 20 358 226 97 358 stone
+fill 226 98 358 226 99 358 dirt
+setblock 226 100 358 stone
+fill 227 20 358 227 98 358 stone
+fill 227 99 358 227 100 358 dirt
+setblock 227 101 358 stone
+fill 228 20 358 228 99 358 stone
+fill 228 100 358 228 101 358 dirt
+setblock 228 102 358 stone
+fill 229 20 358 229 100 358 stone
+fill 229 101 358 229 102 358 dirt
+setblock 229 103 358 stone
+fill 230 20 358 230 101 358 stone
+fill 230 102 358 230 103 358 dirt
+setblock 230 104 358 stone
+fill 231 20 358 231 101 358 stone
+fill 231 102 358 231 103 358 dirt
+setblock 231 104 358 stone
+fill 232 20 358 232 103 358 stone
+fill 232 104 358 232 105 358 dirt
+setblock 232 106 358 stone
+fill 233 20 358 233 105 358 stone
+fill 233 106 358 233 107 358 dirt
+setblock 233 108 358 snow
+fill 234 20 358 234 108 358 stone
+fill 234 109 358 234 110 358 dirt
+setblock 234 111 358 snow
+fill 235 20 358 235 111 358 stone
+fill 235 112 358 235 113 358 dirt
+setblock 235 114 358 snow
+fill 236 20 358 236 114 358 stone
+fill 236 115 358 236 116 358 dirt
+setblock 236 117 358 snow
+fill 237 20 358 237 115 358 stone
+fill 237 116 358 237 117 358 dirt
+setblock 237 118 358 snow
+fill 238 20 358 238 115 358 stone
+fill 238 116 358 238 117 358 dirt
+setblock 238 118 358 snow
+fill 239 20 358 239 115 358 stone
+fill 239 116 358 239 117 358 dirt
+setblock 239 118 358 snow
+fill 192 20 357 192 97 357 stone
+fill 192 98 357 192 99 357 dirt
+setblock 192 100 357 stone
+fill 193 20 357 193 99 357 stone
+fill 193 100 357 193 101 357 dirt
+setblock 193 102 357 stone
+fill 194 20 357 194 101 357 stone
+fill 194 102 357 194 103 357 dirt
+setblock 194 104 357 stone
+fill 195 20 357 195 103 357 stone
+fill 195 104 357 195 105 357 dirt
+setblock 195 106 357 stone
+fill 196 20 357 196 106 357 stone
+fill 196 107 357 196 108 357 dirt
+setblock 196 109 357 snow
+fill 197 20 357 197 108 357 stone
+fill 197 109 357 197 110 357 dirt
+setblock 197 111 357 snow
+fill 198 20 357 198 111 357 stone
+fill 198 112 357 198 113 357 dirt
+setblock 198 114 357 snow
+fill 199 20 357 199 114 357 stone
+fill 199 115 357 199 116 357 dirt
+setblock 199 117 357 snow
+fill 200 20 357 200 115 357 stone
+fill 200 116 357 200 117 357 dirt
+setblock 200 118 357 snow
+fill 201 20 357 201 115 357 stone
+fill 201 116 357 201 117 357 dirt
+setblock 201 118 357 snow
+fill 202 20 357 202 115 357 stone
+fill 202 116 357 202 117 357 dirt
+setblock 202 118 357 snow
+fill 203 20 357 203 115 357 stone
+fill 203 116 357 203 117 357 dirt
+setblock 203 118 357 snow
+fill 204 20 357 204 115 357 stone
+fill 204 116 357 204 117 357 dirt
+setblock 204 118 357 snow
+fill 205 20 357 205 115 357 stone
+fill 205 116 357 205 117 357 dirt
+setblock 205 118 357 snow
+fill 206 20 357 206 115 357 stone
+fill 206 116 357 206 117 357 dirt
+setblock 206 118 357 snow
+fill 207 20 357 207 115 357 stone
+fill 207 116 357 207 117 357 dirt
+setblock 207 118 357 snow
+fill 208 20 357 208 115 357 stone
+fill 208 116 357 208 117 357 dirt
+setblock 208 118 357 snow
+fill 209 20 357 209 115 357 stone
+fill 209 116 357 209 117 357 dirt
+setblock 209 118 357 snow
+fill 210 20 357 210 115 357 stone
+fill 210 116 357 210 117 357 dirt
+setblock 210 118 357 snow
+fill 211 20 357 211 115 357 stone
+fill 211 116 357 211 117 357 dirt
+setblock 211 118 357 snow
+fill 212 20 357 212 115 357 stone
+fill 212 116 357 212 117 357 dirt
+setblock 212 118 357 snow
+fill 213 20 357 213 113 357 stone
+fill 213 114 357 213 115 357 dirt
+setblock 213 116 357 snow
+fill 214 20 357 214 111 357 stone
+fill 214 112 357 214 113 357 dirt
+setblock 214 114 357 snow
+fill 215 20 357 215 109 357 stone
+fill 215 110 357 215 111 357 dirt
+setblock 215 112 357 snow
+fill 216 20 357 216 107 357 stone
+fill 216 108 357 216 109 357 dirt
+setblock 216 110 357 snow
+fill 217 20 357 217 104 357 stone
+fill 217 105 357 217 106 357 dirt
+setblock 217 107 357 stone
+fill 218 20 357 218 102 357 stone
+fill 218 103 357 218 104 357 dirt
+setblock 218 105 357 stone
+fill 219 20 357 219 100 357 stone
+fill 219 101 357 219 102 357 dirt
+setblock 219 103 357 stone
+fill 220 20 357 220 97 357 stone
+fill 220 98 357 220 99 357 dirt
+setblock 220 100 357 stone
+fill 221 20 357 221 96 357 stone
+fill 221 97 357 221 98 357 dirt
+setblock 221 99 357 stone
+fill 222 20 357 222 95 357 stone
+fill 222 96 357 222 97 357 dirt
+setblock 222 98 357 stone
+fill 223 20 357 223 95 357 stone
+fill 223 96 357 223 97 357 dirt
+setblock 223 98 357 stone
+fill 224 20 357 224 95 357 stone
+fill 224 96 357 224 97 357 dirt
+setblock 224 98 357 stone
+fill 225 20 357 225 96 357 stone
+fill 225 97 357 225 98 357 dirt
+setblock 225 99 357 stone
+fill 226 20 357 226 97 357 stone
+fill 226 98 357 226 99 357 dirt
+setblock 226 100 357 stone
+fill 227 20 357 227 98 357 stone
+fill 227 99 357 227 100 357 dirt
+setblock 227 101 357 stone
+fill 228 20 357 228 99 357 stone
+fill 228 100 357 228 101 357 dirt
+setblock 228 102 357 stone
+fill 229 20 357 229 101 357 stone
+fill 229 102 357 229 103 357 dirt
+setblock 229 104 357 stone
+fill 230 20 357 230 101 357 stone
+fill 230 102 357 230 103 357 dirt
+setblock 230 104 357 stone
+fill 231 20 357 231 102 357 stone
+fill 231 103 357 231 104 357 dirt
+setblock 231 105 357 stone
+fill 232 20 357 232 104 357 stone
+fill 232 105 357 232 106 357 dirt
+setblock 232 107 357 stone
+fill 233 20 357 233 106 357 stone
+fill 233 107 357 233 108 357 dirt
+setblock 233 109 357 snow
+fill 234 20 357 234 108 357 stone
+fill 234 109 357 234 110 357 dirt
+setblock 234 111 357 snow
+fill 235 20 357 235 111 357 stone
+fill 235 112 357 235 113 357 dirt
+setblock 235 114 357 snow
+fill 236 20 357 236 115 357 stone
+fill 236 116 357 236 117 357 dirt
+setblock 236 118 357 snow
+fill 237 20 357 237 115 357 stone
+fill 237 116 357 237 117 357 dirt
+setblock 237 118 357 snow
+fill 238 20 357 238 115 357 stone
+fill 238 116 357 238 117 357 dirt
+setblock 238 118 357 snow
+fill 239 20 357 239 115 357 stone
+fill 239 116 357 239 117 357 dirt
+setblock 239 118 357 snow
+fill 192 20 356 192 99 356 stone
+fill 192 100 356 192 101 356 dirt
+setblock 192 102 356 stone
+fill 193 20 356 193 101 356 stone
+fill 193 102 356 193 103 356 dirt
+setblock 193 104 356 stone
+fill 194 20 356 194 104 356 stone
+fill 194 105 356 194 106 356 dirt
+setblock 194 107 356 stone
+fill 195 20 356 195 106 356 stone
+fill 195 107 356 195 108 356 dirt
+setblock 195 109 356 snow
+fill 196 20 356 196 108 356 stone
+fill 196 109 356 196 110 356 dirt
+setblock 196 111 356 snow
+fill 197 20 356 197 111 356 stone
+fill 197 112 356 197 113 356 dirt
+setblock 197 114 356 snow
+fill 198 20 356 198 113 356 stone
+fill 198 114 356 198 115 356 dirt
+setblock 198 116 356 snow
+fill 199 20 356 199 115 356 stone
+fill 199 116 356 199 117 356 dirt
+setblock 199 118 356 snow
+fill 200 20 356 200 115 356 stone
+fill 200 116 356 200 117 356 dirt
+setblock 200 118 356 snow
+fill 201 20 356 201 115 356 stone
+fill 201 116 356 201 117 356 dirt
+setblock 201 118 356 snow
+fill 202 20 356 202 115 356 stone
+fill 202 116 356 202 117 356 dirt
+setblock 202 118 356 snow
+fill 203 20 356 203 115 356 stone
+fill 203 116 356 203 117 356 dirt
+setblock 203 118 356 snow
+fill 204 20 356 204 115 356 stone
+fill 204 116 356 204 117 356 dirt
+setblock 204 118 356 snow
+fill 205 20 356 205 115 356 stone
+fill 205 116 356 205 117 356 dirt
+setblock 205 118 356 snow
+fill 206 20 356 206 115 356 stone
+fill 206 116 356 206 117 356 dirt
+setblock 206 118 356 snow
+fill 207 20 356 207 115 356 stone
+fill 207 116 356 207 117 356 dirt
+setblock 207 118 356 snow
+fill 208 20 356 208 115 356 stone
+fill 208 116 356 208 117 356 dirt
+setblock 208 118 356 snow
+fill 209 20 356 209 115 356 stone
+fill 209 116 356 209 117 356 dirt
+setblock 209 118 356 snow
+fill 210 20 356 210 115 356 stone
+fill 210 116 356 210 117 356 dirt
+setblock 210 118 356 snow
+fill 211 20 356 211 115 356 stone
+fill 211 116 356 211 117 356 dirt
+setblock 211 118 356 snow
+fill 212 20 356 212 112 356 stone
+fill 212 113 356 212 114 356 dirt
+setblock 212 115 356 snow
+fill 213 20 356 213 110 356 stone
+fill 213 111 356 213 112 356 dirt
+setblock 213 113 356 snow
+fill 214 20 356 214 108 356 stone
+fill 214 109 356 214 110 356 dirt
+setblock 214 111 356 snow
+fill 215 20 356 215 106 356 stone
+fill 215 107 356 215 108 356 dirt
+setblock 215 109 356 snow
+fill 216 20 356 216 104 356 stone
+fill 216 105 356 216 106 356 dirt
+setblock 216 107 356 stone
+fill 217 20 356 217 101 356 stone
+fill 217 102 356 217 103 356 dirt
+setblock 217 104 356 stone
+fill 218 20 356 218 99 356 stone
+fill 218 100 356 218 101 356 dirt
+setblock 218 102 356 stone
+fill 219 20 356 219 97 356 stone
+fill 219 98 356 219 99 356 dirt
+setblock 219 100 356 stone
+fill 220 20 356 220 96 356 stone
+fill 220 97 356 220 98 356 dirt
+setblock 220 99 356 stone
+fill 221 20 356 221 94 356 stone
+fill 221 95 356 221 96 356 dirt
+setblock 221 97 356 stone
+fill 222 20 356 222 94 356 stone
+fill 222 95 356 222 96 356 dirt
+setblock 222 97 356 stone
+fill 223 20 356 223 94 356 stone
+fill 223 95 356 223 96 356 dirt
+setblock 223 97 356 stone
+fill 224 20 356 224 94 356 stone
+fill 224 95 356 224 96 356 dirt
+setblock 224 97 356 stone
+fill 225 20 356 225 95 356 stone
+fill 225 96 356 225 97 356 dirt
+setblock 225 98 356 stone
+fill 226 20 356 226 97 356 stone
+fill 226 98 356 226 99 356 dirt
+setblock 226 100 356 stone
+fill 227 20 356 227 98 356 stone
+fill 227 99 356 227 100 356 dirt
+setblock 227 101 356 stone
+fill 228 20 356 228 99 356 stone
+fill 228 100 356 228 101 356 dirt
+setblock 228 102 356 stone
+fill 229 20 356 229 101 356 stone
+fill 229 102 356 229 103 356 dirt
+setblock 229 104 356 stone
+fill 230 20 356 230 101 356 stone
+fill 230 102 356 230 103 356 dirt
+setblock 230 104 356 stone
+fill 231 20 356 231 103 356 stone
+fill 231 104 356 231 105 356 dirt
+setblock 231 106 356 stone
+fill 232 20 356 232 104 356 stone
+fill 232 105 356 232 106 356 dirt
+setblock 232 107 356 stone
+fill 233 20 356 233 106 356 stone
+fill 233 107 356 233 108 356 dirt
+setblock 233 109 356 snow
+fill 234 20 356 234 109 356 stone
+fill 234 110 356 234 111 356 dirt
+setblock 234 112 356 snow
+fill 235 20 356 235 112 356 stone
+fill 235 113 356 235 114 356 dirt
+setblock 235 115 356 snow
+fill 236 20 356 236 115 356 stone
+fill 236 116 356 236 117 356 dirt
+setblock 236 118 356 snow
+fill 237 20 356 237 115 356 stone
+fill 237 116 356 237 117 356 dirt
+setblock 237 118 356 snow
+fill 238 20 356 238 115 356 stone
+fill 238 116 356 238 117 356 dirt
+setblock 238 118 356 snow
+fill 239 20 356 239 115 356 stone
+fill 239 116 356 239 117 356 dirt
+setblock 239 118 356 snow
+fill 192 20 355 192 101 355 stone
+fill 192 102 355 192 103 355 dirt
+setblock 192 104 355 stone
+fill 193 20 355 193 104 355 stone
+fill 193 105 355 193 106 355 dirt
+setblock 193 107 355 stone
+fill 194 20 355 194 106 355 stone
+fill 194 107 355 194 108 355 dirt
+setblock 194 109 355 snow
+fill 195 20 355 195 108 355 stone
+fill 195 109 355 195 110 355 dirt
+setblock 195 111 355 snow
+fill 196 20 355 196 110 355 stone
+fill 196 111 355 196 112 355 dirt
+setblock 196 113 355 snow
+fill 197 20 355 197 112 355 stone
+fill 197 113 355 197 114 355 dirt
+setblock 197 115 355 snow
+fill 198 20 355 198 115 355 stone
+fill 198 116 355 198 117 355 dirt
+setblock 198 118 355 snow
+fill 199 20 355 199 115 355 stone
+fill 199 116 355 199 117 355 dirt
+setblock 199 118 355 snow
+fill 200 20 355 200 115 355 stone
+fill 200 116 355 200 117 355 dirt
+setblock 200 118 355 snow
+fill 201 20 355 201 115 355 stone
+fill 201 116 355 201 117 355 dirt
+setblock 201 118 355 snow
+fill 202 20 355 202 115 355 stone
+fill 202 116 355 202 117 355 dirt
+setblock 202 118 355 snow
+fill 203 20 355 203 115 355 stone
+fill 203 116 355 203 117 355 dirt
+setblock 203 118 355 snow
+fill 204 20 355 204 115 355 stone
+fill 204 116 355 204 117 355 dirt
+setblock 204 118 355 snow
+fill 205 20 355 205 114 355 stone
+fill 205 115 355 205 116 355 dirt
+setblock 205 117 355 snow
+fill 206 20 355 206 115 355 stone
+fill 206 116 355 206 117 355 dirt
+setblock 206 118 355 snow
+fill 207 20 355 207 115 355 stone
+fill 207 116 355 207 117 355 dirt
+setblock 207 118 355 snow
+fill 208 20 355 208 115 355 stone
+fill 208 116 355 208 117 355 dirt
+setblock 208 118 355 snow
+fill 209 20 355 209 115 355 stone
+fill 209 116 355 209 117 355 dirt
+setblock 209 118 355 snow
+fill 210 20 355 210 114 355 stone
+fill 210 115 355 210 116 355 dirt
+setblock 210 117 355 snow
+fill 211 20 355 211 112 355 stone
+fill 211 113 355 211 114 355 dirt
+setblock 211 115 355 snow
+fill 212 20 355 212 110 355 stone
+fill 212 111 355 212 112 355 dirt
+setblock 212 113 355 snow
+fill 213 20 355 213 108 355 stone
+fill 213 109 355 213 110 355 dirt
+setblock 213 111 355 snow
+fill 214 20 355 214 105 355 stone
+fill 214 106 355 214 107 355 dirt
+setblock 214 108 355 snow
+fill 215 20 355 215 103 355 stone
+fill 215 104 355 215 105 355 dirt
+setblock 215 106 355 stone
+fill 216 20 355 216 101 355 stone
+fill 216 102 355 216 103 355 dirt
+setblock 216 104 355 stone
+fill 217 20 355 217 99 355 stone
+fill 217 100 355 217 101 355 dirt
+setblock 217 102 355 stone
+fill 218 20 355 218 97 355 stone
+fill 218 98 355 218 99 355 dirt
+setblock 218 100 355 stone
+fill 219 20 355 219 95 355 stone
+fill 219 96 355 219 97 355 dirt
+setblock 219 98 355 stone
+fill 220 20 355 220 94 355 stone
+fill 220 95 355 220 96 355 dirt
+setblock 220 97 355 stone
+fill 221 20 355 221 93 355 stone
+fill 221 94 355 221 95 355 dirt
+setblock 221 96 355 stone
+fill 222 20 355 222 93 355 stone
+fill 222 94 355 222 95 355 dirt
+setblock 222 96 355 stone
+fill 223 20 355 223 93 355 stone
+fill 223 94 355 223 95 355 dirt
+setblock 223 96 355 stone
+fill 224 20 355 224 94 355 stone
+fill 224 95 355 224 96 355 dirt
+setblock 224 97 355 stone
+fill 225 20 355 225 95 355 stone
+fill 225 96 355 225 97 355 dirt
+setblock 225 98 355 stone
+fill 226 20 355 226 97 355 stone
+fill 226 98 355 226 99 355 dirt
+setblock 226 100 355 stone
+fill 227 20 355 227 97 355 stone
+fill 227 98 355 227 99 355 dirt
+setblock 227 100 355 stone
+fill 228 20 355 228 99 355 stone
+fill 228 100 355 228 101 355 dirt
+setblock 228 102 355 stone
+fill 229 20 355 229 101 355 stone
+fill 229 102 355 229 103 355 dirt
+setblock 229 104 355 stone
+fill 230 20 355 230 101 355 stone
+fill 230 102 355 230 103 355 dirt
+setblock 230 104 355 stone
+fill 231 20 355 231 103 355 stone
+fill 231 104 355 231 105 355 dirt
+setblock 231 106 355 stone
+fill 232 20 355 232 105 355 stone
+fill 232 106 355 232 107 355 dirt
+setblock 232 108 355 snow
+fill 233 20 355 233 107 355 stone
+fill 233 108 355 233 109 355 dirt
+setblock 233 110 355 snow
+fill 234 20 355 234 110 355 stone
+fill 234 111 355 234 112 355 dirt
+setblock 234 113 355 snow
+fill 235 20 355 235 112 355 stone
+fill 235 113 355 235 114 355 dirt
+setblock 235 115 355 snow
+fill 236 20 355 236 115 355 stone
+fill 236 116 355 236 117 355 dirt
+setblock 236 118 355 snow
+fill 237 20 355 237 115 355 stone
+fill 237 116 355 237 117 355 dirt
+setblock 237 118 355 snow
+fill 238 20 355 238 115 355 stone
+fill 238 116 355 238 117 355 dirt
+setblock 238 118 355 snow
+fill 239 20 355 239 115 355 stone
+fill 239 116 355 239 117 355 dirt
+setblock 239 118 355 snow
+fill 192 20 354 192 103 354 stone
+fill 192 104 354 192 105 354 dirt
+setblock 192 106 354 stone
+fill 193 20 354 193 105 354 stone
+fill 193 106 354 193 107 354 dirt
+setblock 193 108 354 snow
+fill 194 20 354 194 107 354 stone
+fill 194 108 354 194 109 354 dirt
+setblock 194 110 354 snow
+fill 195 20 354 195 109 354 stone
+fill 195 110 354 195 111 354 dirt
+setblock 195 112 354 snow
+fill 196 20 354 196 111 354 stone
+fill 196 112 354 196 113 354 dirt
+setblock 196 114 354 snow
+fill 197 20 354 197 112 354 stone
+fill 197 113 354 197 114 354 dirt
+setblock 197 115 354 snow
+fill 198 20 354 198 114 354 stone
+fill 198 115 354 198 116 354 dirt
+setblock 198 117 354 snow
+fill 199 20 354 199 115 354 stone
+fill 199 116 354 199 117 354 dirt
+setblock 199 118 354 snow
+fill 200 20 354 200 115 354 stone
+fill 200 116 354 200 117 354 dirt
+setblock 200 118 354 snow
+fill 201 20 354 201 115 354 stone
+fill 201 116 354 201 117 354 dirt
+setblock 201 118 354 snow
+fill 202 20 354 202 114 354 stone
+fill 202 115 354 202 116 354 dirt
+setblock 202 117 354 snow
+fill 203 20 354 203 113 354 stone
+fill 203 114 354 203 115 354 dirt
+setblock 203 116 354 snow
+fill 204 20 354 204 112 354 stone
+fill 204 113 354 204 114 354 dirt
+setblock 204 115 354 snow
+fill 205 20 354 205 112 354 stone
+fill 205 113 354 205 114 354 dirt
+setblock 205 115 354 snow
+fill 206 20 354 206 113 354 stone
+fill 206 114 354 206 115 354 dirt
+setblock 206 116 354 snow
+fill 207 20 354 207 113 354 stone
+fill 207 114 354 207 115 354 dirt
+setblock 207 116 354 snow
+fill 208 20 354 208 113 354 stone
+fill 208 114 354 208 115 354 dirt
+setblock 208 116 354 snow
+fill 209 20 354 209 113 354 stone
+fill 209 114 354 209 115 354 dirt
+setblock 209 116 354 snow
+fill 210 20 354 210 112 354 stone
+fill 210 113 354 210 114 354 dirt
+setblock 210 115 354 snow
+fill 211 20 354 211 111 354 stone
+fill 211 112 354 211 113 354 dirt
+setblock 211 114 354 snow
+fill 212 20 354 212 108 354 stone
+fill 212 109 354 212 110 354 dirt
+setblock 212 111 354 snow
+fill 213 20 354 213 105 354 stone
+fill 213 106 354 213 107 354 dirt
+setblock 213 108 354 snow
+fill 214 20 354 214 103 354 stone
+fill 214 104 354 214 105 354 dirt
+setblock 214 106 354 stone
+fill 215 20 354 215 101 354 stone
+fill 215 102 354 215 103 354 dirt
+setblock 215 104 354 stone
+fill 216 20 354 216 99 354 stone
+fill 216 100 354 216 101 354 dirt
+setblock 216 102 354 stone
+fill 217 20 354 217 97 354 stone
+fill 217 98 354 217 99 354 dirt
+setblock 217 100 354 stone
+fill 218 20 354 218 95 354 stone
+fill 218 96 354 218 97 354 dirt
+setblock 218 98 354 stone
+fill 219 20 354 219 93 354 stone
+fill 219 94 354 219 95 354 dirt
+setblock 219 96 354 stone
+fill 220 20 354 220 93 354 stone
+fill 220 94 354 220 95 354 dirt
+setblock 220 96 354 stone
+fill 221 20 354 221 92 354 stone
+fill 221 93 354 221 94 354 dirt
+setblock 221 95 354 stone
+fill 222 20 354 222 92 354 stone
+fill 222 93 354 222 94 354 dirt
+setblock 222 95 354 stone
+fill 223 20 354 223 93 354 stone
+fill 223 94 354 223 95 354 dirt
+setblock 223 96 354 stone
+fill 224 20 354 224 94 354 stone
+fill 224 95 354 224 96 354 dirt
+setblock 224 97 354 stone
+fill 225 20 354 225 95 354 stone
+fill 225 96 354 225 97 354 dirt
+setblock 225 98 354 stone
+fill 226 20 354 226 96 354 stone
+fill 226 97 354 226 98 354 dirt
+setblock 226 99 354 stone
+fill 227 20 354 227 97 354 stone
+fill 227 98 354 227 99 354 dirt
+setblock 227 100 354 stone
+fill 228 20 354 228 99 354 stone
+fill 228 100 354 228 101 354 dirt
+setblock 228 102 354 stone
+fill 229 20 354 229 101 354 stone
+fill 229 102 354 229 103 354 dirt
+setblock 229 104 354 stone
+fill 230 20 354 230 102 354 stone
+fill 230 103 354 230 104 354 dirt
+setblock 230 105 354 stone
+fill 231 20 354 231 103 354 stone
+fill 231 104 354 231 105 354 dirt
+setblock 231 106 354 stone
+fill 232 20 354 232 106 354 stone
+fill 232 107 354 232 108 354 dirt
+setblock 232 109 354 snow
+fill 233 20 354 233 108 354 stone
+fill 233 109 354 233 110 354 dirt
+setblock 233 111 354 snow
+fill 234 20 354 234 110 354 stone
+fill 234 111 354 234 112 354 dirt
+setblock 234 113 354 snow
+fill 235 20 354 235 112 354 stone
+fill 235 113 354 235 114 354 dirt
+setblock 235 115 354 snow
+fill 236 20 354 236 115 354 stone
+fill 236 116 354 236 117 354 dirt
+setblock 236 118 354 snow
+fill 237 20 354 237 115 354 stone
+fill 237 116 354 237 117 354 dirt
+setblock 237 118 354 snow
+fill 238 20 354 238 115 354 stone
+fill 238 116 354 238 117 354 dirt
+setblock 238 118 354 snow
+fill 239 20 354 239 115 354 stone
+fill 239 116 354 239 117 354 dirt
+setblock 239 118 354 snow
+fill 192 20 353 192 104 353 stone
+fill 192 105 353 192 106 353 dirt
+setblock 192 107 353 stone
+fill 193 20 353 193 106 353 stone
+fill 193 107 353 193 108 353 dirt
+setblock 193 109 353 snow
+fill 194 20 353 194 108 353 stone
+fill 194 109 353 194 110 353 dirt
+setblock 194 111 353 snow
+fill 195 20 353 195 109 353 stone
+fill 195 110 353 195 111 353 dirt
+setblock 195 112 353 snow
+fill 196 20 353 196 110 353 stone
+fill 196 111 353 196 112 353 dirt
+setblock 196 113 353 snow
+fill 197 20 353 197 111 353 stone
+fill 197 112 353 197 113 353 dirt
+setblock 197 114 353 snow
+fill 198 20 353 198 112 353 stone
+fill 198 113 353 198 114 353 dirt
+setblock 198 115 353 snow
+fill 199 20 353 199 113 353 stone
+fill 199 114 353 199 115 353 dirt
+setblock 199 116 353 snow
+fill 200 20 353 200 112 353 stone
+fill 200 113 353 200 114 353 dirt
+setblock 200 115 353 snow
+fill 201 20 353 201 112 353 stone
+fill 201 113 353 201 114 353 dirt
+setblock 201 115 353 snow
+fill 202 20 353 202 111 353 stone
+fill 202 112 353 202 113 353 dirt
+setblock 202 114 353 snow
+fill 203 20 353 203 111 353 stone
+fill 203 112 353 203 113 353 dirt
+setblock 203 114 353 snow
+fill 204 20 353 204 110 353 stone
+fill 204 111 353 204 112 353 dirt
+setblock 204 113 353 snow
+fill 205 20 353 205 110 353 stone
+fill 205 111 353 205 112 353 dirt
+setblock 205 113 353 snow
+fill 206 20 353 206 111 353 stone
+fill 206 112 353 206 113 353 dirt
+setblock 206 114 353 snow
+fill 207 20 353 207 111 353 stone
+fill 207 112 353 207 113 353 dirt
+setblock 207 114 353 snow
+fill 208 20 353 208 112 353 stone
+fill 208 113 353 208 114 353 dirt
+setblock 208 115 353 snow
+fill 209 20 353 209 111 353 stone
+fill 209 112 353 209 113 353 dirt
+setblock 209 114 353 snow
+fill 210 20 353 210 110 353 stone
+fill 210 111 353 210 112 353 dirt
+setblock 210 113 353 snow
+fill 211 20 353 211 109 353 stone
+fill 211 110 353 211 111 353 dirt
+setblock 211 112 353 snow
+fill 212 20 353 212 106 353 stone
+fill 212 107 353 212 108 353 dirt
+setblock 212 109 353 snow
+fill 213 20 353 213 103 353 stone
+fill 213 104 353 213 105 353 dirt
+setblock 213 106 353 stone
+fill 214 20 353 214 101 353 stone
+fill 214 102 353 214 103 353 dirt
+setblock 214 104 353 stone
+fill 215 20 353 215 99 353 stone
+fill 215 100 353 215 101 353 dirt
+setblock 215 102 353 stone
+fill 216 20 353 216 97 353 stone
+fill 216 98 353 216 99 353 dirt
+setblock 216 100 353 stone
+fill 217 20 353 217 95 353 stone
+fill 217 96 353 217 97 353 dirt
+setblock 217 98 353 stone
+fill 218 20 353 218 93 353 stone
+fill 218 94 353 218 95 353 dirt
+setblock 218 96 353 stone
+fill 219 20 353 219 92 353 stone
+fill 219 93 353 219 94 353 dirt
+setblock 219 95 353 stone
+fill 220 20 353 220 91 353 stone
+fill 220 92 353 220 93 353 dirt
+setblock 220 94 353 stone
+fill 221 20 353 221 92 353 stone
+fill 221 93 353 221 94 353 dirt
+setblock 221 95 353 stone
+fill 222 20 353 222 92 353 stone
+fill 222 93 353 222 94 353 dirt
+setblock 222 95 353 stone
+fill 223 20 353 223 93 353 stone
+fill 223 94 353 223 95 353 dirt
+setblock 223 96 353 stone
+fill 224 20 353 224 94 353 stone
+fill 224 95 353 224 96 353 dirt
+setblock 224 97 353 stone
+fill 225 20 353 225 95 353 stone
+fill 225 96 353 225 97 353 dirt
+setblock 225 98 353 stone
+fill 226 20 353 226 97 353 stone
+fill 226 98 353 226 99 353 dirt
+setblock 226 100 353 stone
+fill 227 20 353 227 97 353 stone
+fill 227 98 353 227 99 353 dirt
+setblock 227 100 353 stone
+fill 228 20 353 228 99 353 stone
+fill 228 100 353 228 101 353 dirt
+setblock 228 102 353 stone
+fill 229 20 353 229 101 353 stone
+fill 229 102 353 229 103 353 dirt
+setblock 229 104 353 stone
+fill 230 20 353 230 102 353 stone
+fill 230 103 353 230 104 353 dirt
+setblock 230 105 353 stone
+fill 231 20 353 231 104 353 stone
+fill 231 105 353 231 106 353 dirt
+setblock 231 107 353 stone
+fill 232 20 353 232 106 353 stone
+fill 232 107 353 232 108 353 dirt
+setblock 232 109 353 snow
+fill 233 20 353 233 109 353 stone
+fill 233 110 353 233 111 353 dirt
+setblock 233 112 353 snow
+fill 234 20 353 234 111 353 stone
+fill 234 112 353 234 113 353 dirt
+setblock 234 114 353 snow
+fill 235 20 353 235 113 353 stone
+fill 235 114 353 235 115 353 dirt
+setblock 235 116 353 snow
+fill 236 20 353 236 114 353 stone
+fill 236 115 353 236 116 353 dirt
+setblock 236 117 353 snow
+fill 237 20 353 237 115 353 stone
+fill 237 116 353 237 117 353 dirt
+setblock 237 118 353 snow
+fill 238 20 353 238 114 353 stone
+fill 238 115 353 238 116 353 dirt
+setblock 238 117 353 snow
+fill 239 20 353 239 113 353 stone
+fill 239 114 353 239 115 353 dirt
+setblock 239 116 353 snow
+fill 192 20 352 192 104 352 stone
+fill 192 105 352 192 106 352 dirt
+setblock 192 107 352 stone
+fill 193 20 352 193 106 352 stone
+fill 193 107 352 193 108 352 dirt
+setblock 193 109 352 snow
+fill 194 20 352 194 107 352 stone
+fill 194 108 352 194 109 352 dirt
+setblock 194 110 352 snow
+fill 195 20 352 195 108 352 stone
+fill 195 109 352 195 110 352 dirt
+setblock 195 111 352 snow
+fill 196 20 352 196 108 352 stone
+fill 196 109 352 196 110 352 dirt
+setblock 196 111 352 snow
+fill 197 20 352 197 109 352 stone
+fill 197 110 352 197 111 352 dirt
+setblock 197 112 352 snow
+fill 198 20 352 198 110 352 stone
+fill 198 111 352 198 112 352 dirt
+setblock 198 113 352 snow
+fill 199 20 352 199 110 352 stone
+fill 199 111 352 199 112 352 dirt
+setblock 199 113 352 snow
+fill 200 20 352 200 109 352 stone
+fill 200 110 352 200 111 352 dirt
+setblock 200 112 352 snow
+fill 201 20 352 201 109 352 stone
+fill 201 110 352 201 111 352 dirt
+setblock 201 112 352 snow
+fill 202 20 352 202 108 352 stone
+fill 202 109 352 202 110 352 dirt
+setblock 202 111 352 snow
+fill 203 20 352 203 108 352 stone
+fill 203 109 352 203 110 352 dirt
+setblock 203 111 352 snow
+fill 204 20 352 204 108 352 stone
+fill 204 109 352 204 110 352 dirt
+setblock 204 111 352 snow
+fill 205 20 352 205 108 352 stone
+fill 205 109 352 205 110 352 dirt
+setblock 205 111 352 snow
+fill 206 20 352 206 109 352 stone
+fill 206 110 352 206 111 352 dirt
+setblock 206 112 352 snow
+fill 207 20 352 207 109 352 stone
+fill 207 110 352 207 111 352 dirt
+setblock 207 112 352 snow
+fill 208 20 352 208 109 352 stone
+fill 208 110 352 208 111 352 dirt
+setblock 208 112 352 snow
+fill 209 20 352 209 109 352 stone
+fill 209 110 352 209 111 352 dirt
+setblock 209 112 352 snow
+fill 210 20 352 210 108 352 stone
+fill 210 109 352 210 110 352 dirt
+setblock 210 111 352 snow
+fill 211 20 352 211 106 352 stone
+fill 211 107 352 211 108 352 dirt
+setblock 211 109 352 snow
+fill 212 20 352 212 103 352 stone
+fill 212 104 352 212 105 352 dirt
+setblock 212 106 352 stone
+fill 213 20 352 213 101 352 stone
+fill 213 102 352 213 103 352 dirt
+setblock 213 104 352 stone
+fill 214 20 352 214 99 352 stone
+fill 214 100 352 214 101 352 dirt
+setblock 214 102 352 stone
+fill 215 20 352 215 97 352 stone
+fill 215 98 352 215 99 352 dirt
+setblock 215 100 352 stone
+fill 216 20 352 216 95 352 stone
+fill 216 96 352 216 97 352 dirt
+setblock 216 98 352 stone
+fill 217 20 352 217 93 352 stone
+fill 217 94 352 217 95 352 dirt
+setblock 217 96 352 stone
+fill 218 20 352 218 92 352 stone
+fill 218 93 352 218 94 352 dirt
+setblock 218 95 352 stone
+fill 219 20 352 219 91 352 stone
+fill 219 92 352 219 93 352 dirt
+setblock 219 94 352 stone
+fill 220 20 352 220 91 352 stone
+fill 220 92 352 220 93 352 dirt
+setblock 220 94 352 stone
+fill 221 20 352 221 91 352 stone
+fill 221 92 352 221 93 352 dirt
+setblock 221 94 352 stone
+fill 222 20 352 222 93 352 stone
+fill 222 94 352 222 95 352 dirt
+setblock 222 96 352 stone
+fill 223 20 352 223 93 352 stone
+fill 223 94 352 223 95 352 dirt
+setblock 223 96 352 stone
+fill 224 20 352 224 95 352 stone
+fill 224 96 352 224 97 352 dirt
+setblock 224 98 352 stone
+fill 225 20 352 225 96 352 stone
+fill 225 97 352 225 98 352 dirt
+setblock 225 99 352 stone
+fill 226 20 352 226 97 352 stone
+fill 226 98 352 226 99 352 dirt
+setblock 226 100 352 stone
+fill 227 20 352 227 98 352 stone
+fill 227 99 352 227 100 352 dirt
+setblock 227 101 352 stone
+fill 228 20 352 228 99 352 stone
+fill 228 100 352 228 101 352 dirt
+setblock 228 102 352 stone
+fill 229 20 352 229 101 352 stone
+fill 229 102 352 229 103 352 dirt
+setblock 229 104 352 stone
+fill 230 20 352 230 103 352 stone
+fill 230 104 352 230 105 352 dirt
+setblock 230 106 352 stone
+fill 231 20 352 231 105 352 stone
+fill 231 106 352 231 107 352 dirt
+setblock 231 108 352 snow
+fill 232 20 352 232 107 352 stone
+fill 232 108 352 232 109 352 dirt
+setblock 232 110 352 snow
+fill 233 20 352 233 109 352 stone
+fill 233 110 352 233 111 352 dirt
+setblock 233 112 352 snow
+fill 234 20 352 234 111 352 stone
+fill 234 112 352 234 113 352 dirt
+setblock 234 114 352 snow
+fill 235 20 352 235 112 352 stone
+fill 235 113 352 235 114 352 dirt
+setblock 235 115 352 snow
+fill 236 20 352 236 113 352 stone
+fill 236 114 352 236 115 352 dirt
+setblock 236 116 352 snow
+fill 237 20 352 237 113 352 stone
+fill 237 114 352 237 115 352 dirt
+setblock 237 116 352 snow
+fill 238 20 352 238 112 352 stone
+fill 238 113 352 238 114 352 dirt
+setblock 238 115 352 snow
+fill 239 20 352 239 111 352 stone
+fill 239 112 352 239 113 352 dirt
+setblock 239 114 352 snow
+fill 192 20 351 192 104 351 stone
+fill 192 105 351 192 106 351 dirt
+setblock 192 107 351 stone
+fill 193 20 351 193 105 351 stone
+fill 193 106 351 193 107 351 dirt
+setblock 193 108 351 snow
+fill 194 20 351 194 105 351 stone
+fill 194 106 351 194 107 351 dirt
+setblock 194 108 351 snow
+fill 195 20 351 195 105 351 stone
+fill 195 106 351 195 107 351 dirt
+setblock 195 108 351 snow
+fill 196 20 351 196 105 351 stone
+fill 196 106 351 196 107 351 dirt
+setblock 196 108 351 snow
+fill 197 20 351 197 106 351 stone
+fill 197 107 351 197 108 351 dirt
+setblock 197 109 351 snow
+fill 198 20 351 198 106 351 stone
+fill 198 107 351 198 108 351 dirt
+setblock 198 109 351 snow
+fill 199 20 351 199 106 351 stone
+fill 199 107 351 199 108 351 dirt
+setblock 199 109 351 snow
+fill 200 20 351 200 105 351 stone
+fill 200 106 351 200 107 351 dirt
+setblock 200 108 351 snow
+fill 201 20 351 201 105 351 stone
+fill 201 106 351 201 107 351 dirt
+setblock 201 108 351 snow
+fill 202 20 351 202 105 351 stone
+fill 202 106 351 202 107 351 dirt
+setblock 202 108 351 snow
+fill 203 20 351 203 105 351 stone
+fill 203 106 351 203 107 351 dirt
+setblock 203 108 351 snow
+fill 204 20 351 204 105 351 stone
+fill 204 106 351 204 107 351 dirt
+setblock 204 108 351 snow
+fill 205 20 351 205 106 351 stone
+fill 205 107 351 205 108 351 dirt
+setblock 205 109 351 snow
+fill 206 20 351 206 107 351 stone
+fill 206 108 351 206 109 351 dirt
+setblock 206 110 351 snow
+fill 207 20 351 207 107 351 stone
+fill 207 108 351 207 109 351 dirt
+setblock 207 110 351 snow
+fill 208 20 351 208 107 351 stone
+fill 208 108 351 208 109 351 dirt
+setblock 208 110 351 snow
+fill 209 20 351 209 106 351 stone
+fill 209 107 351 209 108 351 dirt
+setblock 209 109 351 snow
+fill 210 20 351 210 105 351 stone
+fill 210 106 351 210 107 351 dirt
+setblock 210 108 351 snow
+fill 211 20 351 211 103 351 stone
+fill 211 104 351 211 105 351 dirt
+setblock 211 106 351 stone
+fill 212 20 351 212 101 351 stone
+fill 212 102 351 212 103 351 dirt
+setblock 212 104 351 stone
+fill 213 20 351 213 99 351 stone
+fill 213 100 351 213 101 351 dirt
+setblock 213 102 351 stone
+fill 214 20 351 214 97 351 stone
+fill 214 98 351 214 99 351 dirt
+setblock 214 100 351 stone
+fill 215 20 351 215 95 351 stone
+fill 215 96 351 215 97 351 dirt
+setblock 215 98 351 stone
+fill 216 20 351 216 93 351 stone
+fill 216 94 351 216 95 351 dirt
+setblock 216 96 351 stone
+fill 217 20 351 217 91 351 stone
+fill 217 92 351 217 93 351 dirt
+setblock 217 94 351 stone
+fill 218 20 351 218 91 351 stone
+fill 218 92 351 218 93 351 dirt
+setblock 218 94 351 stone
+fill 219 20 351 219 91 351 stone
+fill 219 92 351 219 93 351 dirt
+setblock 219 94 351 stone
+fill 220 20 351 220 91 351 stone
+fill 220 92 351 220 93 351 dirt
+setblock 220 94 351 stone
+fill 221 20 351 221 92 351 stone
+fill 221 93 351 221 94 351 dirt
+setblock 221 95 351 stone
+fill 222 20 351 222 93 351 stone
+fill 222 94 351 222 95 351 dirt
+setblock 222 96 351 stone
+fill 223 20 351 223 95 351 stone
+fill 223 96 351 223 97 351 dirt
+setblock 223 98 351 stone
+fill 224 20 351 224 97 351 stone
+fill 224 98 351 224 99 351 dirt
+setblock 224 100 351 stone
+fill 225 20 351 225 97 351 stone
+fill 225 98 351 225 99 351 dirt
+setblock 225 100 351 stone
+fill 226 20 351 226 98 351 stone
+fill 226 99 351 226 100 351 dirt
+setblock 226 101 351 stone
+fill 227 20 351 227 99 351 stone
+fill 227 100 351 227 101 351 dirt
+setblock 227 102 351 stone
+fill 228 20 351 228 100 351 stone
+fill 228 101 351 228 102 351 dirt
+setblock 228 103 351 stone
+fill 229 20 351 229 102 351 stone
+fill 229 103 351 229 104 351 dirt
+setblock 229 105 351 stone
+fill 230 20 351 230 103 351 stone
+fill 230 104 351 230 105 351 dirt
+setblock 230 106 351 stone
+fill 231 20 351 231 105 351 stone
+fill 231 106 351 231 107 351 dirt
+setblock 231 108 351 snow
+fill 232 20 351 232 108 351 stone
+fill 232 109 351 232 110 351 dirt
+setblock 232 111 351 snow
+fill 233 20 351 233 110 351 stone
+fill 233 111 351 233 112 351 dirt
+setblock 233 113 351 snow
+fill 234 20 351 234 111 351 stone
+fill 234 112 351 234 113 351 dirt
+setblock 234 114 351 snow
+fill 235 20 351 235 112 351 stone
+fill 235 113 351 235 114 351 dirt
+setblock 235 115 351 snow
+fill 236 20 351 236 112 351 stone
+fill 236 113 351 236 114 351 dirt
+setblock 236 115 351 snow
+fill 237 20 351 237 111 351 stone
+fill 237 112 351 237 113 351 dirt
+setblock 237 114 351 snow
+fill 238 20 351 238 110 351 stone
+fill 238 111 351 238 112 351 dirt
+setblock 238 113 351 snow
+fill 239 20 351 239 108 351 stone
+fill 239 109 351 239 110 351 dirt
+setblock 239 111 351 snow
+fill 192 20 350 192 103 350 stone
+fill 192 104 350 192 105 350 dirt
+setblock 192 106 350 stone
+fill 193 20 350 193 103 350 stone
+fill 193 104 350 193 105 350 dirt
+setblock 193 106 350 stone
+fill 194 20 350 194 102 350 stone
+fill 194 103 350 194 104 350 dirt
+setblock 194 105 350 stone
+fill 195 20 350 195 101 350 stone
+fill 195 102 350 195 103 350 dirt
+setblock 195 104 350 stone
+fill 196 20 350 196 101 350 stone
+fill 196 102 350 196 103 350 dirt
+setblock 196 104 350 stone
+fill 197 20 350 197 101 350 stone
+fill 197 102 350 197 103 350 dirt
+setblock 197 104 350 stone
+fill 198 20 350 198 102 350 stone
+fill 198 103 350 198 104 350 dirt
+setblock 198 105 350 stone
+fill 199 20 350 199 101 350 stone
+fill 199 102 350 199 103 350 dirt
+setblock 199 104 350 stone
+fill 200 20 350 200 101 350 stone
+fill 200 102 350 200 103 350 dirt
+setblock 200 104 350 stone
+fill 201 20 350 201 102 350 stone
+fill 201 103 350 201 104 350 dirt
+setblock 201 105 350 stone
+fill 202 20 350 202 102 350 stone
+fill 202 103 350 202 104 350 dirt
+setblock 202 105 350 stone
+fill 203 20 350 203 102 350 stone
+fill 203 103 350 203 104 350 dirt
+setblock 203 105 350 stone
+fill 204 20 350 204 103 350 stone
+fill 204 104 350 204 105 350 dirt
+setblock 204 106 350 stone
+fill 205 20 350 205 104 350 stone
+fill 205 105 350 205 106 350 dirt
+setblock 205 107 350 stone
+fill 206 20 350 206 104 350 stone
+fill 206 105 350 206 106 350 dirt
+setblock 206 107 350 stone
+fill 207 20 350 207 104 350 stone
+fill 207 105 350 207 106 350 dirt
+setblock 207 107 350 stone
+fill 208 20 350 208 104 350 stone
+fill 208 105 350 208 106 350 dirt
+setblock 208 107 350 stone
+fill 209 20 350 209 103 350 stone
+fill 209 104 350 209 105 350 dirt
+setblock 209 106 350 stone
+fill 210 20 350 210 101 350 stone
+fill 210 102 350 210 103 350 dirt
+setblock 210 104 350 stone
+fill 211 20 350 211 100 350 stone
+fill 211 101 350 211 102 350 dirt
+setblock 211 103 350 stone
+fill 212 20 350 212 98 350 stone
+fill 212 99 350 212 100 350 dirt
+setblock 212 101 350 stone
+fill 213 20 350 213 96 350 stone
+fill 213 97 350 213 98 350 dirt
+setblock 213 99 350 stone
+fill 214 20 350 214 94 350 stone
+fill 214 95 350 214 96 350 dirt
+setblock 214 97 350 stone
+fill 215 20 350 215 93 350 stone
+fill 215 94 350 215 95 350 dirt
+setblock 215 96 350 stone
+fill 216 20 350 216 91 350 stone
+fill 216 92 350 216 93 350 dirt
+setblock 216 94 350 stone
+fill 217 20 350 217 91 350 stone
+fill 217 92 350 217 93 350 dirt
+setblock 217 94 350 stone
+fill 218 20 350 218 90 350 stone
+fill 218 91 350 218 92 350 dirt
+setblock 218 93 350 stone
+fill 219 20 350 219 91 350 stone
+fill 219 92 350 219 93 350 dirt
+setblock 219 94 350 stone
+fill 220 20 350 220 92 350 stone
+fill 220 93 350 220 94 350 dirt
+setblock 220 95 350 stone
+fill 221 20 350 221 93 350 stone
+fill 221 94 350 221 95 350 dirt
+setblock 221 96 350 stone
+fill 222 20 350 222 95 350 stone
+fill 222 96 350 222 97 350 dirt
+setblock 222 98 350 stone
+fill 223 20 350 223 97 350 stone
+fill 223 98 350 223 99 350 dirt
+setblock 223 100 350 stone
+fill 224 20 350 224 99 350 stone
+fill 224 100 350 224 101 350 dirt
+setblock 224 102 350 stone
+fill 225 20 350 225 100 350 stone
+fill 225 101 350 225 102 350 dirt
+setblock 225 103 350 stone
+fill 226 20 350 226 100 350 stone
+fill 226 101 350 226 102 350 dirt
+setblock 226 103 350 stone
+fill 227 20 350 227 101 350 stone
+fill 227 102 350 227 103 350 dirt
+setblock 227 104 350 stone
+fill 228 20 350 228 102 350 stone
+fill 228 103 350 228 104 350 dirt
+setblock 228 105 350 stone
+fill 229 20 350 229 103 350 stone
+fill 229 104 350 229 105 350 dirt
+setblock 229 106 350 stone
+fill 230 20 350 230 105 350 stone
+fill 230 106 350 230 107 350 dirt
+setblock 230 108 350 snow
+fill 231 20 350 231 106 350 stone
+fill 231 107 350 231 108 350 dirt
+setblock 231 109 350 snow
+fill 232 20 350 232 108 350 stone
+fill 232 109 350 232 110 350 dirt
+setblock 232 111 350 snow
+fill 233 20 350 233 110 350 stone
+fill 233 111 350 233 112 350 dirt
+setblock 233 113 350 snow
+fill 234 20 350 234 110 350 stone
+fill 234 111 350 234 112 350 dirt
+setblock 234 113 350 snow
+fill 235 20 350 235 110 350 stone
+fill 235 111 350 235 112 350 dirt
+setblock 235 113 350 snow
+fill 236 20 350 236 110 350 stone
+fill 236 111 350 236 112 350 dirt
+setblock 236 113 350 snow
+fill 237 20 350 237 109 350 stone
+fill 237 110 350 237 111 350 dirt
+setblock 237 112 350 snow
+fill 238 20 350 238 108 350 stone
+fill 238 109 350 238 110 350 dirt
+setblock 238 111 350 snow
+fill 239 20 350 239 106 350 stone
+fill 239 107 350 239 108 350 dirt
+setblock 239 109 350 snow
+fill 192 20 349 192 101 349 stone
+fill 192 102 349 192 103 349 dirt
+setblock 192 104 349 stone
+fill 193 20 349 193 100 349 stone
+fill 193 101 349 193 102 349 dirt
+setblock 193 103 349 stone
+fill 194 20 349 194 99 349 stone
+fill 194 100 349 194 101 349 dirt
+setblock 194 102 349 stone
+fill 195 20 349 195 98 349 stone
+fill 195 99 349 195 100 349 dirt
+setblock 195 101 349 stone
+fill 196 20 349 196 98 349 stone
+fill 196 99 349 196 100 349 dirt
+setblock 196 101 349 stone
+fill 197 20 349 197 97 349 stone
+fill 197 98 349 197 99 349 dirt
+setblock 197 100 349 stone
+fill 198 20 349 198 97 349 stone
+fill 198 98 349 198 99 349 dirt
+setblock 198 100 349 stone
+fill 199 20 349 199 97 349 stone
+fill 199 98 349 199 99 349 dirt
+setblock 199 100 349 stone
+fill 200 20 349 200 98 349 stone
+fill 200 99 349 200 100 349 dirt
+setblock 200 101 349 stone
+fill 201 20 349 201 98 349 stone
+fill 201 99 349 201 100 349 dirt
+setblock 201 101 349 stone
+fill 202 20 349 202 99 349 stone
+fill 202 100 349 202 101 349 dirt
+setblock 202 102 349 stone
+fill 203 20 349 203 100 349 stone
+fill 203 101 349 203 102 349 dirt
+setblock 203 103 349 stone
+fill 204 20 349 204 101 349 stone
+fill 204 102 349 204 103 349 dirt
+setblock 204 104 349 stone
+fill 205 20 349 205 101 349 stone
+fill 205 102 349 205 103 349 dirt
+setblock 205 104 349 stone
+fill 206 20 349 206 101 349 stone
+fill 206 102 349 206 103 349 dirt
+setblock 206 104 349 stone
+fill 207 20 349 207 101 349 stone
+fill 207 102 349 207 103 349 dirt
+setblock 207 104 349 stone
+fill 208 20 349 208 101 349 stone
+fill 208 102 349 208 103 349 dirt
+setblock 208 104 349 stone
+fill 209 20 349 209 99 349 stone
+fill 209 100 349 209 101 349 dirt
+setblock 209 102 349 stone
+fill 210 20 349 210 98 349 stone
+fill 210 99 349 210 100 349 dirt
+setblock 210 101 349 stone
+fill 211 20 349 211 97 349 stone
+fill 211 98 349 211 99 349 dirt
+setblock 211 100 349 stone
+fill 212 20 349 212 95 349 stone
+fill 212 96 349 212 97 349 dirt
+setblock 212 98 349 stone
+fill 213 20 349 213 93 349 stone
+fill 213 94 349 213 95 349 dirt
+setblock 213 96 349 stone
+fill 214 20 349 214 92 349 stone
+fill 214 93 349 214 94 349 dirt
+setblock 214 95 349 stone
+fill 215 20 349 215 91 349 stone
+fill 215 92 349 215 93 349 dirt
+setblock 215 94 349 stone
+fill 216 20 349 216 90 349 stone
+fill 216 91 349 216 92 349 dirt
+setblock 216 93 349 stone
+fill 217 20 349 217 90 349 stone
+fill 217 91 349 217 92 349 dirt
+setblock 217 93 349 stone
+fill 218 20 349 218 90 349 stone
+fill 218 91 349 218 92 349 dirt
+setblock 218 93 349 stone
+fill 219 20 349 219 91 349 stone
+fill 219 92 349 219 93 349 dirt
+setblock 219 94 349 stone
+fill 220 20 349 220 93 349 stone
+fill 220 94 349 220 95 349 dirt
+setblock 220 96 349 stone
+fill 221 20 349 221 95 349 stone
+fill 221 96 349 221 97 349 dirt
+setblock 221 98 349 stone
+fill 222 20 349 222 97 349 stone
+fill 222 98 349 222 99 349 dirt
+setblock 222 100 349 stone
+fill 223 20 349 223 100 349 stone
+fill 223 101 349 223 102 349 dirt
+setblock 223 103 349 stone
+fill 224 20 349 224 101 349 stone
+fill 224 102 349 224 103 349 dirt
+setblock 224 104 349 stone
+fill 225 20 349 225 102 349 stone
+fill 225 103 349 225 104 349 dirt
+setblock 225 105 349 stone
+fill 226 20 349 226 102 349 stone
+fill 226 103 349 226 104 349 dirt
+setblock 226 105 349 stone
+fill 227 20 349 227 103 349 stone
+fill 227 104 349 227 105 349 dirt
+setblock 227 106 349 stone
+fill 228 20 349 228 103 349 stone
+fill 228 104 349 228 105 349 dirt
+setblock 228 106 349 stone
+fill 229 20 349 229 105 349 stone
+fill 229 106 349 229 107 349 dirt
+setblock 229 108 349 snow
+fill 230 20 349 230 106 349 stone
+fill 230 107 349 230 108 349 dirt
+setblock 230 109 349 snow
+fill 231 20 349 231 107 349 stone
+fill 231 108 349 231 109 349 dirt
+setblock 231 110 349 snow
+fill 232 20 349 232 109 349 stone
+fill 232 110 349 232 111 349 dirt
+setblock 232 112 349 snow
+fill 233 20 349 233 109 349 stone
+fill 233 110 349 233 111 349 dirt
+setblock 233 112 349 snow
+fill 234 20 349 234 109 349 stone
+fill 234 110 349 234 111 349 dirt
+setblock 234 112 349 snow
+fill 235 20 349 235 109 349 stone
+fill 235 110 349 235 111 349 dirt
+setblock 235 112 349 snow
+fill 236 20 349 236 108 349 stone
+fill 236 109 349 236 110 349 dirt
+setblock 236 111 349 snow
+fill 237 20 349 237 106 349 stone
+fill 237 107 349 237 108 349 dirt
+setblock 237 109 349 snow
+fill 238 20 349 238 105 349 stone
+fill 238 106 349 238 107 349 dirt
+setblock 238 108 349 snow
+fill 239 20 349 239 103 349 stone
+fill 239 104 349 239 105 349 dirt
+setblock 239 106 349 stone
+fill 192 20 348 192 99 348 stone
+fill 192 100 348 192 101 348 dirt
+setblock 192 102 348 stone
+fill 193 20 348 193 97 348 stone
+fill 193 98 348 193 99 348 dirt
+setblock 193 100 348 stone
+fill 194 20 348 194 96 348 stone
+fill 194 97 348 194 98 348 dirt
+setblock 194 99 348 stone
+fill 195 20 348 195 94 348 stone
+fill 195 95 348 195 96 348 dirt
+setblock 195 97 348 stone
+fill 196 20 348 196 94 348 stone
+fill 196 95 348 196 96 348 dirt
+setblock 196 97 348 stone
+fill 197 20 348 197 94 348 stone
+fill 197 95 348 197 96 348 dirt
+setblock 197 97 348 stone
+fill 198 20 348 198 94 348 stone
+fill 198 95 348 198 96 348 dirt
+setblock 198 97 348 stone
+fill 199 20 348 199 94 348 stone
+fill 199 95 348 199 96 348 dirt
+setblock 199 97 348 stone
+fill 200 20 348 200 95 348 stone
+fill 200 96 348 200 97 348 dirt
+setblock 200 98 348 stone
+fill 201 20 348 201 95 348 stone
+fill 201 96 348 201 97 348 dirt
+setblock 201 98 348 stone
+fill 202 20 348 202 97 348 stone
+fill 202 98 348 202 99 348 dirt
+setblock 202 100 348 stone
+fill 203 20 348 203 97 348 stone
+fill 203 98 348 203 99 348 dirt
+setblock 203 100 348 stone
+fill 204 20 348 204 98 348 stone
+fill 204 99 348 204 100 348 dirt
+setblock 204 101 348 stone
+fill 205 20 348 205 99 348 stone
+fill 205 100 348 205 101 348 dirt
+setblock 205 102 348 stone
+fill 206 20 348 206 98 348 stone
+fill 206 99 348 206 100 348 dirt
+setblock 206 101 348 stone
+fill 207 20 348 207 98 348 stone
+fill 207 99 348 207 100 348 dirt
+setblock 207 101 348 stone
+fill 208 20 348 208 97 348 stone
+fill 208 98 348 208 99 348 dirt
+setblock 208 100 348 stone
+fill 209 20 348 209 96 348 stone
+fill 209 97 348 209 98 348 dirt
+setblock 209 99 348 stone
+fill 210 20 348 210 95 348 stone
+fill 210 96 348 210 97 348 dirt
+setblock 210 98 348 stone
+fill 211 20 348 211 93 348 stone
+fill 211 94 348 211 95 348 dirt
+setblock 211 96 348 stone
+fill 212 20 348 212 92 348 stone
+fill 212 93 348 212 94 348 dirt
+setblock 212 95 348 stone
+fill 213 20 348 213 91 348 stone
+fill 213 92 348 213 93 348 dirt
+setblock 213 94 348 stone
+fill 214 20 348 214 91 348 stone
+fill 214 92 348 214 93 348 dirt
+setblock 214 94 348 stone
+fill 215 20 348 215 90 348 stone
+fill 215 91 348 215 92 348 dirt
+setblock 215 93 348 stone
+fill 216 20 348 216 90 348 stone
+fill 216 91 348 216 92 348 dirt
+setblock 216 93 348 stone
+fill 217 20 348 217 90 348 stone
+fill 217 91 348 217 92 348 dirt
+setblock 217 93 348 stone
+fill 218 20 348 218 91 348 stone
+fill 218 92 348 218 93 348 dirt
+setblock 218 94 348 stone
+fill 219 20 348 219 93 348 stone
+fill 219 94 348 219 95 348 dirt
+setblock 219 96 348 stone
+fill 220 20 348 220 95 348 stone
+fill 220 96 348 220 97 348 dirt
+setblock 220 98 348 stone
+fill 221 20 348 221 97 348 stone
+fill 221 98 348 221 99 348 dirt
+setblock 221 100 348 stone
+fill 222 20 348 222 100 348 stone
+fill 222 101 348 222 102 348 dirt
+setblock 222 103 348 stone
+fill 223 20 348 223 102 348 stone
+fill 223 103 348 223 104 348 dirt
+setblock 223 105 348 stone
+fill 224 20 348 224 104 348 stone
+fill 224 105 348 224 106 348 dirt
+setblock 224 107 348 stone
+fill 225 20 348 225 104 348 stone
+fill 225 105 348 225 106 348 dirt
+setblock 225 107 348 stone
+fill 226 20 348 226 105 348 stone
+fill 226 106 348 226 107 348 dirt
+setblock 226 108 348 snow
+fill 227 20 348 227 105 348 stone
+fill 227 106 348 227 107 348 dirt
+setblock 227 108 348 snow
+fill 228 20 348 228 106 348 stone
+fill 228 107 348 228 108 348 dirt
+setblock 228 109 348 snow
+fill 229 20 348 229 106 348 stone
+fill 229 107 348 229 108 348 dirt
+setblock 229 109 348 snow
+fill 230 20 348 230 108 348 stone
+fill 230 109 348 230 110 348 dirt
+setblock 230 111 348 snow
+fill 231 20 348 231 109 348 stone
+fill 231 110 348 231 111 348 dirt
+setblock 231 112 348 snow
+fill 232 20 348 232 109 348 stone
+fill 232 110 348 232 111 348 dirt
+setblock 232 112 348 snow
+fill 233 20 348 233 109 348 stone
+fill 233 110 348 233 111 348 dirt
+setblock 233 112 348 snow
+fill 234 20 348 234 108 348 stone
+fill 234 109 348 234 110 348 dirt
+setblock 234 111 348 snow
+fill 235 20 348 235 107 348 stone
+fill 235 108 348 235 109 348 dirt
+setblock 235 110 348 snow
+fill 236 20 348 236 106 348 stone
+fill 236 107 348 236 108 348 dirt
+setblock 236 109 348 snow
+fill 237 20 348 237 104 348 stone
+fill 237 105 348 237 106 348 dirt
+setblock 237 107 348 stone
+fill 238 20 348 238 102 348 stone
+fill 238 103 348 238 104 348 dirt
+setblock 238 105 348 stone
+fill 239 20 348 239 100 348 stone
+fill 239 101 348 239 102 348 dirt
+setblock 239 103 348 stone
+fill 192 20 347 192 96 347 stone
+fill 192 97 347 192 98 347 dirt
+setblock 192 99 347 stone
+fill 193 20 347 193 94 347 stone
+fill 193 95 347 193 96 347 dirt
+setblock 193 97 347 stone
+fill 194 20 347 194 92 347 stone
+fill 194 93 347 194 94 347 dirt
+setblock 194 95 347 stone
+fill 195 20 347 195 91 347 stone
+fill 195 92 347 195 93 347 dirt
+setblock 195 94 347 stone
+fill 196 20 347 196 91 347 stone
+fill 196 92 347 196 93 347 dirt
+setblock 196 94 347 stone
+fill 197 20 347 197 90 347 stone
+fill 197 91 347 197 92 347 dirt
+setblock 197 93 347 stone
+fill 198 20 347 198 91 347 stone
+fill 198 92 347 198 93 347 dirt
+setblock 198 94 347 stone
+fill 199 20 347 199 91 347 stone
+fill 199 92 347 199 93 347 dirt
+setblock 199 94 347 stone
+fill 200 20 347 200 92 347 stone
+fill 200 93 347 200 94 347 dirt
+setblock 200 95 347 stone
+fill 201 20 347 201 93 347 stone
+fill 201 94 347 201 95 347 dirt
+setblock 201 96 347 stone
+fill 202 20 347 202 94 347 stone
+fill 202 95 347 202 96 347 dirt
+setblock 202 97 347 stone
+fill 203 20 347 203 95 347 stone
+fill 203 96 347 203 97 347 dirt
+setblock 203 98 347 stone
+fill 204 20 347 204 96 347 stone
+fill 204 97 347 204 98 347 dirt
+setblock 204 99 347 stone
+fill 205 20 347 205 96 347 stone
+fill 205 97 347 205 98 347 dirt
+setblock 205 99 347 stone
+fill 206 20 347 206 96 347 stone
+fill 206 97 347 206 98 347 dirt
+setblock 206 99 347 stone
+fill 207 20 347 207 95 347 stone
+fill 207 96 347 207 97 347 dirt
+setblock 207 98 347 stone
+fill 208 20 347 208 94 347 stone
+fill 208 95 347 208 96 347 dirt
+setblock 208 97 347 stone
+fill 209 20 347 209 93 347 stone
+fill 209 94 347 209 95 347 dirt
+setblock 209 96 347 stone
+fill 210 20 347 210 92 347 stone
+fill 210 93 347 210 94 347 dirt
+setblock 210 95 347 stone
+fill 211 20 347 211 91 347 stone
+fill 211 92 347 211 93 347 dirt
+setblock 211 94 347 stone
+fill 212 20 347 212 91 347 stone
+fill 212 92 347 212 93 347 dirt
+setblock 212 94 347 stone
+fill 213 20 347 213 90 347 stone
+fill 213 91 347 213 92 347 dirt
+setblock 213 93 347 stone
+fill 214 20 347 214 90 347 stone
+fill 214 91 347 214 92 347 dirt
+setblock 214 93 347 stone
+fill 215 20 347 215 89 347 stone
+fill 215 90 347 215 91 347 dirt
+setblock 215 92 347 stone
+fill 216 20 347 216 90 347 stone
+fill 216 91 347 216 92 347 dirt
+setblock 216 93 347 stone
+fill 217 20 347 217 91 347 stone
+fill 217 92 347 217 93 347 dirt
+setblock 217 94 347 stone
+fill 218 20 347 218 92 347 stone
+fill 218 93 347 218 94 347 dirt
+setblock 218 95 347 stone
+fill 219 20 347 219 94 347 stone
+fill 219 95 347 219 96 347 dirt
+setblock 219 97 347 stone
+fill 220 20 347 220 97 347 stone
+fill 220 98 347 220 99 347 dirt
+setblock 220 100 347 stone
+fill 221 20 347 221 99 347 stone
+fill 221 100 347 221 101 347 dirt
+setblock 221 102 347 stone
+fill 222 20 347 222 102 347 stone
+fill 222 103 347 222 104 347 dirt
+setblock 222 105 347 stone
+fill 223 20 347 223 104 347 stone
+fill 223 105 347 223 106 347 dirt
+setblock 223 107 347 stone
+fill 224 20 347 224 106 347 stone
+fill 224 107 347 224 108 347 dirt
+setblock 224 109 347 snow
+fill 225 20 347 225 107 347 stone
+fill 225 108 347 225 109 347 dirt
+setblock 225 110 347 snow
+fill 226 20 347 226 107 347 stone
+fill 226 108 347 226 109 347 dirt
+setblock 226 110 347 snow
+fill 227 20 347 227 107 347 stone
+fill 227 108 347 227 109 347 dirt
+setblock 227 110 347 snow
+fill 228 20 347 228 108 347 stone
+fill 228 109 347 228 110 347 dirt
+setblock 228 111 347 snow
+fill 229 20 347 229 108 347 stone
+fill 229 109 347 229 110 347 dirt
+setblock 229 111 347 snow
+fill 230 20 347 230 109 347 stone
+fill 230 110 347 230 111 347 dirt
+setblock 230 112 347 snow
+fill 231 20 347 231 110 347 stone
+fill 231 111 347 231 112 347 dirt
+setblock 231 113 347 snow
+fill 232 20 347 232 110 347 stone
+fill 232 111 347 232 112 347 dirt
+setblock 232 113 347 snow
+fill 233 20 347 233 109 347 stone
+fill 233 110 347 233 111 347 dirt
+setblock 233 112 347 snow
+fill 234 20 347 234 108 347 stone
+fill 234 109 347 234 110 347 dirt
+setblock 234 111 347 snow
+fill 235 20 347 235 106 347 stone
+fill 235 107 347 235 108 347 dirt
+setblock 235 109 347 snow
+fill 236 20 347 236 103 347 stone
+fill 236 104 347 236 105 347 dirt
+setblock 236 106 347 stone
+fill 237 20 347 237 101 347 stone
+fill 237 102 347 237 103 347 dirt
+setblock 237 104 347 stone
+fill 238 20 347 238 99 347 stone
+fill 238 100 347 238 101 347 dirt
+setblock 238 102 347 stone
+fill 239 20 347 239 97 347 stone
+fill 239 98 347 239 99 347 dirt
+setblock 239 100 347 stone
+fill 192 20 346 192 92 346 stone
+fill 192 93 346 192 94 346 dirt
+setblock 192 95 346 stone
+fill 193 20 346 193 91 346 stone
+fill 193 92 346 193 93 346 dirt
+setblock 193 94 346 stone
+fill 194 20 346 194 89 346 stone
+fill 194 90 346 194 91 346 dirt
+setblock 194 92 346 stone
+fill 195 20 346 195 88 346 stone
+fill 195 89 346 195 90 346 dirt
+setblock 195 91 346 grass_block
+fill 196 20 346 196 88 346 stone
+fill 196 89 346 196 90 346 dirt
+setblock 196 91 346 grass_block
+fill 197 20 346 197 88 346 stone
+fill 197 89 346 197 90 346 dirt
+setblock 197 91 346 grass_block
+fill 198 20 346 198 88 346 stone
+fill 198 89 346 198 90 346 dirt
+setblock 198 91 346 grass_block
+fill 199 20 346 199 89 346 stone
+fill 199 90 346 199 91 346 dirt
+setblock 199 92 346 stone
+fill 200 20 346 200 90 346 stone
+fill 200 91 346 200 92 346 dirt
+setblock 200 93 346 stone
+fill 201 20 346 201 91 346 stone
+fill 201 92 346 201 93 346 dirt
+setblock 201 94 346 stone
+fill 202 20 346 202 92 346 stone
+fill 202 93 346 202 94 346 dirt
+setblock 202 95 346 stone
+fill 203 20 346 203 93 346 stone
+fill 203 94 346 203 95 346 dirt
+setblock 203 96 346 stone
+fill 204 20 346 204 94 346 stone
+fill 204 95 346 204 96 346 dirt
+setblock 204 97 346 stone
+fill 205 20 346 205 94 346 stone
+fill 205 95 346 205 96 346 dirt
+setblock 205 97 346 stone
+fill 206 20 346 206 94 346 stone
+fill 206 95 346 206 96 346 dirt
+setblock 206 97 346 stone
+fill 207 20 346 207 93 346 stone
+fill 207 94 346 207 95 346 dirt
+setblock 207 96 346 stone
+fill 208 20 346 208 93 346 stone
+fill 208 94 346 208 95 346 dirt
+setblock 208 96 346 stone
+fill 209 20 346 209 91 346 stone
+fill 209 92 346 209 93 346 dirt
+setblock 209 94 346 stone
+fill 210 20 346 210 91 346 stone
+fill 210 92 346 210 93 346 dirt
+setblock 210 94 346 stone
+fill 211 20 346 211 90 346 stone
+fill 211 91 346 211 92 346 dirt
+setblock 211 93 346 stone
+fill 212 20 346 212 90 346 stone
+fill 212 91 346 212 92 346 dirt
+setblock 212 93 346 stone
+fill 213 20 346 213 90 346 stone
+fill 213 91 346 213 92 346 dirt
+setblock 213 93 346 stone
+fill 214 20 346 214 89 346 stone
+fill 214 90 346 214 91 346 dirt
+setblock 214 92 346 stone
+fill 215 20 346 215 90 346 stone
+fill 215 91 346 215 92 346 dirt
+setblock 215 93 346 stone
+fill 216 20 346 216 90 346 stone
+fill 216 91 346 216 92 346 dirt
+setblock 216 93 346 stone
+fill 217 20 346 217 91 346 stone
+fill 217 92 346 217 93 346 dirt
+setblock 217 94 346 stone
+fill 218 20 346 218 93 346 stone
+fill 218 94 346 218 95 346 dirt
+setblock 218 96 346 stone
+fill 219 20 346 219 95 346 stone
+fill 219 96 346 219 97 346 dirt
+setblock 219 98 346 stone
+fill 220 20 346 220 98 346 stone
+fill 220 99 346 220 100 346 dirt
+setblock 220 101 346 stone
+fill 221 20 346 221 101 346 stone
+fill 221 102 346 221 103 346 dirt
+setblock 221 104 346 stone
+fill 222 20 346 222 104 346 stone
+fill 222 105 346 222 106 346 dirt
+setblock 222 107 346 stone
+fill 223 20 346 223 106 346 stone
+fill 223 107 346 223 108 346 dirt
+setblock 223 109 346 snow
+fill 224 20 346 224 108 346 stone
+fill 224 109 346 224 110 346 dirt
+setblock 224 111 346 snow
+fill 225 20 346 225 109 346 stone
+fill 225 110 346 225 111 346 dirt
+setblock 225 112 346 snow
+fill 226 20 346 226 109 346 stone
+fill 226 110 346 226 111 346 dirt
+setblock 226 112 346 snow
+fill 227 20 346 227 109 346 stone
+fill 227 110 346 227 111 346 dirt
+setblock 227 112 346 snow
+fill 228 20 346 228 109 346 stone
+fill 228 110 346 228 111 346 dirt
+setblock 228 112 346 snow
+fill 229 20 346 229 110 346 stone
+fill 229 111 346 229 112 346 dirt
+setblock 229 113 346 snow
+fill 230 20 346 230 110 346 stone
+fill 230 111 346 230 112 346 dirt
+setblock 230 113 346 snow
+fill 231 20 346 231 110 346 stone
+fill 231 111 346 231 112 346 dirt
+setblock 231 113 346 snow
+fill 232 20 346 232 110 346 stone
+fill 232 111 346 232 112 346 dirt
+setblock 232 113 346 snow
+fill 233 20 346 233 109 346 stone
+fill 233 110 346 233 111 346 dirt
+setblock 233 112 346 snow
+fill 234 20 346 234 107 346 stone
+fill 234 108 346 234 109 346 dirt
+setblock 234 110 346 snow
+fill 235 20 346 235 104 346 stone
+fill 235 105 346 235 106 346 dirt
+setblock 235 107 346 stone
+fill 236 20 346 236 102 346 stone
+fill 236 103 346 236 104 346 dirt
+setblock 236 105 346 stone
+fill 237 20 346 237 99 346 stone
+fill 237 100 346 237 101 346 dirt
+setblock 237 102 346 stone
+fill 238 20 346 238 97 346 stone
+fill 238 98 346 238 99 346 dirt
+setblock 238 100 346 stone
+fill 239 20 346 239 95 346 stone
+fill 239 96 346 239 97 346 dirt
+setblock 239 98 346 stone
+fill 192 20 345 192 89 345 stone
+fill 192 90 345 192 91 345 dirt
+setblock 192 92 345 stone
+fill 193 20 345 193 88 345 stone
+fill 193 89 345 193 90 345 dirt
+setblock 193 91 345 grass_block
+fill 194 20 345 194 87 345 stone
+fill 194 88 345 194 89 345 dirt
+setblock 194 90 345 grass_block
+fill 195 20 345 195 86 345 stone
+fill 195 87 345 195 88 345 dirt
+setblock 195 89 345 grass_block
+fill 196 20 345 196 86 345 stone
+fill 196 87 345 196 88 345 dirt
+setblock 196 89 345 grass_block
+fill 197 20 345 197 86 345 stone
+fill 197 87 345 197 88 345 dirt
+setblock 197 89 345 grass_block
+fill 198 20 345 198 87 345 stone
+fill 198 88 345 198 89 345 dirt
+setblock 198 90 345 grass_block
+fill 199 20 345 199 88 345 stone
+fill 199 89 345 199 90 345 dirt
+setblock 199 91 345 grass_block
+fill 200 20 345 200 89 345 stone
+fill 200 90 345 200 91 345 dirt
+setblock 200 92 345 stone
+fill 201 20 345 201 90 345 stone
+fill 201 91 345 201 92 345 dirt
+setblock 201 93 345 stone
+fill 202 20 345 202 91 345 stone
+fill 202 92 345 202 93 345 dirt
+setblock 202 94 345 stone
+fill 203 20 345 203 93 345 stone
+fill 203 94 345 203 95 345 dirt
+setblock 203 96 345 stone
+fill 204 20 345 204 93 345 stone
+fill 204 94 345 204 95 345 dirt
+setblock 204 96 345 stone
+fill 205 20 345 205 93 345 stone
+fill 205 94 345 205 95 345 dirt
+setblock 205 96 345 stone
+fill 206 20 345 206 93 345 stone
+fill 206 94 345 206 95 345 dirt
+setblock 206 96 345 stone
+fill 207 20 345 207 92 345 stone
+fill 207 93 345 207 94 345 dirt
+setblock 207 95 345 stone
+fill 208 20 345 208 91 345 stone
+fill 208 92 345 208 93 345 dirt
+setblock 208 94 345 stone
+fill 209 20 345 209 91 345 stone
+fill 209 92 345 209 93 345 dirt
+setblock 209 94 345 stone
+fill 210 20 345 210 90 345 stone
+fill 210 91 345 210 92 345 dirt
+setblock 210 93 345 stone
+fill 211 20 345 211 90 345 stone
+fill 211 91 345 211 92 345 dirt
+setblock 211 93 345 stone
+fill 212 20 345 212 90 345 stone
+fill 212 91 345 212 92 345 dirt
+setblock 212 93 345 stone
+fill 213 20 345 213 90 345 stone
+fill 213 91 345 213 92 345 dirt
+setblock 213 93 345 stone
+fill 214 20 345 214 90 345 stone
+fill 214 91 345 214 92 345 dirt
+setblock 214 93 345 stone
+fill 215 20 345 215 91 345 stone
+fill 215 92 345 215 93 345 dirt
+setblock 215 94 345 stone
+fill 216 20 345 216 91 345 stone
+fill 216 92 345 216 93 345 dirt
+setblock 216 94 345 stone
+fill 217 20 345 217 93 345 stone
+fill 217 94 345 217 95 345 dirt
+setblock 217 96 345 stone
+fill 218 20 345 218 94 345 stone
+fill 218 95 345 218 96 345 dirt
+setblock 218 97 345 stone
+fill 219 20 345 219 97 345 stone
+fill 219 98 345 219 99 345 dirt
+setblock 219 100 345 stone
+fill 220 20 345 220 100 345 stone
+fill 220 101 345 220 102 345 dirt
+setblock 220 103 345 stone
+fill 221 20 345 221 102 345 stone
+fill 221 103 345 221 104 345 dirt
+setblock 221 105 345 stone
+fill 222 20 345 222 105 345 stone
+fill 222 106 345 222 107 345 dirt
+setblock 222 108 345 snow
+fill 223 20 345 223 107 345 stone
+fill 223 108 345 223 109 345 dirt
+setblock 223 110 345 snow
+fill 224 20 345 224 109 345 stone
+fill 224 110 345 224 111 345 dirt
+setblock 224 112 345 snow
+fill 225 20 345 225 110 345 stone
+fill 225 111 345 225 112 345 dirt
+setblock 225 113 345 snow
+fill 226 20 345 226 110 345 stone
+fill 226 111 345 226 112 345 dirt
+setblock 226 113 345 snow
+fill 227 20 345 227 111 345 stone
+fill 227 112 345 227 113 345 dirt
+setblock 227 114 345 snow
+fill 228 20 345 228 111 345 stone
+fill 228 112 345 228 113 345 dirt
+setblock 228 114 345 snow
+fill 229 20 345 229 111 345 stone
+fill 229 112 345 229 113 345 dirt
+setblock 229 114 345 snow
+fill 230 20 345 230 111 345 stone
+fill 230 112 345 230 113 345 dirt
+setblock 230 114 345 snow
+fill 231 20 345 231 110 345 stone
+fill 231 111 345 231 112 345 dirt
+setblock 231 113 345 snow
+fill 232 20 345 232 110 345 stone
+fill 232 111 345 232 112 345 dirt
+setblock 232 113 345 snow
+fill 233 20 345 233 108 345 stone
+fill 233 109 345 233 110 345 dirt
+setblock 233 111 345 snow
+fill 234 20 345 234 106 345 stone
+fill 234 107 345 234 108 345 dirt
+setblock 234 109 345 snow
+fill 235 20 345 235 103 345 stone
+fill 235 104 345 235 105 345 dirt
+setblock 235 106 345 stone
+fill 236 20 345 236 100 345 stone
+fill 236 101 345 236 102 345 dirt
+setblock 236 103 345 stone
+fill 237 20 345 237 97 345 stone
+fill 237 98 345 237 99 345 dirt
+setblock 237 100 345 stone
+fill 238 20 345 238 94 345 stone
+fill 238 95 345 238 96 345 dirt
+setblock 238 97 345 stone
+fill 239 20 345 239 92 345 stone
+fill 239 93 345 239 94 345 dirt
+setblock 239 95 345 stone
+fill 192 20 344 192 87 344 stone
+fill 192 88 344 192 89 344 dirt
+setblock 192 90 344 grass_block
+fill 193 20 344 193 86 344 stone
+fill 193 87 344 193 88 344 dirt
+setblock 193 89 344 grass_block
+fill 194 20 344 194 85 344 stone
+fill 194 86 344 194 87 344 dirt
+setblock 194 88 344 grass_block
+fill 195 20 344 195 85 344 stone
+fill 195 86 344 195 87 344 dirt
+setblock 195 88 344 grass_block
+fill 196 20 344 196 85 344 stone
+fill 196 86 344 196 87 344 dirt
+setblock 196 88 344 grass_block
+fill 197 20 344 197 85 344 stone
+fill 197 86 344 197 87 344 dirt
+setblock 197 88 344 grass_block
+fill 198 20 344 198 86 344 stone
+fill 198 87 344 198 88 344 dirt
+setblock 198 89 344 grass_block
+fill 199 20 344 199 88 344 stone
+fill 199 89 344 199 90 344 dirt
+setblock 199 91 344 grass_block
+fill 200 20 344 200 89 344 stone
+fill 200 90 344 200 91 344 dirt
+setblock 200 92 344 stone
+fill 201 20 344 201 91 344 stone
+fill 201 92 344 201 93 344 dirt
+setblock 201 94 344 stone
+fill 202 20 344 202 92 344 stone
+fill 202 93 344 202 94 344 dirt
+setblock 202 95 344 stone
+fill 203 20 344 203 93 344 stone
+fill 203 94 344 203 95 344 dirt
+setblock 203 96 344 stone
+fill 204 20 344 204 93 344 stone
+fill 204 94 344 204 95 344 dirt
+setblock 204 96 344 stone
+fill 205 20 344 205 93 344 stone
+fill 205 94 344 205 95 344 dirt
+setblock 205 96 344 stone
+fill 206 20 344 206 93 344 stone
+fill 206 94 344 206 95 344 dirt
+setblock 206 96 344 stone
+fill 207 20 344 207 92 344 stone
+fill 207 93 344 207 94 344 dirt
+setblock 207 95 344 stone
+fill 208 20 344 208 91 344 stone
+fill 208 92 344 208 93 344 dirt
+setblock 208 94 344 stone
+fill 209 20 344 209 91 344 stone
+fill 209 92 344 209 93 344 dirt
+setblock 209 94 344 stone
+fill 210 20 344 210 91 344 stone
+fill 210 92 344 210 93 344 dirt
+setblock 210 94 344 stone
+fill 211 20 344 211 91 344 stone
+fill 211 92 344 211 93 344 dirt
+setblock 211 94 344 stone
+fill 212 20 344 212 91 344 stone
+fill 212 92 344 212 93 344 dirt
+setblock 212 94 344 stone
+fill 213 20 344 213 91 344 stone
+fill 213 92 344 213 93 344 dirt
+setblock 213 94 344 stone
+fill 214 20 344 214 92 344 stone
+fill 214 93 344 214 94 344 dirt
+setblock 214 95 344 stone
+fill 215 20 344 215 92 344 stone
+fill 215 93 344 215 94 344 dirt
+setblock 215 95 344 stone
+fill 216 20 344 216 93 344 stone
+fill 216 94 344 216 95 344 dirt
+setblock 216 96 344 stone
+fill 217 20 344 217 94 344 stone
+fill 217 95 344 217 96 344 dirt
+setblock 217 97 344 stone
+fill 218 20 344 218 96 344 stone
+fill 218 97 344 218 98 344 dirt
+setblock 218 99 344 stone
+fill 219 20 344 219 98 344 stone
+fill 219 99 344 219 100 344 dirt
+setblock 219 101 344 stone
+fill 220 20 344 220 101 344 stone
+fill 220 102 344 220 103 344 dirt
+setblock 220 104 344 stone
+fill 221 20 344 221 103 344 stone
+fill 221 104 344 221 105 344 dirt
+setblock 221 106 344 stone
+fill 222 20 344 222 106 344 stone
+fill 222 107 344 222 108 344 dirt
+setblock 222 109 344 snow
+fill 223 20 344 223 108 344 stone
+fill 223 109 344 223 110 344 dirt
+setblock 223 111 344 snow
+fill 224 20 344 224 109 344 stone
+fill 224 110 344 224 111 344 dirt
+setblock 224 112 344 snow
+fill 225 20 344 225 111 344 stone
+fill 225 112 344 225 113 344 dirt
+setblock 225 114 344 snow
+fill 226 20 344 226 111 344 stone
+fill 226 112 344 226 113 344 dirt
+setblock 226 114 344 snow
+fill 227 20 344 227 112 344 stone
+fill 227 113 344 227 114 344 dirt
+setblock 227 115 344 snow
+fill 228 20 344 228 112 344 stone
+fill 228 113 344 228 114 344 dirt
+setblock 228 115 344 snow
+fill 229 20 344 229 111 344 stone
+fill 229 112 344 229 113 344 dirt
+setblock 229 114 344 snow
+fill 230 20 344 230 111 344 stone
+fill 230 112 344 230 113 344 dirt
+setblock 230 114 344 snow
+fill 231 20 344 231 110 344 stone
+fill 231 111 344 231 112 344 dirt
+setblock 231 113 344 snow
+fill 232 20 344 232 109 344 stone
+fill 232 110 344 232 111 344 dirt
+setblock 232 112 344 snow
+fill 233 20 344 233 107 344 stone
+fill 233 108 344 233 109 344 dirt
+setblock 233 110 344 snow
+fill 234 20 344 234 104 344 stone
+fill 234 105 344 234 106 344 dirt
+setblock 234 107 344 stone
+fill 235 20 344 235 101 344 stone
+fill 235 102 344 235 103 344 dirt
+setblock 235 104 344 stone
+fill 236 20 344 236 99 344 stone
+fill 236 100 344 236 101 344 dirt
+setblock 236 102 344 stone
+fill 237 20 344 237 96 344 stone
+fill 237 97 344 237 98 344 dirt
+setblock 237 99 344 stone
+fill 238 20 344 238 93 344 stone
+fill 238 94 344 238 95 344 dirt
+setblock 238 96 344 stone
+fill 239 20 344 239 90 344 stone
+fill 239 91 344 239 92 344 dirt
+setblock 239 93 344 stone
+fill 192 20 343 192 85 343 stone
+fill 192 86 343 192 87 343 dirt
+setblock 192 88 343 grass_block
+fill 193 20 343 193 85 343 stone
+fill 193 86 343 193 87 343 dirt
+setblock 193 88 343 grass_block
+fill 194 20 343 194 85 343 stone
+fill 194 86 343 194 87 343 dirt
+setblock 194 88 343 grass_block
+fill 195 20 343 195 85 343 stone
+fill 195 86 343 195 87 343 dirt
+setblock 195 88 343 grass_block
+fill 196 20 343 196 85 343 stone
+fill 196 86 343 196 87 343 dirt
+setblock 196 88 343 grass_block
+fill 197 20 343 197 87 343 stone
+fill 197 88 343 197 89 343 dirt
+setblock 197 90 343 grass_block
+fill 198 20 343 198 88 343 stone
+fill 198 89 343 198 90 343 dirt
+setblock 198 91 343 grass_block
+fill 199 20 343 199 89 343 stone
+fill 199 90 343 199 91 343 dirt
+setblock 199 92 343 stone
+fill 200 20 343 200 91 343 stone
+fill 200 92 343 200 93 343 dirt
+setblock 200 94 343 stone
+fill 201 20 343 201 92 343 stone
+fill 201 93 343 201 94 343 dirt
+setblock 201 95 343 stone
+fill 202 20 343 202 93 343 stone
+fill 202 94 343 202 95 343 dirt
+setblock 202 96 343 stone
+fill 203 20 343 203 94 343 stone
+fill 203 95 343 203 96 343 dirt
+setblock 203 97 343 stone
+fill 204 20 343 204 95 343 stone
+fill 204 96 343 204 97 343 dirt
+setblock 204 98 343 stone
+fill 205 20 343 205 94 343 stone
+fill 205 95 343 205 96 343 dirt
+setblock 205 97 343 stone
+fill 206 20 343 206 94 343 stone
+fill 206 95 343 206 96 343 dirt
+setblock 206 97 343 stone
+fill 207 20 343 207 93 343 stone
+fill 207 94 343 207 95 343 dirt
+setblock 207 96 343 stone
+fill 208 20 343 208 92 343 stone
+fill 208 93 343 208 94 343 dirt
+setblock 208 95 343 stone
+fill 209 20 343 209 92 343 stone
+fill 209 93 343 209 94 343 dirt
+setblock 209 95 343 stone
+fill 210 20 343 210 92 343 stone
+fill 210 93 343 210 94 343 dirt
+setblock 210 95 343 stone
+fill 211 20 343 211 92 343 stone
+fill 211 93 343 211 94 343 dirt
+setblock 211 95 343 stone
+fill 212 20 343 212 92 343 stone
+fill 212 93 343 212 94 343 dirt
+setblock 212 95 343 stone
+fill 213 20 343 213 93 343 stone
+fill 213 94 343 213 95 343 dirt
+setblock 213 96 343 stone
+fill 214 20 343 214 93 343 stone
+fill 214 94 343 214 95 343 dirt
+setblock 214 96 343 stone
+fill 215 20 343 215 94 343 stone
+fill 215 95 343 215 96 343 dirt
+setblock 215 97 343 stone
+fill 216 20 343 216 95 343 stone
+fill 216 96 343 216 97 343 dirt
+setblock 216 98 343 stone
+fill 217 20 343 217 96 343 stone
+fill 217 97 343 217 98 343 dirt
+setblock 217 99 343 stone
+fill 218 20 343 218 97 343 stone
+fill 218 98 343 218 99 343 dirt
+setblock 218 100 343 stone
+fill 219 20 343 219 99 343 stone
+fill 219 100 343 219 101 343 dirt
+setblock 219 102 343 stone
+fill 220 20 343 220 101 343 stone
+fill 220 102 343 220 103 343 dirt
+setblock 220 104 343 stone
+fill 221 20 343 221 103 343 stone
+fill 221 104 343 221 105 343 dirt
+setblock 221 106 343 stone
+fill 222 20 343 222 106 343 stone
+fill 222 107 343 222 108 343 dirt
+setblock 222 109 343 snow
+fill 223 20 343 223 108 343 stone
+fill 223 109 343 223 110 343 dirt
+setblock 223 111 343 snow
+fill 224 20 343 224 109 343 stone
+fill 224 110 343 224 111 343 dirt
+setblock 224 112 343 snow
+fill 225 20 343 225 111 343 stone
+fill 225 112 343 225 113 343 dirt
+setblock 225 114 343 snow
+fill 226 20 343 226 112 343 stone
+fill 226 113 343 226 114 343 dirt
+setblock 226 115 343 snow
+fill 227 20 343 227 112 343 stone
+fill 227 113 343 227 114 343 dirt
+setblock 227 115 343 snow
+fill 228 20 343 228 112 343 stone
+fill 228 113 343 228 114 343 dirt
+setblock 228 115 343 snow
+fill 229 20 343 229 112 343 stone
+fill 229 113 343 229 114 343 dirt
+setblock 229 115 343 snow
+fill 230 20 343 230 111 343 stone
+fill 230 112 343 230 113 343 dirt
+setblock 230 114 343 snow
+fill 231 20 343 231 109 343 stone
+fill 231 110 343 231 111 343 dirt
+setblock 231 112 343 snow
+fill 232 20 343 232 108 343 stone
+fill 232 109 343 232 110 343 dirt
+setblock 232 111 343 snow
+fill 233 20 343 233 105 343 stone
+fill 233 106 343 233 107 343 dirt
+setblock 233 108 343 snow
+fill 234 20 343 234 102 343 stone
+fill 234 103 343 234 104 343 dirt
+setblock 234 105 343 stone
+fill 235 20 343 235 100 343 stone
+fill 235 101 343 235 102 343 dirt
+setblock 235 103 343 stone
+fill 236 20 343 236 97 343 stone
+fill 236 98 343 236 99 343 dirt
+setblock 236 100 343 stone
+fill 237 20 343 237 94 343 stone
+fill 237 95 343 237 96 343 dirt
+setblock 237 97 343 stone
+fill 238 20 343 238 91 343 stone
+fill 238 92 343 238 93 343 dirt
+setblock 238 94 343 stone
+fill 239 20 343 239 88 343 stone
+fill 239 89 343 239 90 343 dirt
+setblock 239 91 343 grass_block
+fill 192 20 342 192 85 342 stone
+fill 192 86 342 192 87 342 dirt
+setblock 192 88 342 grass_block
+fill 193 20 342 193 85 342 stone
+fill 193 86 342 193 87 342 dirt
+setblock 193 88 342 grass_block
+fill 194 20 342 194 86 342 stone
+fill 194 87 342 194 88 342 dirt
+setblock 194 89 342 grass_block
+fill 195 20 342 195 87 342 stone
+fill 195 88 342 195 89 342 dirt
+setblock 195 90 342 grass_block
+fill 196 20 342 196 88 342 stone
+fill 196 89 342 196 90 342 dirt
+setblock 196 91 342 grass_block
+fill 197 20 342 197 89 342 stone
+fill 197 90 342 197 91 342 dirt
+setblock 197 92 342 stone
+fill 198 20 342 198 90 342 stone
+fill 198 91 342 198 92 342 dirt
+setblock 198 93 342 stone
+fill 199 20 342 199 91 342 stone
+fill 199 92 342 199 93 342 dirt
+setblock 199 94 342 stone
+fill 200 20 342 200 93 342 stone
+fill 200 94 342 200 95 342 dirt
+setblock 200 96 342 stone
+fill 201 20 342 201 94 342 stone
+fill 201 95 342 201 96 342 dirt
+setblock 201 97 342 stone
+fill 202 20 342 202 95 342 stone
+fill 202 96 342 202 97 342 dirt
+setblock 202 98 342 stone
+fill 203 20 342 203 96 342 stone
+fill 203 97 342 203 98 342 dirt
+setblock 203 99 342 stone
+fill 204 20 342 204 97 342 stone
+fill 204 98 342 204 99 342 dirt
+setblock 204 100 342 stone
+fill 205 20 342 205 96 342 stone
+fill 205 97 342 205 98 342 dirt
+setblock 205 99 342 stone
+fill 206 20 342 206 95 342 stone
+fill 206 96 342 206 97 342 dirt
+setblock 206 98 342 stone
+fill 207 20 342 207 94 342 stone
+fill 207 95 342 207 96 342 dirt
+setblock 207 97 342 stone
+fill 208 20 342 208 93 342 stone
+fill 208 94 342 208 95 342 dirt
+setblock 208 96 342 stone
+fill 209 20 342 209 93 342 stone
+fill 209 94 342 209 95 342 dirt
+setblock 209 96 342 stone
+fill 210 20 342 210 93 342 stone
+fill 210 94 342 210 95 342 dirt
+setblock 210 96 342 stone
+fill 211 20 342 211 93 342 stone
+fill 211 94 342 211 95 342 dirt
+setblock 211 96 342 stone
+fill 212 20 342 212 94 342 stone
+fill 212 95 342 212 96 342 dirt
+setblock 212 97 342 stone
+fill 213 20 342 213 95 342 stone
+fill 213 96 342 213 97 342 dirt
+setblock 213 98 342 stone
+fill 214 20 342 214 96 342 stone
+fill 214 97 342 214 98 342 dirt
+setblock 214 99 342 stone
+fill 215 20 342 215 96 342 stone
+fill 215 97 342 215 98 342 dirt
+setblock 215 99 342 stone
+fill 216 20 342 216 97 342 stone
+fill 216 98 342 216 99 342 dirt
+setblock 216 100 342 stone
+fill 217 20 342 217 98 342 stone
+fill 217 99 342 217 100 342 dirt
+setblock 217 101 342 stone
+fill 218 20 342 218 99 342 stone
+fill 218 100 342 218 101 342 dirt
+setblock 218 102 342 stone
+fill 219 20 342 219 101 342 stone
+fill 219 102 342 219 103 342 dirt
+setblock 219 104 342 stone
+fill 220 20 342 220 102 342 stone
+fill 220 103 342 220 104 342 dirt
+setblock 220 105 342 stone
+fill 221 20 342 221 104 342 stone
+fill 221 105 342 221 106 342 dirt
+setblock 221 107 342 stone
+fill 222 20 342 222 106 342 stone
+fill 222 107 342 222 108 342 dirt
+setblock 222 109 342 snow
+fill 223 20 342 223 108 342 stone
+fill 223 109 342 223 110 342 dirt
+setblock 223 111 342 snow
+fill 224 20 342 224 109 342 stone
+fill 224 110 342 224 111 342 dirt
+setblock 224 112 342 snow
+fill 225 20 342 225 111 342 stone
+fill 225 112 342 225 113 342 dirt
+setblock 225 114 342 snow
+fill 226 20 342 226 112 342 stone
+fill 226 113 342 226 114 342 dirt
+setblock 226 115 342 snow
+fill 227 20 342 227 112 342 stone
+fill 227 113 342 227 114 342 dirt
+setblock 227 115 342 snow
+fill 228 20 342 228 112 342 stone
+fill 228 113 342 228 114 342 dirt
+setblock 228 115 342 snow
+fill 229 20 342 229 111 342 stone
+fill 229 112 342 229 113 342 dirt
+setblock 229 114 342 snow
+fill 230 20 342 230 110 342 stone
+fill 230 111 342 230 112 342 dirt
+setblock 230 113 342 snow
+fill 231 20 342 231 108 342 stone
+fill 231 109 342 231 110 342 dirt
+setblock 231 111 342 snow
+fill 232 20 342 232 106 342 stone
+fill 232 107 342 232 108 342 dirt
+setblock 232 109 342 snow
+fill 233 20 342 233 103 342 stone
+fill 233 104 342 233 105 342 dirt
+setblock 233 106 342 stone
+fill 234 20 342 234 101 342 stone
+fill 234 102 342 234 103 342 dirt
+setblock 234 104 342 stone
+fill 235 20 342 235 98 342 stone
+fill 235 99 342 235 100 342 dirt
+setblock 235 101 342 stone
+fill 236 20 342 236 95 342 stone
+fill 236 96 342 236 97 342 dirt
+setblock 236 98 342 stone
+fill 237 20 342 237 92 342 stone
+fill 237 93 342 237 94 342 dirt
+setblock 237 95 342 stone
+fill 238 20 342 238 89 342 stone
+fill 238 90 342 238 91 342 dirt
+setblock 238 92 342 stone
+fill 239 20 342 239 86 342 stone
+fill 239 87 342 239 88 342 dirt
+setblock 239 89 342 grass_block
+fill 192 20 341 192 85 341 stone
+fill 192 86 341 192 87 341 dirt
+setblock 192 88 341 grass_block
+fill 193 20 341 193 86 341 stone
+fill 193 87 341 193 88 341 dirt
+setblock 193 89 341 grass_block
+fill 194 20 341 194 88 341 stone
+fill 194 89 341 194 90 341 dirt
+setblock 194 91 341 grass_block
+fill 195 20 341 195 89 341 stone
+fill 195 90 341 195 91 341 dirt
+setblock 195 92 341 stone
+fill 196 20 341 196 91 341 stone
+fill 196 92 341 196 93 341 dirt
+setblock 196 94 341 stone
+fill 197 20 341 197 92 341 stone
+fill 197 93 341 197 94 341 dirt
+setblock 197 95 341 stone
+fill 198 20 341 198 93 341 stone
+fill 198 94 341 198 95 341 dirt
+setblock 198 96 341 stone
+fill 199 20 341 199 95 341 stone
+fill 199 96 341 199 97 341 dirt
+setblock 199 98 341 stone
+fill 200 20 341 200 96 341 stone
+fill 200 97 341 200 98 341 dirt
+setblock 200 99 341 stone
+fill 201 20 341 201 97 341 stone
+fill 201 98 341 201 99 341 dirt
+setblock 201 100 341 stone
+fill 202 20 341 202 98 341 stone
+fill 202 99 341 202 100 341 dirt
+setblock 202 101 341 stone
+fill 203 20 341 203 98 341 stone
+fill 203 99 341 203 100 341 dirt
+setblock 203 101 341 stone
+fill 204 20 341 204 98 341 stone
+fill 204 99 341 204 100 341 dirt
+setblock 204 101 341 stone
+fill 205 20 341 205 97 341 stone
+fill 205 98 341 205 99 341 dirt
+setblock 205 100 341 stone
+fill 206 20 341 206 97 341 stone
+fill 206 98 341 206 99 341 dirt
+setblock 206 100 341 stone
+fill 207 20 341 207 95 341 stone
+fill 207 96 341 207 97 341 dirt
+setblock 207 98 341 stone
+fill 208 20 341 208 94 341 stone
+fill 208 95 341 208 96 341 dirt
+setblock 208 97 341 stone
+fill 209 20 341 209 94 341 stone
+fill 209 95 341 209 96 341 dirt
+setblock 209 97 341 stone
+fill 210 20 341 210 94 341 stone
+fill 210 95 341 210 96 341 dirt
+setblock 210 97 341 stone
+fill 211 20 341 211 94 341 stone
+fill 211 95 341 211 96 341 dirt
+setblock 211 97 341 stone
+fill 212 20 341 212 95 341 stone
+fill 212 96 341 212 97 341 dirt
+setblock 212 98 341 stone
+fill 213 20 341 213 97 341 stone
+fill 213 98 341 213 99 341 dirt
+setblock 213 100 341 stone
+fill 214 20 341 214 97 341 stone
+fill 214 98 341 214 99 341 dirt
+setblock 214 100 341 stone
+fill 215 20 341 215 98 341 stone
+fill 215 99 341 215 100 341 dirt
+setblock 215 101 341 stone
+fill 216 20 341 216 99 341 stone
+fill 216 100 341 216 101 341 dirt
+setblock 216 102 341 stone
+fill 217 20 341 217 100 341 stone
+fill 217 101 341 217 102 341 dirt
+setblock 217 103 341 stone
+fill 218 20 341 218 101 341 stone
+fill 218 102 341 218 103 341 dirt
+setblock 218 104 341 stone
+fill 219 20 341 219 102 341 stone
+fill 219 103 341 219 104 341 dirt
+setblock 219 105 341 stone
+fill 220 20 341 220 103 341 stone
+fill 220 104 341 220 105 341 dirt
+setblock 220 106 341 stone
+fill 221 20 341 221 105 341 stone
+fill 221 106 341 221 107 341 dirt
+setblock 221 108 341 snow
+fill 222 20 341 222 106 341 stone
+fill 222 107 341 222 108 341 dirt
+setblock 222 109 341 snow
+fill 223 20 341 223 107 341 stone
+fill 223 108 341 223 109 341 dirt
+setblock 223 110 341 snow
+fill 224 20 341 224 109 341 stone
+fill 224 110 341 224 111 341 dirt
+setblock 224 112 341 snow
+fill 225 20 341 225 110 341 stone
+fill 225 111 341 225 112 341 dirt
+setblock 225 113 341 snow
+fill 226 20 341 226 111 341 stone
+fill 226 112 341 226 113 341 dirt
+setblock 226 114 341 snow
+fill 227 20 341 227 112 341 stone
+fill 227 113 341 227 114 341 dirt
+setblock 227 115 341 snow
+fill 228 20 341 228 112 341 stone
+fill 228 113 341 228 114 341 dirt
+setblock 228 115 341 snow
+fill 229 20 341 229 111 341 stone
+fill 229 112 341 229 113 341 dirt
+setblock 229 114 341 snow
+fill 230 20 341 230 109 341 stone
+fill 230 110 341 230 111 341 dirt
+setblock 230 112 341 snow
+fill 231 20 341 231 107 341 stone
+fill 231 108 341 231 109 341 dirt
+setblock 231 110 341 snow
+fill 232 20 341 232 104 341 stone
+fill 232 105 341 232 106 341 dirt
+setblock 232 107 341 stone
+fill 233 20 341 233 101 341 stone
+fill 233 102 341 233 103 341 dirt
+setblock 233 104 341 stone
+fill 234 20 341 234 98 341 stone
+fill 234 99 341 234 100 341 dirt
+setblock 234 101 341 stone
+fill 235 20 341 235 96 341 stone
+fill 235 97 341 235 98 341 dirt
+setblock 235 99 341 stone
+fill 236 20 341 236 93 341 stone
+fill 236 94 341 236 95 341 dirt
+setblock 236 96 341 stone
+fill 237 20 341 237 90 341 stone
+fill 237 91 341 237 92 341 dirt
+setblock 237 93 341 stone
+fill 238 20 341 238 87 341 stone
+fill 238 88 341 238 89 341 dirt
+setblock 238 90 341 grass_block
+fill 239 20 341 239 85 341 stone
+fill 239 86 341 239 87 341 dirt
+setblock 239 88 341 grass_block
+fill 192 20 340 192 87 340 stone
+fill 192 88 340 192 89 340 dirt
+setblock 192 90 340 grass_block
+fill 193 20 340 193 89 340 stone
+fill 193 90 340 193 91 340 dirt
+setblock 193 92 340 stone
+fill 194 20 340 194 91 340 stone
+fill 194 92 340 194 93 340 dirt
+setblock 194 94 340 stone
+fill 195 20 340 195 93 340 stone
+fill 195 94 340 195 95 340 dirt
+setblock 195 96 340 stone
+fill 196 20 340 196 94 340 stone
+fill 196 95 340 196 96 340 dirt
+setblock 196 97 340 stone
+fill 197 20 340 197 96 340 stone
+fill 197 97 340 197 98 340 dirt
+setblock 197 99 340 stone
+fill 198 20 340 198 97 340 stone
+fill 198 98 340 198 99 340 dirt
+setblock 198 100 340 stone
+fill 199 20 340 199 99 340 stone
+fill 199 100 340 199 101 340 dirt
+setblock 199 102 340 stone
+fill 200 20 340 200 100 340 stone
+fill 200 101 340 200 102 340 dirt
+setblock 200 103 340 stone
+fill 201 20 340 201 100 340 stone
+fill 201 101 340 201 102 340 dirt
+setblock 201 103 340 stone
+fill 202 20 340 202 100 340 stone
+fill 202 101 340 202 102 340 dirt
+setblock 202 103 340 stone
+fill 203 20 340 203 100 340 stone
+fill 203 101 340 203 102 340 dirt
+setblock 203 103 340 stone
+fill 204 20 340 204 99 340 stone
+fill 204 100 340 204 101 340 dirt
+setblock 204 102 340 stone
+fill 205 20 340 205 98 340 stone
+fill 205 99 340 205 100 340 dirt
+setblock 205 101 340 stone
+fill 206 20 340 206 97 340 stone
+fill 206 98 340 206 99 340 dirt
+setblock 206 100 340 stone
+fill 207 20 340 207 95 340 stone
+fill 207 96 340 207 97 340 dirt
+setblock 207 98 340 stone
+fill 208 20 340 208 94 340 stone
+fill 208 95 340 208 96 340 dirt
+setblock 208 97 340 stone
+fill 209 20 340 209 94 340 stone
+fill 209 95 340 209 96 340 dirt
+setblock 209 97 340 stone
+fill 210 20 340 210 94 340 stone
+fill 210 95 340 210 96 340 dirt
+setblock 210 97 340 stone
+fill 211 20 340 211 95 340 stone
+fill 211 96 340 211 97 340 dirt
+setblock 211 98 340 stone
+fill 212 20 340 212 97 340 stone
+fill 212 98 340 212 99 340 dirt
+setblock 212 100 340 stone
+fill 213 20 340 213 98 340 stone
+fill 213 99 340 213 100 340 dirt
+setblock 213 101 340 stone
+fill 214 20 340 214 99 340 stone
+fill 214 100 340 214 101 340 dirt
+setblock 214 102 340 stone
+fill 215 20 340 215 100 340 stone
+fill 215 101 340 215 102 340 dirt
+setblock 215 103 340 stone
+fill 216 20 340 216 101 340 stone
+fill 216 102 340 216 103 340 dirt
+setblock 216 104 340 stone
+fill 217 20 340 217 102 340 stone
+fill 217 103 340 217 104 340 dirt
+setblock 217 105 340 stone
+fill 218 20 340 218 103 340 stone
+fill 218 104 340 218 105 340 dirt
+setblock 218 106 340 stone
+fill 219 20 340 219 104 340 stone
+fill 219 105 340 219 106 340 dirt
+setblock 219 107 340 stone
+fill 220 20 340 220 105 340 stone
+fill 220 106 340 220 107 340 dirt
+setblock 220 108 340 snow
+fill 221 20 340 221 106 340 stone
+fill 221 107 340 221 108 340 dirt
+setblock 221 109 340 snow
+fill 222 20 340 222 107 340 stone
+fill 222 108 340 222 109 340 dirt
+setblock 222 110 340 snow
+fill 223 20 340 223 108 340 stone
+fill 223 109 340 223 110 340 dirt
+setblock 223 111 340 snow
+fill 224 20 340 224 109 340 stone
+fill 224 110 340 224 111 340 dirt
+setblock 224 112 340 snow
+fill 225 20 340 225 110 340 stone
+fill 225 111 340 225 112 340 dirt
+setblock 225 113 340 snow
+fill 226 20 340 226 111 340 stone
+fill 226 112 340 226 113 340 dirt
+setblock 226 114 340 snow
+fill 227 20 340 227 111 340 stone
+fill 227 112 340 227 113 340 dirt
+setblock 227 114 340 snow
+fill 228 20 340 228 111 340 stone
+fill 228 112 340 228 113 340 dirt
+setblock 228 114 340 snow
+fill 229 20 340 229 110 340 stone
+fill 229 111 340 229 112 340 dirt
+setblock 229 113 340 snow
+fill 230 20 340 230 108 340 stone
+fill 230 109 340 230 110 340 dirt
+setblock 230 111 340 snow
+fill 231 20 340 231 106 340 stone
+fill 231 107 340 231 108 340 dirt
+setblock 231 109 340 snow
+fill 232 20 340 232 103 340 stone
+fill 232 104 340 232 105 340 dirt
+setblock 232 106 340 stone
+fill 233 20 340 233 100 340 stone
+fill 233 101 340 233 102 340 dirt
+setblock 233 103 340 stone
+fill 234 20 340 234 97 340 stone
+fill 234 98 340 234 99 340 dirt
+setblock 234 100 340 stone
+fill 235 20 340 235 94 340 stone
+fill 235 95 340 235 96 340 dirt
+setblock 235 97 340 stone
+fill 236 20 340 236 91 340 stone
+fill 236 92 340 236 93 340 dirt
+setblock 236 94 340 stone
+fill 237 20 340 237 88 340 stone
+fill 237 89 340 237 90 340 dirt
+setblock 237 91 340 grass_block
+fill 238 20 340 238 85 340 stone
+fill 238 86 340 238 87 340 dirt
+setblock 238 88 340 grass_block
+fill 239 20 340 239 83 340 stone
+fill 239 84 340 239 85 340 dirt
+setblock 239 86 340 grass_block
+fill 192 20 339 192 89 339 stone
+fill 192 90 339 192 91 339 dirt
+setblock 192 92 339 stone
+fill 193 20 339 193 92 339 stone
+fill 193 93 339 193 94 339 dirt
+setblock 193 95 339 stone
+fill 194 20 339 194 94 339 stone
+fill 194 95 339 194 96 339 dirt
+setblock 194 97 339 stone
+fill 195 20 339 195 97 339 stone
+fill 195 98 339 195 99 339 dirt
+setblock 195 100 339 stone
+fill 196 20 339 196 99 339 stone
+fill 196 100 339 196 101 339 dirt
+setblock 196 102 339 stone
+fill 197 20 339 197 100 339 stone
+fill 197 101 339 197 102 339 dirt
+setblock 197 103 339 stone
+fill 198 20 339 198 101 339 stone
+fill 198 102 339 198 103 339 dirt
+setblock 198 104 339 stone
+fill 199 20 339 199 101 339 stone
+fill 199 102 339 199 103 339 dirt
+setblock 199 104 339 stone
+fill 200 20 339 200 102 339 stone
+fill 200 103 339 200 104 339 dirt
+setblock 200 105 339 stone
+fill 201 20 339 201 102 339 stone
+fill 201 103 339 201 104 339 dirt
+setblock 201 105 339 stone
+fill 202 20 339 202 101 339 stone
+fill 202 102 339 202 103 339 dirt
+setblock 202 104 339 stone
+fill 203 20 339 203 101 339 stone
+fill 203 102 339 203 103 339 dirt
+setblock 203 104 339 stone
+fill 204 20 339 204 99 339 stone
+fill 204 100 339 204 101 339 dirt
+setblock 204 102 339 stone
+fill 205 20 339 205 98 339 stone
+fill 205 99 339 205 100 339 dirt
+setblock 205 101 339 stone
+fill 206 20 339 206 96 339 stone
+fill 206 97 339 206 98 339 dirt
+setblock 206 99 339 stone
+fill 207 20 339 207 95 339 stone
+fill 207 96 339 207 97 339 dirt
+setblock 207 98 339 stone
+fill 208 20 339 208 94 339 stone
+fill 208 95 339 208 96 339 dirt
+setblock 208 97 339 stone
+fill 209 20 339 209 93 339 stone
+fill 209 94 339 209 95 339 dirt
+setblock 209 96 339 stone
+fill 210 20 339 210 94 339 stone
+fill 210 95 339 210 96 339 dirt
+setblock 210 97 339 stone
+fill 211 20 339 211 96 339 stone
+fill 211 97 339 211 98 339 dirt
+setblock 211 99 339 stone
+fill 212 20 339 212 97 339 stone
+fill 212 98 339 212 99 339 dirt
+setblock 212 100 339 stone
+fill 213 20 339 213 99 339 stone
+fill 213 100 339 213 101 339 dirt
+setblock 213 102 339 stone
+fill 214 20 339 214 101 339 stone
+fill 214 102 339 214 103 339 dirt
+setblock 214 104 339 stone
+fill 215 20 339 215 102 339 stone
+fill 215 103 339 215 104 339 dirt
+setblock 215 105 339 stone
+fill 216 20 339 216 104 339 stone
+fill 216 105 339 216 106 339 dirt
+setblock 216 107 339 stone
+fill 217 20 339 217 105 339 stone
+fill 217 106 339 217 107 339 dirt
+setblock 217 108 339 snow
+fill 218 20 339 218 106 339 stone
+fill 218 107 339 218 108 339 dirt
+setblock 218 109 339 snow
+fill 219 20 339 219 107 339 stone
+fill 219 108 339 219 109 339 dirt
+setblock 219 110 339 snow
+fill 220 20 339 220 107 339 stone
+fill 220 108 339 220 109 339 dirt
+setblock 220 110 339 snow
+fill 221 20 339 221 107 339 stone
+fill 221 108 339 221 109 339 dirt
+setblock 221 110 339 snow
+fill 222 20 339 222 108 339 stone
+fill 222 109 339 222 110 339 dirt
+setblock 222 111 339 snow
+fill 223 20 339 223 108 339 stone
+fill 223 109 339 223 110 339 dirt
+setblock 223 111 339 snow
+fill 224 20 339 224 108 339 stone
+fill 224 109 339 224 110 339 dirt
+setblock 224 111 339 snow
+fill 225 20 339 225 109 339 stone
+fill 225 110 339 225 111 339 dirt
+setblock 225 112 339 snow
+fill 226 20 339 226 110 339 stone
+fill 226 111 339 226 112 339 dirt
+setblock 226 113 339 snow
+fill 227 20 339 227 110 339 stone
+fill 227 111 339 227 112 339 dirt
+setblock 227 113 339 snow
+fill 228 20 339 228 110 339 stone
+fill 228 111 339 228 112 339 dirt
+setblock 228 113 339 snow
+fill 229 20 339 229 109 339 stone
+fill 229 110 339 229 111 339 dirt
+setblock 229 112 339 snow
+fill 230 20 339 230 107 339 stone
+fill 230 108 339 230 109 339 dirt
+setblock 230 110 339 snow
+fill 231 20 339 231 104 339 stone
+fill 231 105 339 231 106 339 dirt
+setblock 231 107 339 stone
+fill 232 20 339 232 101 339 stone
+fill 232 102 339 232 103 339 dirt
+setblock 232 104 339 stone
+fill 233 20 339 233 99 339 stone
+fill 233 100 339 233 101 339 dirt
+setblock 233 102 339 stone
+fill 234 20 339 234 95 339 stone
+fill 234 96 339 234 97 339 dirt
+setblock 234 98 339 stone
+fill 235 20 339 235 92 339 stone
+fill 235 93 339 235 94 339 dirt
+setblock 235 95 339 stone
+fill 236 20 339 236 89 339 stone
+fill 236 90 339 236 91 339 dirt
+setblock 236 92 339 stone
+fill 237 20 339 237 87 339 stone
+fill 237 88 339 237 89 339 dirt
+setblock 237 90 339 grass_block
+fill 238 20 339 238 84 339 stone
+fill 238 85 339 238 86 339 dirt
+setblock 238 87 339 grass_block
+fill 239 20 339 239 81 339 stone
+fill 239 82 339 239 83 339 dirt
+setblock 239 84 339 grass_block
+fill 192 20 338 192 92 338 stone
+fill 192 93 338 192 94 338 dirt
+setblock 192 95 338 stone
+fill 193 20 338 193 95 338 stone
+fill 193 96 338 193 97 338 dirt
+setblock 193 98 338 stone
+fill 194 20 338 194 98 338 stone
+fill 194 99 338 194 100 338 dirt
+setblock 194 101 338 stone
+fill 195 20 338 195 100 338 stone
+fill 195 101 338 195 102 338 dirt
+setblock 195 103 338 stone
+fill 196 20 338 196 102 338 stone
+fill 196 103 338 196 104 338 dirt
+setblock 196 105 338 stone
+fill 197 20 338 197 103 338 stone
+fill 197 104 338 197 105 338 dirt
+setblock 197 106 338 stone
+fill 198 20 338 198 103 338 stone
+fill 198 104 338 198 105 338 dirt
+setblock 198 106 338 stone
+fill 199 20 338 199 103 338 stone
+fill 199 104 338 199 105 338 dirt
+setblock 199 106 338 stone
+fill 200 20 338 200 103 338 stone
+fill 200 104 338 200 105 338 dirt
+setblock 200 106 338 stone
+fill 201 20 338 201 102 338 stone
+fill 201 103 338 201 104 338 dirt
+setblock 201 105 338 stone
+fill 202 20 338 202 101 338 stone
+fill 202 102 338 202 103 338 dirt
+setblock 202 104 338 stone
+fill 203 20 338 203 100 338 stone
+fill 203 101 338 203 102 338 dirt
+setblock 203 103 338 stone
+fill 204 20 338 204 98 338 stone
+fill 204 99 338 204 100 338 dirt
+setblock 204 101 338 stone
+fill 205 20 338 205 97 338 stone
+fill 205 98 338 205 99 338 dirt
+setblock 205 100 338 stone
+fill 206 20 338 206 95 338 stone
+fill 206 96 338 206 97 338 dirt
+setblock 206 98 338 stone
+fill 207 20 338 207 93 338 stone
+fill 207 94 338 207 95 338 dirt
+setblock 207 96 338 stone
+fill 208 20 338 208 93 338 stone
+fill 208 94 338 208 95 338 dirt
+setblock 208 96 338 stone
+fill 209 20 338 209 93 338 stone
+fill 209 94 338 209 95 338 dirt
+setblock 209 96 338 stone
+fill 210 20 338 210 94 338 stone
+fill 210 95 338 210 96 338 dirt
+setblock 210 97 338 stone
+fill 211 20 338 211 96 338 stone
+fill 211 97 338 211 98 338 dirt
+setblock 211 99 338 stone
+fill 212 20 338 212 98 338 stone
+fill 212 99 338 212 100 338 dirt
+setblock 212 101 338 stone
+fill 213 20 338 213 101 338 stone
+fill 213 102 338 213 103 338 dirt
+setblock 213 104 338 stone
+fill 214 20 338 214 103 338 stone
+fill 214 104 338 214 105 338 dirt
+setblock 214 106 338 stone
+fill 215 20 338 215 104 338 stone
+fill 215 105 338 215 106 338 dirt
+setblock 215 107 338 stone
+fill 216 20 338 216 106 338 stone
+fill 216 107 338 216 108 338 dirt
+setblock 216 109 338 snow
+fill 217 20 338 217 107 338 stone
+fill 217 108 338 217 109 338 dirt
+setblock 217 110 338 snow
+fill 218 20 338 218 108 338 stone
+fill 218 109 338 218 110 338 dirt
+setblock 218 111 338 snow
+fill 219 20 338 219 109 338 stone
+fill 219 110 338 219 111 338 dirt
+setblock 219 112 338 snow
+fill 220 20 338 220 109 338 stone
+fill 220 110 338 220 111 338 dirt
+setblock 220 112 338 snow
+fill 221 20 338 221 109 338 stone
+fill 221 110 338 221 111 338 dirt
+setblock 221 112 338 snow
+fill 222 20 338 222 109 338 stone
+fill 222 110 338 222 111 338 dirt
+setblock 222 112 338 snow
+fill 223 20 338 223 108 338 stone
+fill 223 109 338 223 110 338 dirt
+setblock 223 111 338 snow
+fill 224 20 338 224 108 338 stone
+fill 224 109 338 224 110 338 dirt
+setblock 224 111 338 snow
+fill 225 20 338 225 108 338 stone
+fill 225 109 338 225 110 338 dirt
+setblock 225 111 338 snow
+fill 226 20 338 226 109 338 stone
+fill 226 110 338 226 111 338 dirt
+setblock 226 112 338 snow
+fill 227 20 338 227 109 338 stone
+fill 227 110 338 227 111 338 dirt
+setblock 227 112 338 snow
+fill 228 20 338 228 108 338 stone
+fill 228 109 338 228 110 338 dirt
+setblock 228 111 338 snow
+fill 229 20 338 229 107 338 stone
+fill 229 108 338 229 109 338 dirt
+setblock 229 110 338 snow
+fill 230 20 338 230 106 338 stone
+fill 230 107 338 230 108 338 dirt
+setblock 230 109 338 snow
+fill 231 20 338 231 103 338 stone
+fill 231 104 338 231 105 338 dirt
+setblock 231 106 338 stone
+fill 232 20 338 232 100 338 stone
+fill 232 101 338 232 102 338 dirt
+setblock 232 103 338 stone
+fill 233 20 338 233 97 338 stone
+fill 233 98 338 233 99 338 dirt
+setblock 233 100 338 stone
+fill 234 20 338 234 94 338 stone
+fill 234 95 338 234 96 338 dirt
+setblock 234 97 338 stone
+fill 235 20 338 235 91 338 stone
+fill 235 92 338 235 93 338 dirt
+setblock 235 94 338 stone
+fill 236 20 338 236 88 338 stone
+fill 236 89 338 236 90 338 dirt
+setblock 236 91 338 grass_block
+fill 237 20 338 237 85 338 stone
+fill 237 86 338 237 87 338 dirt
+setblock 237 88 338 grass_block
+fill 238 20 338 238 82 338 stone
+fill 238 83 338 238 84 338 dirt
+setblock 238 85 338 grass_block
+fill 239 20 338 239 80 338 stone
+fill 239 81 338 239 82 338 dirt
+setblock 239 83 338 grass_block
+fill 192 20 337 192 95 337 stone
+fill 192 96 337 192 97 337 dirt
+setblock 192 98 337 stone
+fill 193 20 337 193 98 337 stone
+fill 193 99 337 193 100 337 dirt
+setblock 193 101 337 stone
+fill 194 20 337 194 100 337 stone
+fill 194 101 337 194 102 337 dirt
+setblock 194 103 337 stone
+fill 195 20 337 195 102 337 stone
+fill 195 103 337 195 104 337 dirt
+setblock 195 105 337 stone
+fill 196 20 337 196 104 337 stone
+fill 196 105 337 196 106 337 dirt
+setblock 196 107 337 stone
+fill 197 20 337 197 104 337 stone
+fill 197 105 337 197 106 337 dirt
+setblock 197 107 337 stone
+fill 198 20 337 198 104 337 stone
+fill 198 105 337 198 106 337 dirt
+setblock 198 107 337 stone
+fill 199 20 337 199 104 337 stone
+fill 199 105 337 199 106 337 dirt
+setblock 199 107 337 stone
+fill 200 20 337 200 103 337 stone
+fill 200 104 337 200 105 337 dirt
+setblock 200 106 337 stone
+fill 201 20 337 201 101 337 stone
+fill 201 102 337 201 103 337 dirt
+setblock 201 104 337 stone
+fill 202 20 337 202 100 337 stone
+fill 202 101 337 202 102 337 dirt
+setblock 202 103 337 stone
+fill 203 20 337 203 98 337 stone
+fill 203 99 337 203 100 337 dirt
+setblock 203 101 337 stone
+fill 204 20 337 204 96 337 stone
+fill 204 97 337 204 98 337 dirt
+setblock 204 99 337 stone
+fill 205 20 337 205 94 337 stone
+fill 205 95 337 205 96 337 dirt
+setblock 205 97 337 stone
+fill 206 20 337 206 92 337 stone
+fill 206 93 337 206 94 337 dirt
+setblock 206 95 337 stone
+fill 207 20 337 207 91 337 stone
+fill 207 92 337 207 93 337 dirt
+setblock 207 94 337 stone
+fill 208 20 337 208 91 337 stone
+fill 208 92 337 208 93 337 dirt
+setblock 208 94 337 stone
+fill 209 20 337 209 91 337 stone
+fill 209 92 337 209 93 337 dirt
+setblock 209 94 337 stone
+fill 210 20 337 210 93 337 stone
+fill 210 94 337 210 95 337 dirt
+setblock 210 96 337 stone
+fill 211 20 337 211 95 337 stone
+fill 211 96 337 211 97 337 dirt
+setblock 211 98 337 stone
+fill 212 20 337 212 98 337 stone
+fill 212 99 337 212 100 337 dirt
+setblock 212 101 337 stone
+fill 213 20 337 213 101 337 stone
+fill 213 102 337 213 103 337 dirt
+setblock 213 104 337 stone
+fill 214 20 337 214 104 337 stone
+fill 214 105 337 214 106 337 dirt
+setblock 214 107 337 stone
+fill 215 20 337 215 107 337 stone
+fill 215 108 337 215 109 337 dirt
+setblock 215 110 337 snow
+fill 216 20 337 216 109 337 stone
+fill 216 110 337 216 111 337 dirt
+setblock 216 112 337 snow
+fill 217 20 337 217 110 337 stone
+fill 217 111 337 217 112 337 dirt
+setblock 217 113 337 snow
+fill 218 20 337 218 111 337 stone
+fill 218 112 337 218 113 337 dirt
+setblock 218 114 337 snow
+fill 219 20 337 219 111 337 stone
+fill 219 112 337 219 113 337 dirt
+setblock 219 114 337 snow
+fill 220 20 337 220 111 337 stone
+fill 220 112 337 220 113 337 dirt
+setblock 220 114 337 snow
+fill 221 20 337 221 110 337 stone
+fill 221 111 337 221 112 337 dirt
+setblock 221 113 337 snow
+fill 222 20 337 222 109 337 stone
+fill 222 110 337 222 111 337 dirt
+setblock 222 112 337 snow
+fill 223 20 337 223 108 337 stone
+fill 223 109 337 223 110 337 dirt
+setblock 223 111 337 snow
+fill 224 20 337 224 108 337 stone
+fill 224 109 337 224 110 337 dirt
+setblock 224 111 337 snow
+fill 225 20 337 225 107 337 stone
+fill 225 108 337 225 109 337 dirt
+setblock 225 110 337 snow
+fill 226 20 337 226 107 337 stone
+fill 226 108 337 226 109 337 dirt
+setblock 226 110 337 snow
+fill 227 20 337 227 107 337 stone
+fill 227 108 337 227 109 337 dirt
+setblock 227 110 337 snow
+fill 228 20 337 228 107 337 stone
+fill 228 108 337 228 109 337 dirt
+setblock 228 110 337 snow
+fill 229 20 337 229 105 337 stone
+fill 229 106 337 229 107 337 dirt
+setblock 229 108 337 snow
+fill 230 20 337 230 104 337 stone
+fill 230 105 337 230 106 337 dirt
+setblock 230 107 337 stone
+fill 231 20 337 231 101 337 stone
+fill 231 102 337 231 103 337 dirt
+setblock 231 104 337 stone
+fill 232 20 337 232 99 337 stone
+fill 232 100 337 232 101 337 dirt
+setblock 232 102 337 stone
+fill 233 20 337 233 96 337 stone
+fill 233 97 337 233 98 337 dirt
+setblock 233 99 337 stone
+fill 234 20 337 234 93 337 stone
+fill 234 94 337 234 95 337 dirt
+setblock 234 96 337 stone
+fill 235 20 337 235 90 337 stone
+fill 235 91 337 235 92 337 dirt
+setblock 235 93 337 stone
+fill 236 20 337 236 87 337 stone
+fill 236 88 337 236 89 337 dirt
+setblock 236 90 337 grass_block
+fill 237 20 337 237 84 337 stone
+fill 237 85 337 237 86 337 dirt
+setblock 237 87 337 grass_block
+fill 238 20 337 238 81 337 stone
+fill 238 82 337 238 83 337 dirt
+setblock 238 84 337 grass_block
+fill 239 20 337 239 80 337 stone
+fill 239 81 337 239 82 337 dirt
+setblock 239 83 337 grass_block
+fill 192 20 336 192 97 336 stone
+fill 192 98 336 192 99 336 dirt
+setblock 192 100 336 stone
+fill 193 20 336 193 100 336 stone
+fill 193 101 336 193 102 336 dirt
+setblock 193 103 336 stone
+fill 194 20 336 194 102 336 stone
+fill 194 103 336 194 104 336 dirt
+setblock 194 105 336 stone
+fill 195 20 336 195 103 336 stone
+fill 195 104 336 195 105 336 dirt
+setblock 195 106 336 stone
+fill 196 20 336 196 105 336 stone
+fill 196 106 336 196 107 336 dirt
+setblock 196 108 336 snow
+fill 197 20 336 197 104 336 stone
+fill 197 105 336 197 106 336 dirt
+setblock 197 107 336 stone
+fill 198 20 336 198 104 336 stone
+fill 198 105 336 198 106 336 dirt
+setblock 198 107 336 stone
+fill 199 20 336 199 103 336 stone
+fill 199 104 336 199 105 336 dirt
+setblock 199 106 336 stone
+fill 200 20 336 200 101 336 stone
+fill 200 102 336 200 103 336 dirt
+setblock 200 104 336 stone
+fill 201 20 336 201 100 336 stone
+fill 201 101 336 201 102 336 dirt
+setblock 201 103 336 stone
+fill 202 20 336 202 97 336 stone
+fill 202 98 336 202 99 336 dirt
+setblock 202 100 336 stone
+fill 203 20 336 203 96 336 stone
+fill 203 97 336 203 98 336 dirt
+setblock 203 99 336 stone
+fill 204 20 336 204 93 336 stone
+fill 204 94 336 204 95 336 dirt
+setblock 204 96 336 stone
+fill 205 20 336 205 91 336 stone
+fill 205 92 336 205 93 336 dirt
+setblock 205 94 336 stone
+fill 206 20 336 206 90 336 stone
+fill 206 91 336 206 92 336 dirt
+setblock 206 93 336 stone
+fill 207 20 336 207 89 336 stone
+fill 207 90 336 207 91 336 dirt
+setblock 207 92 336 stone
+fill 208 20 336 208 89 336 stone
+fill 208 90 336 208 91 336 dirt
+setblock 208 92 336 stone
+fill 209 20 336 209 90 336 stone
+fill 209 91 336 209 92 336 dirt
+setblock 209 93 336 stone
+fill 210 20 336 210 92 336 stone
+fill 210 93 336 210 94 336 dirt
+setblock 210 95 336 stone
+fill 211 20 336 211 95 336 stone
+fill 211 96 336 211 97 336 dirt
+setblock 211 98 336 stone
+fill 212 20 336 212 99 336 stone
+fill 212 100 336 212 101 336 dirt
+setblock 212 102 336 stone
+fill 213 20 336 213 102 336 stone
+fill 213 103 336 213 104 336 dirt
+setblock 213 105 336 stone
+fill 214 20 336 214 106 336 stone
+fill 214 107 336 214 108 336 dirt
+setblock 214 109 336 snow
+fill 215 20 336 215 109 336 stone
+fill 215 110 336 215 111 336 dirt
+setblock 215 112 336 snow
+fill 216 20 336 216 111 336 stone
+fill 216 112 336 216 113 336 dirt
+setblock 216 114 336 snow
+fill 217 20 336 217 112 336 stone
+fill 217 113 336 217 114 336 dirt
+setblock 217 115 336 snow
+fill 218 20 336 218 113 336 stone
+fill 218 114 336 218 115 336 dirt
+setblock 218 116 336 snow
+fill 219 20 336 219 113 336 stone
+fill 219 114 336 219 115 336 dirt
+setblock 219 116 336 snow
+fill 220 20 336 220 112 336 stone
+fill 220 113 336 220 114 336 dirt
+setblock 220 115 336 snow
+fill 221 20 336 221 111 336 stone
+fill 221 112 336 221 113 336 dirt
+setblock 221 114 336 snow
+fill 222 20 336 222 110 336 stone
+fill 222 111 336 222 112 336 dirt
+setblock 222 113 336 snow
+fill 223 20 336 223 108 336 stone
+fill 223 109 336 223 110 336 dirt
+setblock 223 111 336 snow
+fill 224 20 336 224 107 336 stone
+fill 224 108 336 224 109 336 dirt
+setblock 224 110 336 snow
+fill 225 20 336 225 106 336 stone
+fill 225 107 336 225 108 336 dirt
+setblock 225 109 336 snow
+fill 226 20 336 226 106 336 stone
+fill 226 107 336 226 108 336 dirt
+setblock 226 109 336 snow
+fill 227 20 336 227 106 336 stone
+fill 227 107 336 227 108 336 dirt
+setblock 227 109 336 snow
+fill 228 20 336 228 105 336 stone
+fill 228 106 336 228 107 336 dirt
+setblock 228 108 336 snow
+fill 229 20 336 229 104 336 stone
+fill 229 105 336 229 106 336 dirt
+setblock 229 107 336 stone
+fill 230 20 336 230 102 336 stone
+fill 230 103 336 230 104 336 dirt
+setblock 230 105 336 stone
+fill 231 20 336 231 100 336 stone
+fill 231 101 336 231 102 336 dirt
+setblock 231 103 336 stone
+fill 232 20 336 232 97 336 stone
+fill 232 98 336 232 99 336 dirt
+setblock 232 100 336 stone
+fill 233 20 336 233 95 336 stone
+fill 233 96 336 233 97 336 dirt
+setblock 233 98 336 stone
+fill 234 20 336 234 91 336 stone
+fill 234 92 336 234 93 336 dirt
+setblock 234 94 336 stone
+fill 235 20 336 235 89 336 stone
+fill 235 90 336 235 91 336 dirt
+setblock 235 92 336 stone
+fill 236 20 336 236 86 336 stone
+fill 236 87 336 236 88 336 dirt
+setblock 236 89 336 grass_block
+fill 237 20 336 237 83 336 stone
+fill 237 84 336 237 85 336 dirt
+setblock 237 86 336 grass_block
+fill 238 20 336 238 81 336 stone
+fill 238 82 336 238 83 336 dirt
+setblock 238 84 336 grass_block
+fill 239 20 336 239 79 336 stone
+fill 239 80 336 239 81 336 dirt
+setblock 239 82 336 grass_block
+fill 192 20 335 192 98 335 stone
+fill 192 99 335 192 100 335 dirt
+setblock 192 101 335 stone
+fill 193 20 335 193 101 335 stone
+fill 193 102 335 193 103 335 dirt
+setblock 193 104 335 stone
+fill 194 20 335 194 102 335 stone
+fill 194 103 335 194 104 335 dirt
+setblock 194 105 335 stone
+fill 195 20 335 195 103 335 stone
+fill 195 104 335 195 105 335 dirt
+setblock 195 106 335 stone
+fill 196 20 335 196 104 335 stone
+fill 196 105 335 196 106 335 dirt
+setblock 196 107 335 stone
+fill 197 20 335 197 103 335 stone
+fill 197 104 335 197 105 335 dirt
+setblock 197 106 335 stone
+fill 198 20 335 198 102 335 stone
+fill 198 103 335 198 104 335 dirt
+setblock 198 105 335 stone
+fill 199 20 335 199 101 335 stone
+fill 199 102 335 199 103 335 dirt
+setblock 199 104 335 stone
+fill 200 20 335 200 99 335 stone
+fill 200 100 335 200 101 335 dirt
+setblock 200 102 335 stone
+fill 201 20 335 201 97 335 stone
+fill 201 98 335 201 99 335 dirt
+setblock 201 100 335 stone
+fill 202 20 335 202 95 335 stone
+fill 202 96 335 202 97 335 dirt
+setblock 202 98 335 stone
+fill 203 20 335 203 93 335 stone
+fill 203 94 335 203 95 335 dirt
+setblock 203 96 335 stone
+fill 204 20 335 204 91 335 stone
+fill 204 92 335 204 93 335 dirt
+setblock 204 94 335 stone
+fill 205 20 335 205 89 335 stone
+fill 205 90 335 205 91 335 dirt
+setblock 205 92 335 stone
+fill 206 20 335 206 88 335 stone
+fill 206 89 335 206 90 335 dirt
+setblock 206 91 335 grass_block
+fill 207 20 335 207 87 335 stone
+fill 207 88 335 207 89 335 dirt
+setblock 207 90 335 grass_block
+fill 208 20 335 208 88 335 stone
+fill 208 89 335 208 90 335 dirt
+setblock 208 91 335 grass_block
+fill 209 20 335 209 89 335 stone
+fill 209 90 335 209 91 335 dirt
+setblock 209 92 335 stone
+fill 210 20 335 210 92 335 stone
+fill 210 93 335 210 94 335 dirt
+setblock 210 95 335 stone
+fill 211 20 335 211 95 335 stone
+fill 211 96 335 211 97 335 dirt
+setblock 211 98 335 stone
+fill 212 20 335 212 99 335 stone
+fill 212 100 335 212 101 335 dirt
+setblock 212 102 335 stone
+fill 213 20 335 213 103 335 stone
+fill 213 104 335 213 105 335 dirt
+setblock 213 106 335 stone
+fill 214 20 335 214 107 335 stone
+fill 214 108 335 214 109 335 dirt
+setblock 214 110 335 snow
+fill 215 20 335 215 110 335 stone
+fill 215 111 335 215 112 335 dirt
+setblock 215 113 335 snow
+fill 216 20 335 216 112 335 stone
+fill 216 113 335 216 114 335 dirt
+setblock 216 115 335 snow
+fill 217 20 335 217 114 335 stone
+fill 217 115 335 217 116 335 dirt
+setblock 217 117 335 snow
+fill 218 20 335 218 115 335 stone
+fill 218 116 335 218 117 335 dirt
+setblock 218 118 335 snow
+fill 219 20 335 219 115 335 stone
+fill 219 116 335 219 117 335 dirt
+setblock 219 118 335 snow
+fill 220 20 335 220 114 335 stone
+fill 220 115 335 220 116 335 dirt
+setblock 220 117 335 snow
+fill 221 20 335 221 112 335 stone
+fill 221 113 335 221 114 335 dirt
+setblock 221 115 335 snow
+fill 222 20 335 222 110 335 stone
+fill 222 111 335 222 112 335 dirt
+setblock 222 113 335 snow
+fill 223 20 335 223 108 335 stone
+fill 223 109 335 223 110 335 dirt
+setblock 223 111 335 snow
+fill 224 20 335 224 107 335 stone
+fill 224 108 335 224 109 335 dirt
+setblock 224 110 335 snow
+fill 225 20 335 225 106 335 stone
+fill 225 107 335 225 108 335 dirt
+setblock 225 109 335 snow
+fill 226 20 335 226 105 335 stone
+fill 226 106 335 226 107 335 dirt
+setblock 226 108 335 snow
+fill 227 20 335 227 104 335 stone
+fill 227 105 335 227 106 335 dirt
+setblock 227 107 335 stone
+fill 228 20 335 228 103 335 stone
+fill 228 104 335 228 105 335 dirt
+setblock 228 106 335 stone
+fill 229 20 335 229 102 335 stone
+fill 229 103 335 229 104 335 dirt
+setblock 229 105 335 stone
+fill 230 20 335 230 101 335 stone
+fill 230 102 335 230 103 335 dirt
+setblock 230 104 335 stone
+fill 231 20 335 231 98 335 stone
+fill 231 99 335 231 100 335 dirt
+setblock 231 101 335 stone
+fill 232 20 335 232 96 335 stone
+fill 232 97 335 232 98 335 dirt
+setblock 232 99 335 stone
+fill 233 20 335 233 93 335 stone
+fill 233 94 335 233 95 335 dirt
+setblock 233 96 335 stone
+fill 234 20 335 234 90 335 stone
+fill 234 91 335 234 92 335 dirt
+setblock 234 93 335 stone
+fill 235 20 335 235 88 335 stone
+fill 235 89 335 235 90 335 dirt
+setblock 235 91 335 grass_block
+fill 236 20 335 236 85 335 stone
+fill 236 86 335 236 87 335 dirt
+setblock 236 88 335 grass_block
+fill 237 20 335 237 83 335 stone
+fill 237 84 335 237 85 335 dirt
+setblock 237 86 335 grass_block
+fill 238 20 335 238 81 335 stone
+fill 238 82 335 238 83 335 dirt
+setblock 238 84 335 grass_block
+fill 239 20 335 239 80 335 stone
+fill 239 81 335 239 82 335 dirt
+setblock 239 83 335 grass_block
+fill 192 20 334 192 98 334 stone
+fill 192 99 334 192 100 334 dirt
+setblock 192 101 334 stone
+fill 193 20 334 193 100 334 stone
+fill 193 101 334 193 102 334 dirt
+setblock 193 103 334 stone
+fill 194 20 334 194 101 334 stone
+fill 194 102 334 194 103 334 dirt
+setblock 194 104 334 stone
+fill 195 20 334 195 101 334 stone
+fill 195 102 334 195 103 334 dirt
+setblock 195 104 334 stone
+fill 196 20 334 196 102 334 stone
+fill 196 103 334 196 104 334 dirt
+setblock 196 105 334 stone
+fill 197 20 334 197 101 334 stone
+fill 197 102 334 197 103 334 dirt
+setblock 197 104 334 stone
+fill 198 20 334 198 100 334 stone
+fill 198 101 334 198 102 334 dirt
+setblock 198 103 334 stone
+fill 199 20 334 199 98 334 stone
+fill 199 99 334 199 100 334 dirt
+setblock 199 101 334 stone
+fill 200 20 334 200 97 334 stone
+fill 200 98 334 200 99 334 dirt
+setblock 200 100 334 stone
+fill 201 20 334 201 94 334 stone
+fill 201 95 334 201 96 334 dirt
+setblock 201 97 334 stone
+fill 202 20 334 202 92 334 stone
+fill 202 93 334 202 94 334 dirt
+setblock 202 95 334 stone
+fill 203 20 334 203 90 334 stone
+fill 203 91 334 203 92 334 dirt
+setblock 203 93 334 stone
+fill 204 20 334 204 88 334 stone
+fill 204 89 334 204 90 334 dirt
+setblock 204 91 334 grass_block
+fill 205 20 334 205 86 334 stone
+fill 205 87 334 205 88 334 dirt
+setblock 205 89 334 grass_block
+fill 206 20 334 206 85 334 stone
+fill 206 86 334 206 87 334 dirt
+setblock 206 88 334 grass_block
+fill 207 20 334 207 85 334 stone
+fill 207 86 334 207 87 334 dirt
+setblock 207 88 334 grass_block
+fill 208 20 334 208 86 334 stone
+fill 208 87 334 208 88 334 dirt
+setblock 208 89 334 grass_block
+fill 209 20 334 209 89 334 stone
+fill 209 90 334 209 91 334 dirt
+setblock 209 92 334 stone
+fill 210 20 334 210 91 334 stone
+fill 210 92 334 210 93 334 dirt
+setblock 210 94 334 stone
+fill 211 20 334 211 95 334 stone
+fill 211 96 334 211 97 334 dirt
+setblock 211 98 334 stone
+fill 212 20 334 212 99 334 stone
+fill 212 100 334 212 101 334 dirt
+setblock 212 102 334 stone
+fill 213 20 334 213 103 334 stone
+fill 213 104 334 213 105 334 dirt
+setblock 213 106 334 stone
+fill 214 20 334 214 107 334 stone
+fill 214 108 334 214 109 334 dirt
+setblock 214 110 334 snow
+fill 215 20 334 215 111 334 stone
+fill 215 112 334 215 113 334 dirt
+setblock 215 114 334 snow
+fill 216 20 334 216 114 334 stone
+fill 216 115 334 216 116 334 dirt
+setblock 216 117 334 snow
+fill 217 20 334 217 115 334 stone
+fill 217 116 334 217 117 334 dirt
+setblock 217 118 334 snow
+fill 218 20 334 218 115 334 stone
+fill 218 116 334 218 117 334 dirt
+setblock 218 118 334 snow
+fill 219 20 334 219 115 334 stone
+fill 219 116 334 219 117 334 dirt
+setblock 219 118 334 snow
+fill 220 20 334 220 115 334 stone
+fill 220 116 334 220 117 334 dirt
+setblock 220 118 334 snow
+fill 221 20 334 221 113 334 stone
+fill 221 114 334 221 115 334 dirt
+setblock 221 116 334 snow
+fill 222 20 334 222 110 334 stone
+fill 222 111 334 222 112 334 dirt
+setblock 222 113 334 snow
+fill 223 20 334 223 108 334 stone
+fill 223 109 334 223 110 334 dirt
+setblock 223 111 334 snow
+fill 224 20 334 224 107 334 stone
+fill 224 108 334 224 109 334 dirt
+setblock 224 110 334 snow
+fill 225 20 334 225 105 334 stone
+fill 225 106 334 225 107 334 dirt
+setblock 225 108 334 snow
+fill 226 20 334 226 105 334 stone
+fill 226 106 334 226 107 334 dirt
+setblock 226 108 334 snow
+fill 227 20 334 227 104 334 stone
+fill 227 105 334 227 106 334 dirt
+setblock 227 107 334 stone
+fill 228 20 334 228 102 334 stone
+fill 228 103 334 228 104 334 dirt
+setblock 228 105 334 stone
+fill 229 20 334 229 101 334 stone
+fill 229 102 334 229 103 334 dirt
+setblock 229 104 334 stone
+fill 230 20 334 230 99 334 stone
+fill 230 100 334 230 101 334 dirt
+setblock 230 102 334 stone
+fill 231 20 334 231 97 334 stone
+fill 231 98 334 231 99 334 dirt
+setblock 231 100 334 stone
+fill 232 20 334 232 94 334 stone
+fill 232 95 334 232 96 334 dirt
+setblock 232 97 334 stone
+fill 233 20 334 233 92 334 stone
+fill 233 93 334 233 94 334 dirt
+setblock 233 95 334 stone
+fill 234 20 334 234 89 334 stone
+fill 234 90 334 234 91 334 dirt
+setblock 234 92 334 stone
+fill 235 20 334 235 88 334 stone
+fill 235 89 334 235 90 334 dirt
+setblock 235 91 334 grass_block
+fill 236 20 334 236 85 334 stone
+fill 236 86 334 236 87 334 dirt
+setblock 236 88 334 grass_block
+fill 237 20 334 237 84 334 stone
+fill 237 85 334 237 86 334 dirt
+setblock 237 87 334 grass_block
+fill 238 20 334 238 82 334 stone
+fill 238 83 334 238 84 334 dirt
+setblock 238 85 334 grass_block
+fill 239 20 334 239 81 334 stone
+fill 239 82 334 239 83 334 dirt
+setblock 239 84 334 grass_block
+fill 192 20 333 192 97 333 stone
+fill 192 98 333 192 99 333 dirt
+setblock 192 100 333 stone
+fill 193 20 333 193 98 333 stone
+fill 193 99 333 193 100 333 dirt
+setblock 193 101 333 stone
+fill 194 20 333 194 99 333 stone
+fill 194 100 333 194 101 333 dirt
+setblock 194 102 333 stone
+fill 195 20 333 195 99 333 stone
+fill 195 100 333 195 101 333 dirt
+setblock 195 102 333 stone
+fill 196 20 333 196 99 333 stone
+fill 196 100 333 196 101 333 dirt
+setblock 196 102 333 stone
+fill 197 20 333 197 98 333 stone
+fill 197 99 333 197 100 333 dirt
+setblock 197 101 333 stone
+fill 198 20 333 198 97 333 stone
+fill 198 98 333 198 99 333 dirt
+setblock 198 100 333 stone
+fill 199 20 333 199 96 333 stone
+fill 199 97 333 199 98 333 dirt
+setblock 199 99 333 stone
+fill 200 20 333 200 93 333 stone
+fill 200 94 333 200 95 333 dirt
+setblock 200 96 333 stone
+fill 201 20 333 201 91 333 stone
+fill 201 92 333 201 93 333 dirt
+setblock 201 94 333 stone
+fill 202 20 333 202 89 333 stone
+fill 202 90 333 202 91 333 dirt
+setblock 202 92 333 stone
+fill 203 20 333 203 87 333 stone
+fill 203 88 333 203 89 333 dirt
+setblock 203 90 333 grass_block
+fill 204 20 333 204 85 333 stone
+fill 204 86 333 204 87 333 dirt
+setblock 204 88 333 grass_block
+fill 205 20 333 205 84 333 stone
+fill 205 85 333 205 86 333 dirt
+setblock 205 87 333 grass_block
+fill 206 20 333 206 84 333 stone
+fill 206 85 333 206 86 333 dirt
+setblock 206 87 333 grass_block
+fill 207 20 333 207 84 333 stone
+fill 207 85 333 207 86 333 dirt
+setblock 207 87 333 grass_block
+fill 208 20 333 208 85 333 stone
+fill 208 86 333 208 87 333 dirt
+setblock 208 88 333 grass_block
+fill 209 20 333 209 88 333 stone
+fill 209 89 333 209 90 333 dirt
+setblock 209 91 333 grass_block
+fill 210 20 333 210 91 333 stone
+fill 210 92 333 210 93 333 dirt
+setblock 210 94 333 stone
+fill 211 20 333 211 95 333 stone
+fill 211 96 333 211 97 333 dirt
+setblock 211 98 333 stone
+fill 212 20 333 212 99 333 stone
+fill 212 100 333 212 101 333 dirt
+setblock 212 102 333 stone
+fill 213 20 333 213 104 333 stone
+fill 213 105 333 213 106 333 dirt
+setblock 213 107 333 stone
+fill 214 20 333 214 108 333 stone
+fill 214 109 333 214 110 333 dirt
+setblock 214 111 333 snow
+fill 215 20 333 215 111 333 stone
+fill 215 112 333 215 113 333 dirt
+setblock 215 114 333 snow
+fill 216 20 333 216 115 333 stone
+fill 216 116 333 216 117 333 dirt
+setblock 216 118 333 snow
+fill 217 20 333 217 115 333 stone
+fill 217 116 333 217 117 333 dirt
+setblock 217 118 333 snow
+fill 218 20 333 218 115 333 stone
+fill 218 116 333 218 117 333 dirt
+setblock 218 118 333 snow
+fill 219 20 333 219 115 333 stone
+fill 219 116 333 219 117 333 dirt
+setblock 219 118 333 snow
+fill 220 20 333 220 115 333 stone
+fill 220 116 333 220 117 333 dirt
+setblock 220 118 333 snow
+fill 221 20 333 221 113 333 stone
+fill 221 114 333 221 115 333 dirt
+setblock 221 116 333 snow
+fill 222 20 333 222 111 333 stone
+fill 222 112 333 222 113 333 dirt
+setblock 222 114 333 snow
+fill 223 20 333 223 109 333 stone
+fill 223 110 333 223 111 333 dirt
+setblock 223 112 333 snow
+fill 224 20 333 224 107 333 stone
+fill 224 108 333 224 109 333 dirt
+setblock 224 110 333 snow
+fill 225 20 333 225 106 333 stone
+fill 225 107 333 225 108 333 dirt
+setblock 225 109 333 snow
+fill 226 20 333 226 105 333 stone
+fill 226 106 333 226 107 333 dirt
+setblock 226 108 333 snow
+fill 227 20 333 227 104 333 stone
+fill 227 105 333 227 106 333 dirt
+setblock 227 107 333 stone
+fill 228 20 333 228 103 333 stone
+fill 228 104 333 228 105 333 dirt
+setblock 228 106 333 stone
+fill 229 20 333 229 101 333 stone
+fill 229 102 333 229 103 333 dirt
+setblock 229 104 333 stone
+fill 230 20 333 230 99 333 stone
+fill 230 100 333 230 101 333 dirt
+setblock 230 102 333 stone
+fill 231 20 333 231 97 333 stone
+fill 231 98 333 231 99 333 dirt
+setblock 231 100 333 stone
+fill 232 20 333 232 94 333 stone
+fill 232 95 333 232 96 333 dirt
+setblock 232 97 333 stone
+fill 233 20 333 233 92 333 stone
+fill 233 93 333 233 94 333 dirt
+setblock 233 95 333 stone
+fill 234 20 333 234 89 333 stone
+fill 234 90 333 234 91 333 dirt
+setblock 234 92 333 stone
+fill 235 20 333 235 88 333 stone
+fill 235 89 333 235 90 333 dirt
+setblock 235 91 333 grass_block
+fill 236 20 333 236 86 333 stone
+fill 236 87 333 236 88 333 dirt
+setblock 236 89 333 grass_block
+fill 237 20 333 237 85 333 stone
+fill 237 86 333 237 87 333 dirt
+setblock 237 88 333 grass_block
+fill 238 20 333 238 84 333 stone
+fill 238 85 333 238 86 333 dirt
+setblock 238 87 333 grass_block
+fill 239 20 333 239 84 333 stone
+fill 239 85 333 239 86 333 dirt
+setblock 239 87 333 grass_block
+fill 192 20 332 192 95 332 stone
+fill 192 96 332 192 97 332 dirt
+setblock 192 98 332 stone
+fill 193 20 332 193 95 332 stone
+fill 193 96 332 193 97 332 dirt
+setblock 193 98 332 stone
+fill 194 20 332 194 96 332 stone
+fill 194 97 332 194 98 332 dirt
+setblock 194 99 332 stone
+fill 195 20 332 195 96 332 stone
+fill 195 97 332 195 98 332 dirt
+setblock 195 99 332 stone
+fill 196 20 332 196 96 332 stone
+fill 196 97 332 196 98 332 dirt
+setblock 196 99 332 stone
+fill 197 20 332 197 95 332 stone
+fill 197 96 332 197 97 332 dirt
+setblock 197 98 332 stone
+fill 198 20 332 198 94 332 stone
+fill 198 95 332 198 96 332 dirt
+setblock 198 97 332 stone
+fill 199 20 332 199 93 332 stone
+fill 199 94 332 199 95 332 dirt
+setblock 199 96 332 stone
+fill 200 20 332 200 91 332 stone
+fill 200 92 332 200 93 332 dirt
+setblock 200 94 332 stone
+fill 201 20 332 201 89 332 stone
+fill 201 90 332 201 91 332 dirt
+setblock 201 92 332 stone
+fill 202 20 332 202 87 332 stone
+fill 202 88 332 202 89 332 dirt
+setblock 202 90 332 grass_block
+fill 203 20 332 203 85 332 stone
+fill 203 86 332 203 87 332 dirt
+setblock 203 88 332 grass_block
+fill 204 20 332 204 84 332 stone
+fill 204 85 332 204 86 332 dirt
+setblock 204 87 332 grass_block
+fill 205 20 332 205 82 332 stone
+fill 205 83 332 205 84 332 dirt
+setblock 205 85 332 grass_block
+fill 206 20 332 206 82 332 stone
+fill 206 83 332 206 84 332 dirt
+setblock 206 85 332 grass_block
+fill 207 20 332 207 84 332 stone
+fill 207 85 332 207 86 332 dirt
+setblock 207 87 332 grass_block
+fill 208 20 332 208 85 332 stone
+fill 208 86 332 208 87 332 dirt
+setblock 208 88 332 grass_block
+fill 209 20 332 209 88 332 stone
+fill 209 89 332 209 90 332 dirt
+setblock 209 91 332 grass_block
+fill 210 20 332 210 91 332 stone
+fill 210 92 332 210 93 332 dirt
+setblock 210 94 332 stone
+fill 211 20 332 211 95 332 stone
+fill 211 96 332 211 97 332 dirt
+setblock 211 98 332 stone
+fill 212 20 332 212 99 332 stone
+fill 212 100 332 212 101 332 dirt
+setblock 212 102 332 stone
+fill 213 20 332 213 103 332 stone
+fill 213 104 332 213 105 332 dirt
+setblock 213 106 332 stone
+fill 214 20 332 214 108 332 stone
+fill 214 109 332 214 110 332 dirt
+setblock 214 111 332 snow
+fill 215 20 332 215 111 332 stone
+fill 215 112 332 215 113 332 dirt
+setblock 215 114 332 snow
+fill 216 20 332 216 114 332 stone
+fill 216 115 332 216 116 332 dirt
+setblock 216 117 332 snow
+fill 217 20 332 217 115 332 stone
+fill 217 116 332 217 117 332 dirt
+setblock 217 118 332 snow
+fill 218 20 332 218 115 332 stone
+fill 218 116 332 218 117 332 dirt
+setblock 218 118 332 snow
+fill 219 20 332 219 115 332 stone
+fill 219 116 332 219 117 332 dirt
+setblock 219 118 332 snow
+fill 220 20 332 220 115 332 stone
+fill 220 116 332 220 117 332 dirt
+setblock 220 118 332 snow
+fill 221 20 332 221 113 332 stone
+fill 221 114 332 221 115 332 dirt
+setblock 221 116 332 snow
+fill 222 20 332 222 111 332 stone
+fill 222 112 332 222 113 332 dirt
+setblock 222 114 332 snow
+fill 223 20 332 223 110 332 stone
+fill 223 111 332 223 112 332 dirt
+setblock 223 113 332 snow
+fill 224 20 332 224 108 332 stone
+fill 224 109 332 224 110 332 dirt
+setblock 224 111 332 snow
+fill 225 20 332 225 108 332 stone
+fill 225 109 332 225 110 332 dirt
+setblock 225 111 332 snow
+fill 226 20 332 226 107 332 stone
+fill 226 108 332 226 109 332 dirt
+setblock 226 110 332 snow
+fill 227 20 332 227 106 332 stone
+fill 227 107 332 227 108 332 dirt
+setblock 227 109 332 snow
+fill 228 20 332 228 104 332 stone
+fill 228 105 332 228 106 332 dirt
+setblock 228 107 332 stone
+fill 229 20 332 229 101 332 stone
+fill 229 102 332 229 103 332 dirt
+setblock 229 104 332 stone
+fill 230 20 332 230 99 332 stone
+fill 230 100 332 230 101 332 dirt
+setblock 230 102 332 stone
+fill 231 20 332 231 97 332 stone
+fill 231 98 332 231 99 332 dirt
+setblock 231 100 332 stone
+fill 232 20 332 232 94 332 stone
+fill 232 95 332 232 96 332 dirt
+setblock 232 97 332 stone
+fill 233 20 332 233 92 332 stone
+fill 233 93 332 233 94 332 dirt
+setblock 233 95 332 stone
+fill 234 20 332 234 90 332 stone
+fill 234 91 332 234 92 332 dirt
+setblock 234 93 332 stone
+fill 235 20 332 235 88 332 stone
+fill 235 89 332 235 90 332 dirt
+setblock 235 91 332 grass_block
+fill 236 20 332 236 88 332 stone
+fill 236 89 332 236 90 332 dirt
+setblock 236 91 332 grass_block
+fill 237 20 332 237 87 332 stone
+fill 237 88 332 237 89 332 dirt
+setblock 237 90 332 grass_block
+fill 238 20 332 238 87 332 stone
+fill 238 88 332 238 89 332 dirt
+setblock 238 90 332 grass_block
+fill 239 20 332 239 87 332 stone
+fill 239 88 332 239 89 332 dirt
+setblock 239 90 332 grass_block
+fill 192 20 331 192 91 331 stone
+fill 192 92 331 192 93 331 dirt
+setblock 192 94 331 stone
+fill 193 20 331 193 92 331 stone
+fill 193 93 331 193 94 331 dirt
+setblock 193 95 331 stone
+fill 194 20 331 194 92 331 stone
+fill 194 93 331 194 94 331 dirt
+setblock 194 95 331 stone
+fill 195 20 331 195 92 331 stone
+fill 195 93 331 195 94 331 dirt
+setblock 195 95 331 stone
+fill 196 20 331 196 92 331 stone
+fill 196 93 331 196 94 331 dirt
+setblock 196 95 331 stone
+fill 197 20 331 197 91 331 stone
+fill 197 92 331 197 93 331 dirt
+setblock 197 94 331 stone
+fill 198 20 331 198 91 331 stone
+fill 198 92 331 198 93 331 dirt
+setblock 198 94 331 stone
+fill 199 20 331 199 90 331 stone
+fill 199 91 331 199 92 331 dirt
+setblock 199 93 331 stone
+fill 200 20 331 200 88 331 stone
+fill 200 89 331 200 90 331 dirt
+setblock 200 91 331 grass_block
+fill 201 20 331 201 87 331 stone
+fill 201 88 331 201 89 331 dirt
+setblock 201 90 331 grass_block
+fill 202 20 331 202 84 331 stone
+fill 202 85 331 202 86 331 dirt
+setblock 202 87 331 grass_block
+fill 203 20 331 203 83 331 stone
+fill 203 84 331 203 85 331 dirt
+setblock 203 86 331 grass_block
+fill 204 20 331 204 82 331 stone
+fill 204 83 331 204 84 331 dirt
+setblock 204 85 331 grass_block
+fill 205 20 331 205 82 331 stone
+fill 205 83 331 205 84 331 dirt
+setblock 205 85 331 grass_block
+fill 206 20 331 206 82 331 stone
+fill 206 83 331 206 84 331 dirt
+setblock 206 85 331 grass_block
+fill 207 20 331 207 83 331 stone
+fill 207 84 331 207 85 331 dirt
+setblock 207 86 331 grass_block
+fill 208 20 331 208 85 331 stone
+fill 208 86 331 208 87 331 dirt
+setblock 208 88 331 grass_block
+fill 209 20 331 209 88 331 stone
+fill 209 89 331 209 90 331 dirt
+setblock 209 91 331 grass_block
+fill 210 20 331 210 91 331 stone
+fill 210 92 331 210 93 331 dirt
+setblock 210 94 331 stone
+fill 211 20 331 211 95 331 stone
+fill 211 96 331 211 97 331 dirt
+setblock 211 98 331 stone
+fill 212 20 331 212 99 331 stone
+fill 212 100 331 212 101 331 dirt
+setblock 212 102 331 stone
+fill 213 20 331 213 103 331 stone
+fill 213 104 331 213 105 331 dirt
+setblock 213 106 331 stone
+fill 214 20 331 214 107 331 stone
+fill 214 108 331 214 109 331 dirt
+setblock 214 110 331 snow
+fill 215 20 331 215 110 331 stone
+fill 215 111 331 215 112 331 dirt
+setblock 215 113 331 snow
+fill 216 20 331 216 113 331 stone
+fill 216 114 331 216 115 331 dirt
+setblock 216 116 331 snow
+fill 217 20 331 217 115 331 stone
+fill 217 116 331 217 117 331 dirt
+setblock 217 118 331 snow
+fill 218 20 331 218 115 331 stone
+fill 218 116 331 218 117 331 dirt
+setblock 218 118 331 snow
+fill 219 20 331 219 115 331 stone
+fill 219 116 331 219 117 331 dirt
+setblock 219 118 331 snow
+fill 220 20 331 220 115 331 stone
+fill 220 116 331 220 117 331 dirt
+setblock 220 118 331 snow
+fill 221 20 331 221 113 331 stone
+fill 221 114 331 221 115 331 dirt
+setblock 221 116 331 snow
+fill 222 20 331 222 112 331 stone
+fill 222 113 331 222 114 331 dirt
+setblock 222 115 331 snow
+fill 223 20 331 223 111 331 stone
+fill 223 112 331 223 113 331 dirt
+setblock 223 114 331 snow
+fill 224 20 331 224 110 331 stone
+fill 224 111 331 224 112 331 dirt
+setblock 224 113 331 snow
+fill 225 20 331 225 109 331 stone
+fill 225 110 331 225 111 331 dirt
+setblock 225 112 331 snow
+fill 226 20 331 226 108 331 stone
+fill 226 109 331 226 110 331 dirt
+setblock 226 111 331 snow
+fill 227 20 331 227 107 331 stone
+fill 227 108 331 227 109 331 dirt
+setblock 227 110 331 snow
+fill 228 20 331 228 106 331 stone
+fill 228 107 331 228 108 331 dirt
+setblock 228 109 331 snow
+fill 229 20 331 229 103 331 stone
+fill 229 104 331 229 105 331 dirt
+setblock 229 106 331 stone
+fill 230 20 331 230 100 331 stone
+fill 230 101 331 230 102 331 dirt
+setblock 230 103 331 stone
+fill 231 20 331 231 97 331 stone
+fill 231 98 331 231 99 331 dirt
+setblock 231 100 331 stone
+fill 232 20 331 232 95 331 stone
+fill 232 96 331 232 97 331 dirt
+setblock 232 98 331 stone
+fill 233 20 331 233 93 331 stone
+fill 233 94 331 233 95 331 dirt
+setblock 233 96 331 stone
+fill 234 20 331 234 91 331 stone
+fill 234 92 331 234 93 331 dirt
+setblock 234 94 331 stone
+fill 235 20 331 235 90 331 stone
+fill 235 91 331 235 92 331 dirt
+setblock 235 93 331 stone
+fill 236 20 331 236 89 331 stone
+fill 236 90 331 236 91 331 dirt
+setblock 236 92 331 stone
+fill 237 20 331 237 89 331 stone
+fill 237 90 331 237 91 331 dirt
+setblock 237 92 331 stone
+fill 238 20 331 238 90 331 stone
+fill 238 91 331 238 92 331 dirt
+setblock 238 93 331 stone
+fill 239 20 331 239 91 331 stone
+fill 239 92 331 239 93 331 dirt
+setblock 239 94 331 stone
+fill 192 20 330 192 88 330 stone
+fill 192 89 330 192 90 330 dirt
+setblock 192 91 330 grass_block
+fill 193 20 330 193 88 330 stone
+fill 193 89 330 193 90 330 dirt
+setblock 193 91 330 grass_block
+fill 194 20 330 194 89 330 stone
+fill 194 90 330 194 91 330 dirt
+setblock 194 92 330 stone
+fill 195 20 330 195 88 330 stone
+fill 195 89 330 195 90 330 dirt
+setblock 195 91 330 grass_block
+fill 196 20 330 196 89 330 stone
+fill 196 90 330 196 91 330 dirt
+setblock 196 92 330 stone
+fill 197 20 330 197 88 330 stone
+fill 197 89 330 197 90 330 dirt
+setblock 197 91 330 grass_block
+fill 198 20 330 198 88 330 stone
+fill 198 89 330 198 90 330 dirt
+setblock 198 91 330 grass_block
+fill 199 20 330 199 87 330 stone
+fill 199 88 330 199 89 330 dirt
+setblock 199 90 330 grass_block
+fill 200 20 330 200 85 330 stone
+fill 200 86 330 200 87 330 dirt
+setblock 200 88 330 grass_block
+fill 201 20 330 201 84 330 stone
+fill 201 85 330 201 86 330 dirt
+setblock 201 87 330 grass_block
+fill 202 20 330 202 83 330 stone
+fill 202 84 330 202 85 330 dirt
+setblock 202 86 330 grass_block
+fill 203 20 330 203 82 330 stone
+fill 203 83 330 203 84 330 dirt
+setblock 203 85 330 grass_block
+fill 204 20 330 204 81 330 stone
+fill 204 82 330 204 83 330 dirt
+setblock 204 84 330 grass_block
+fill 205 20 330 205 81 330 stone
+fill 205 82 330 205 83 330 dirt
+setblock 205 84 330 grass_block
+fill 206 20 330 206 82 330 stone
+fill 206 83 330 206 84 330 dirt
+setblock 206 85 330 grass_block
+fill 207 20 330 207 84 330 stone
+fill 207 85 330 207 86 330 dirt
+setblock 207 87 330 grass_block
+fill 208 20 330 208 86 330 stone
+fill 208 87 330 208 88 330 dirt
+setblock 208 89 330 grass_block
+fill 209 20 330 209 89 330 stone
+fill 209 90 330 209 91 330 dirt
+setblock 209 92 330 stone
+fill 210 20 330 210 92 330 stone
+fill 210 93 330 210 94 330 dirt
+setblock 210 95 330 stone
+fill 211 20 330 211 95 330 stone
+fill 211 96 330 211 97 330 dirt
+setblock 211 98 330 stone
+fill 212 20 330 212 99 330 stone
+fill 212 100 330 212 101 330 dirt
+setblock 212 102 330 stone
+fill 213 20 330 213 102 330 stone
+fill 213 103 330 213 104 330 dirt
+setblock 213 105 330 stone
+fill 214 20 330 214 106 330 stone
+fill 214 107 330 214 108 330 dirt
+setblock 214 109 330 snow
+fill 215 20 330 215 109 330 stone
+fill 215 110 330 215 111 330 dirt
+setblock 215 112 330 snow
+fill 216 20 330 216 112 330 stone
+fill 216 113 330 216 114 330 dirt
+setblock 216 115 330 snow
+fill 217 20 330 217 114 330 stone
+fill 217 115 330 217 116 330 dirt
+setblock 217 117 330 snow
+fill 218 20 330 218 115 330 stone
+fill 218 116 330 218 117 330 dirt
+setblock 218 118 330 snow
+fill 219 20 330 219 115 330 stone
+fill 219 116 330 219 117 330 dirt
+setblock 219 118 330 snow
+fill 220 20 330 220 115 330 stone
+fill 220 116 330 220 117 330 dirt
+setblock 220 118 330 snow
+fill 221 20 330 221 113 330 stone
+fill 221 114 330 221 115 330 dirt
+setblock 221 116 330 snow
+fill 222 20 330 222 113 330 stone
+fill 222 114 330 222 115 330 dirt
+setblock 222 116 330 snow
+fill 223 20 330 223 112 330 stone
+fill 223 113 330 223 114 330 dirt
+setblock 223 115 330 snow
+fill 224 20 330 224 112 330 stone
+fill 224 113 330 224 114 330 dirt
+setblock 224 115 330 snow
+fill 225 20 330 225 111 330 stone
+fill 225 112 330 225 113 330 dirt
+setblock 225 114 330 snow
+fill 226 20 330 226 111 330 stone
+fill 226 112 330 226 113 330 dirt
+setblock 226 114 330 snow
+fill 227 20 330 227 110 330 stone
+fill 227 111 330 227 112 330 dirt
+setblock 227 113 330 snow
+fill 228 20 330 228 108 330 stone
+fill 228 109 330 228 110 330 dirt
+setblock 228 111 330 snow
+fill 229 20 330 229 105 330 stone
+fill 229 106 330 229 107 330 dirt
+setblock 229 108 330 snow
+fill 230 20 330 230 102 330 stone
+fill 230 103 330 230 104 330 dirt
+setblock 230 105 330 stone
+fill 231 20 330 231 99 330 stone
+fill 231 100 330 231 101 330 dirt
+setblock 231 102 330 stone
+fill 232 20 330 232 97 330 stone
+fill 232 98 330 232 99 330 dirt
+setblock 232 100 330 stone
+fill 233 20 330 233 95 330 stone
+fill 233 96 330 233 97 330 dirt
+setblock 233 98 330 stone
+fill 234 20 330 234 93 330 stone
+fill 234 94 330 234 95 330 dirt
+setblock 234 96 330 stone
+fill 235 20 330 235 92 330 stone
+fill 235 93 330 235 94 330 dirt
+setblock 235 95 330 stone
+fill 236 20 330 236 92 330 stone
+fill 236 93 330 236 94 330 dirt
+setblock 236 95 330 stone
+fill 237 20 330 237 93 330 stone
+fill 237 94 330 237 95 330 dirt
+setblock 237 96 330 stone
+fill 238 20 330 238 93 330 stone
+fill 238 94 330 238 95 330 dirt
+setblock 238 96 330 stone
+fill 239 20 330 239 94 330 stone
+fill 239 95 330 239 96 330 dirt
+setblock 239 97 330 stone
+fill 192 20 329 192 84 329 stone
+fill 192 85 329 192 86 329 dirt
+setblock 192 87 329 grass_block
+fill 193 20 329 193 84 329 stone
+fill 193 85 329 193 86 329 dirt
+setblock 193 87 329 grass_block
+fill 194 20 329 194 85 329 stone
+fill 194 86 329 194 87 329 dirt
+setblock 194 88 329 grass_block
+fill 195 20 329 195 85 329 stone
+fill 195 86 329 195 87 329 dirt
+setblock 195 88 329 grass_block
+fill 196 20 329 196 85 329 stone
+fill 196 86 329 196 87 329 dirt
+setblock 196 88 329 grass_block
+fill 197 20 329 197 85 329 stone
+fill 197 86 329 197 87 329 dirt
+setblock 197 88 329 grass_block
+fill 198 20 329 198 85 329 stone
+fill 198 86 329 198 87 329 dirt
+setblock 198 88 329 grass_block
+fill 199 20 329 199 84 329 stone
+fill 199 85 329 199 86 329 dirt
+setblock 199 87 329 grass_block
+fill 200 20 329 200 83 329 stone
+fill 200 84 329 200 85 329 dirt
+setblock 200 86 329 grass_block
+fill 201 20 329 201 82 329 stone
+fill 201 83 329 201 84 329 dirt
+setblock 201 85 329 grass_block
+fill 202 20 329 202 81 329 stone
+fill 202 82 329 202 83 329 dirt
+setblock 202 84 329 grass_block
+fill 203 20 329 203 81 329 stone
+fill 203 82 329 203 83 329 dirt
+setblock 203 84 329 grass_block
+fill 204 20 329 204 81 329 stone
+fill 204 82 329 204 83 329 dirt
+setblock 204 84 329 grass_block
+fill 205 20 329 205 81 329 stone
+fill 205 82 329 205 83 329 dirt
+setblock 205 84 329 grass_block
+fill 206 20 329 206 82 329 stone
+fill 206 83 329 206 84 329 dirt
+setblock 206 85 329 grass_block
+fill 207 20 329 207 84 329 stone
+fill 207 85 329 207 86 329 dirt
+setblock 207 87 329 grass_block
+fill 208 20 329 208 87 329 stone
+fill 208 88 329 208 89 329 dirt
+setblock 208 90 329 grass_block
+fill 209 20 329 209 89 329 stone
+fill 209 90 329 209 91 329 dirt
+setblock 209 92 329 stone
+fill 210 20 329 210 92 329 stone
+fill 210 93 329 210 94 329 dirt
+setblock 210 95 329 stone
+fill 211 20 329 211 95 329 stone
+fill 211 96 329 211 97 329 dirt
+setblock 211 98 329 stone
+fill 212 20 329 212 98 329 stone
+fill 212 99 329 212 100 329 dirt
+setblock 212 101 329 stone
+fill 213 20 329 213 101 329 stone
+fill 213 102 329 213 103 329 dirt
+setblock 213 104 329 stone
+fill 214 20 329 214 104 329 stone
+fill 214 105 329 214 106 329 dirt
+setblock 214 107 329 stone
+fill 215 20 329 215 107 329 stone
+fill 215 108 329 215 109 329 dirt
+setblock 215 110 329 snow
+fill 216 20 329 216 110 329 stone
+fill 216 111 329 216 112 329 dirt
+setblock 216 113 329 snow
+fill 217 20 329 217 112 329 stone
+fill 217 113 329 217 114 329 dirt
+setblock 217 115 329 snow
+fill 218 20 329 218 113 329 stone
+fill 218 114 329 218 115 329 dirt
+setblock 218 116 329 snow
+fill 219 20 329 219 113 329 stone
+fill 219 114 329 219 115 329 dirt
+setblock 219 116 329 snow
+fill 220 20 329 220 113 329 stone
+fill 220 114 329 220 115 329 dirt
+setblock 220 116 329 snow
+fill 221 20 329 221 113 329 stone
+fill 221 114 329 221 115 329 dirt
+setblock 221 116 329 snow
+fill 222 20 329 222 113 329 stone
+fill 222 114 329 222 115 329 dirt
+setblock 222 116 329 snow
+fill 223 20 329 223 113 329 stone
+fill 223 114 329 223 115 329 dirt
+setblock 223 116 329 snow
+fill 224 20 329 224 113 329 stone
+fill 224 114 329 224 115 329 dirt
+setblock 224 116 329 snow
+fill 225 20 329 225 113 329 stone
+fill 225 114 329 225 115 329 dirt
+setblock 225 116 329 snow
+fill 226 20 329 226 113 329 stone
+fill 226 114 329 226 115 329 dirt
+setblock 226 116 329 snow
+fill 227 20 329 227 112 329 stone
+fill 227 113 329 227 114 329 dirt
+setblock 227 115 329 snow
+fill 228 20 329 228 110 329 stone
+fill 228 111 329 228 112 329 dirt
+setblock 228 113 329 snow
+fill 229 20 329 229 107 329 stone
+fill 229 108 329 229 109 329 dirt
+setblock 229 110 329 snow
+fill 230 20 329 230 105 329 stone
+fill 230 106 329 230 107 329 dirt
+setblock 230 108 329 snow
+fill 231 20 329 231 102 329 stone
+fill 231 103 329 231 104 329 dirt
+setblock 231 105 329 stone
+fill 232 20 329 232 99 329 stone
+fill 232 100 329 232 101 329 dirt
+setblock 232 102 329 stone
+fill 233 20 329 233 97 329 stone
+fill 233 98 329 233 99 329 dirt
+setblock 233 100 329 stone
+fill 234 20 329 234 96 329 stone
+fill 234 97 329 234 98 329 dirt
+setblock 234 99 329 stone
+fill 235 20 329 235 96 329 stone
+fill 235 97 329 235 98 329 dirt
+setblock 235 99 329 stone
+fill 236 20 329 236 96 329 stone
+fill 236 97 329 236 98 329 dirt
+setblock 236 99 329 stone
+fill 237 20 329 237 96 329 stone
+fill 237 97 329 237 98 329 dirt
+setblock 237 99 329 stone
+fill 238 20 329 238 97 329 stone
+fill 238 98 329 238 99 329 dirt
+setblock 238 100 329 stone
+fill 239 20 329 239 97 329 stone
+fill 239 98 329 239 99 329 dirt
+setblock 239 100 329 stone
+fill 192 20 328 192 81 328 stone
+fill 192 82 328 192 83 328 dirt
+setblock 192 84 328 grass_block
+fill 193 20 328 193 81 328 stone
+fill 193 82 328 193 83 328 dirt
+setblock 193 84 328 grass_block
+fill 194 20 328 194 82 328 stone
+fill 194 83 328 194 84 328 dirt
+setblock 194 85 328 grass_block
+fill 195 20 328 195 82 328 stone
+fill 195 83 328 195 84 328 dirt
+setblock 195 85 328 grass_block
+fill 196 20 328 196 82 328 stone
+fill 196 83 328 196 84 328 dirt
+setblock 196 85 328 grass_block
+fill 197 20 328 197 82 328 stone
+fill 197 83 328 197 84 328 dirt
+setblock 197 85 328 grass_block
+fill 198 20 328 198 82 328 stone
+fill 198 83 328 198 84 328 dirt
+setblock 198 85 328 grass_block
+fill 199 20 328 199 82 328 stone
+fill 199 83 328 199 84 328 dirt
+setblock 199 85 328 grass_block
+fill 200 20 328 200 81 328 stone
+fill 200 82 328 200 83 328 dirt
+setblock 200 84 328 grass_block
+fill 201 20 328 201 81 328 stone
+fill 201 82 328 201 83 328 dirt
+setblock 201 84 328 grass_block
+fill 202 20 328 202 80 328 stone
+fill 202 81 328 202 82 328 dirt
+setblock 202 83 328 grass_block
+fill 203 20 328 203 80 328 stone
+fill 203 81 328 203 82 328 dirt
+setblock 203 83 328 grass_block
+fill 204 20 328 204 81 328 stone
+fill 204 82 328 204 83 328 dirt
+setblock 204 84 328 grass_block
+fill 205 20 328 205 82 328 stone
+fill 205 83 328 205 84 328 dirt
+setblock 205 85 328 grass_block
+fill 206 20 328 206 83 328 stone
+fill 206 84 328 206 85 328 dirt
+setblock 206 86 328 grass_block
+fill 207 20 328 207 85 328 stone
+fill 207 86 328 207 87 328 dirt
+setblock 207 88 328 grass_block
+fill 208 20 328 208 88 328 stone
+fill 208 89 328 208 90 328 dirt
+setblock 208 91 328 grass_block
+fill 209 20 328 209 90 328 stone
+fill 209 91 328 209 92 328 dirt
+setblock 209 93 328 stone
+fill 210 20 328 210 93 328 stone
+fill 210 94 328 210 95 328 dirt
+setblock 210 96 328 stone
+fill 211 20 328 211 95 328 stone
+fill 211 96 328 211 97 328 dirt
+setblock 211 98 328 stone
+fill 212 20 328 212 97 328 stone
+fill 212 98 328 212 99 328 dirt
+setblock 212 100 328 stone
+fill 213 20 328 213 100 328 stone
+fill 213 101 328 213 102 328 dirt
+setblock 213 103 328 stone
+fill 214 20 328 214 102 328 stone
+fill 214 103 328 214 104 328 dirt
+setblock 214 105 328 stone
+fill 215 20 328 215 105 328 stone
+fill 215 106 328 215 107 328 dirt
+setblock 215 108 328 snow
+fill 216 20 328 216 107 328 stone
+fill 216 108 328 216 109 328 dirt
+setblock 216 110 328 snow
+fill 217 20 328 217 109 328 stone
+fill 217 110 328 217 111 328 dirt
+setblock 217 112 328 snow
+fill 218 20 328 218 110 328 stone
+fill 218 111 328 218 112 328 dirt
+setblock 218 113 328 snow
+fill 219 20 328 219 111 328 stone
+fill 219 112 328 219 113 328 dirt
+setblock 219 114 328 snow
+fill 220 20 328 220 112 328 stone
+fill 220 113 328 220 114 328 dirt
+setblock 220 115 328 snow
+fill 221 20 328 221 113 328 stone
+fill 221 114 328 221 115 328 dirt
+setblock 221 116 328 snow
+fill 222 20 328 222 113 328 stone
+fill 222 114 328 222 115 328 dirt
+setblock 222 116 328 snow
+fill 223 20 328 223 114 328 stone
+fill 223 115 328 223 116 328 dirt
+setblock 223 117 328 snow
+fill 224 20 328 224 115 328 stone
+fill 224 116 328 224 117 328 dirt
+setblock 224 118 328 snow
+fill 225 20 328 225 115 328 stone
+fill 225 116 328 225 117 328 dirt
+setblock 225 118 328 snow
+fill 226 20 328 226 115 328 stone
+fill 226 116 328 226 117 328 dirt
+setblock 226 118 328 snow
+fill 227 20 328 227 114 328 stone
+fill 227 115 328 227 116 328 dirt
+setblock 227 117 328 snow
+fill 228 20 328 228 112 328 stone
+fill 228 113 328 228 114 328 dirt
+setblock 228 115 328 snow
+fill 229 20 328 229 110 328 stone
+fill 229 111 328 229 112 328 dirt
+setblock 229 113 328 snow
+fill 230 20 328 230 107 328 stone
+fill 230 108 328 230 109 328 dirt
+setblock 230 110 328 snow
+fill 231 20 328 231 104 328 stone
+fill 231 105 328 231 106 328 dirt
+setblock 231 107 328 stone
+fill 232 20 328 232 102 328 stone
+fill 232 103 328 232 104 328 dirt
+setblock 232 105 328 stone
+fill 233 20 328 233 101 328 stone
+fill 233 102 328 233 103 328 dirt
+setblock 233 104 328 stone
+fill 234 20 328 234 99 328 stone
+fill 234 100 328 234 101 328 dirt
+setblock 234 102 328 stone
+fill 235 20 328 235 99 328 stone
+fill 235 100 328 235 101 328 dirt
+setblock 235 102 328 stone
+fill 236 20 328 236 99 328 stone
+fill 236 100 328 236 101 328 dirt
+setblock 236 102 328 stone
+fill 237 20 328 237 100 328 stone
+fill 237 101 328 237 102 328 dirt
+setblock 237 103 328 stone
+fill 238 20 328 238 100 328 stone
+fill 238 101 328 238 102 328 dirt
+setblock 238 103 328 stone
+fill 239 20 328 239 101 328 stone
+fill 239 102 328 239 103 328 dirt
+setblock 239 104 328 stone
+fill 192 20 327 192 79 327 stone
+fill 192 80 327 192 81 327 dirt
+setblock 192 82 327 grass_block
+fill 193 20 327 193 79 327 stone
+fill 193 80 327 193 81 327 dirt
+setblock 193 82 327 grass_block
+fill 194 20 327 194 79 327 stone
+fill 194 80 327 194 81 327 dirt
+setblock 194 82 327 grass_block
+fill 195 20 327 195 80 327 stone
+fill 195 81 327 195 82 327 dirt
+setblock 195 83 327 grass_block
+fill 196 20 327 196 80 327 stone
+fill 196 81 327 196 82 327 dirt
+setblock 196 83 327 grass_block
+fill 197 20 327 197 80 327 stone
+fill 197 81 327 197 82 327 dirt
+setblock 197 83 327 grass_block
+fill 198 20 327 198 80 327 stone
+fill 198 81 327 198 82 327 dirt
+setblock 198 83 327 grass_block
+fill 199 20 327 199 81 327 stone
+fill 199 82 327 199 83 327 dirt
+setblock 199 84 327 grass_block
+fill 200 20 327 200 80 327 stone
+fill 200 81 327 200 82 327 dirt
+setblock 200 83 327 grass_block
+fill 201 20 327 201 80 327 stone
+fill 201 81 327 201 82 327 dirt
+setblock 201 83 327 grass_block
+fill 202 20 327 202 80 327 stone
+fill 202 81 327 202 82 327 dirt
+setblock 202 83 327 grass_block
+fill 203 20 327 203 81 327 stone
+fill 203 82 327 203 83 327 dirt
+setblock 203 84 327 grass_block
+fill 204 20 327 204 81 327 stone
+fill 204 82 327 204 83 327 dirt
+setblock 204 84 327 grass_block
+fill 205 20 327 205 83 327 stone
+fill 205 84 327 205 85 327 dirt
+setblock 205 86 327 grass_block
+fill 206 20 327 206 84 327 stone
+fill 206 85 327 206 86 327 dirt
+setblock 206 87 327 grass_block
+fill 207 20 327 207 86 327 stone
+fill 207 87 327 207 88 327 dirt
+setblock 207 89 327 grass_block
+fill 208 20 327 208 89 327 stone
+fill 208 90 327 208 91 327 dirt
+setblock 208 92 327 stone
+fill 209 20 327 209 91 327 stone
+fill 209 92 327 209 93 327 dirt
+setblock 209 94 327 stone
+fill 210 20 327 210 93 327 stone
+fill 210 94 327 210 95 327 dirt
+setblock 210 96 327 stone
+fill 211 20 327 211 95 327 stone
+fill 211 96 327 211 97 327 dirt
+setblock 211 98 327 stone
+fill 212 20 327 212 97 327 stone
+fill 212 98 327 212 99 327 dirt
+setblock 212 100 327 stone
+fill 213 20 327 213 98 327 stone
+fill 213 99 327 213 100 327 dirt
+setblock 213 101 327 stone
+fill 214 20 327 214 100 327 stone
+fill 214 101 327 214 102 327 dirt
+setblock 214 103 327 stone
+fill 215 20 327 215 102 327 stone
+fill 215 103 327 215 104 327 dirt
+setblock 215 105 327 stone
+fill 216 20 327 216 104 327 stone
+fill 216 105 327 216 106 327 dirt
+setblock 216 107 327 stone
+fill 217 20 327 217 106 327 stone
+fill 217 107 327 217 108 327 dirt
+setblock 217 109 327 snow
+fill 218 20 327 218 108 327 stone
+fill 218 109 327 218 110 327 dirt
+setblock 218 111 327 snow
+fill 219 20 327 219 109 327 stone
+fill 219 110 327 219 111 327 dirt
+setblock 219 112 327 snow
+fill 220 20 327 220 110 327 stone
+fill 220 111 327 220 112 327 dirt
+setblock 220 113 327 snow
+fill 221 20 327 221 112 327 stone
+fill 221 113 327 221 114 327 dirt
+setblock 221 115 327 snow
+fill 222 20 327 222 113 327 stone
+fill 222 114 327 222 115 327 dirt
+setblock 222 116 327 snow
+fill 223 20 327 223 115 327 stone
+fill 223 116 327 223 117 327 dirt
+setblock 223 118 327 snow
+fill 224 20 327 224 115 327 stone
+fill 224 116 327 224 117 327 dirt
+setblock 224 118 327 snow
+fill 225 20 327 225 115 327 stone
+fill 225 116 327 225 117 327 dirt
+setblock 225 118 327 snow
+fill 226 20 327 226 115 327 stone
+fill 226 116 327 226 117 327 dirt
+setblock 226 118 327 snow
+fill 227 20 327 227 115 327 stone
+fill 227 116 327 227 117 327 dirt
+setblock 227 118 327 snow
+fill 228 20 327 228 113 327 stone
+fill 228 114 327 228 115 327 dirt
+setblock 228 116 327 snow
+fill 229 20 327 229 111 327 stone
+fill 229 112 327 229 113 327 dirt
+setblock 229 114 327 snow
+fill 230 20 327 230 109 327 stone
+fill 230 110 327 230 111 327 dirt
+setblock 230 112 327 snow
+fill 231 20 327 231 107 327 stone
+fill 231 108 327 231 109 327 dirt
+setblock 231 110 327 snow
+fill 232 20 327 232 105 327 stone
+fill 232 106 327 232 107 327 dirt
+setblock 232 108 327 snow
+fill 233 20 327 233 104 327 stone
+fill 233 105 327 233 106 327 dirt
+setblock 233 107 327 stone
+fill 234 20 327 234 103 327 stone
+fill 234 104 327 234 105 327 dirt
+setblock 234 106 327 stone
+fill 235 20 327 235 102 327 stone
+fill 235 103 327 235 104 327 dirt
+setblock 235 105 327 stone
+fill 236 20 327 236 102 327 stone
+fill 236 103 327 236 104 327 dirt
+setblock 236 105 327 stone
+fill 237 20 327 237 102 327 stone
+fill 237 103 327 237 104 327 dirt
+setblock 237 105 327 stone
+fill 238 20 327 238 102 327 stone
+fill 238 103 327 238 104 327 dirt
+setblock 238 105 327 stone
+fill 239 20 327 239 102 327 stone
+fill 239 103 327 239 104 327 dirt
+setblock 239 105 327 stone
+fill 192 20 326 192 77 326 stone
+fill 192 78 326 192 79 326 dirt
+setblock 192 80 326 grass_block
+fill 193 20 326 193 78 326 stone
+fill 193 79 326 193 80 326 dirt
+setblock 193 81 326 grass_block
+fill 194 20 326 194 78 326 stone
+fill 194 79 326 194 80 326 dirt
+setblock 194 81 326 grass_block
+fill 195 20 326 195 78 326 stone
+fill 195 79 326 195 80 326 dirt
+setblock 195 81 326 grass_block
+fill 196 20 326 196 79 326 stone
+fill 196 80 326 196 81 326 dirt
+setblock 196 82 326 grass_block
+fill 197 20 326 197 79 326 stone
+fill 197 80 326 197 81 326 dirt
+setblock 197 82 326 grass_block
+fill 198 20 326 198 79 326 stone
+fill 198 80 326 198 81 326 dirt
+setblock 198 82 326 grass_block
+fill 199 20 326 199 80 326 stone
+fill 199 81 326 199 82 326 dirt
+setblock 199 83 326 grass_block
+fill 200 20 326 200 80 326 stone
+fill 200 81 326 200 82 326 dirt
+setblock 200 83 326 grass_block
+fill 201 20 326 201 80 326 stone
+fill 201 81 326 201 82 326 dirt
+setblock 201 83 326 grass_block
+fill 202 20 326 202 81 326 stone
+fill 202 82 326 202 83 326 dirt
+setblock 202 84 326 grass_block
+fill 203 20 326 203 81 326 stone
+fill 203 82 326 203 83 326 dirt
+setblock 203 84 326 grass_block
+fill 204 20 326 204 82 326 stone
+fill 204 83 326 204 84 326 dirt
+setblock 204 85 326 grass_block
+fill 205 20 326 205 84 326 stone
+fill 205 85 326 205 86 326 dirt
+setblock 205 87 326 grass_block
+fill 206 20 326 206 85 326 stone
+fill 206 86 326 206 87 326 dirt
+setblock 206 88 326 grass_block
+fill 207 20 326 207 88 326 stone
+fill 207 89 326 207 90 326 dirt
+setblock 207 91 326 grass_block
+fill 208 20 326 208 89 326 stone
+fill 208 90 326 208 91 326 dirt
+setblock 208 92 326 stone
+fill 209 20 326 209 91 326 stone
+fill 209 92 326 209 93 326 dirt
+setblock 209 94 326 stone
+fill 210 20 326 210 92 326 stone
+fill 210 93 326 210 94 326 dirt
+setblock 210 95 326 stone
+fill 211 20 326 211 94 326 stone
+fill 211 95 326 211 96 326 dirt
+setblock 211 97 326 stone
+fill 212 20 326 212 95 326 stone
+fill 212 96 326 212 97 326 dirt
+setblock 212 98 326 stone
+fill 213 20 326 213 97 326 stone
+fill 213 98 326 213 99 326 dirt
+setblock 213 100 326 stone
+fill 214 20 326 214 98 326 stone
+fill 214 99 326 214 100 326 dirt
+setblock 214 101 326 stone
+fill 215 20 326 215 100 326 stone
+fill 215 101 326 215 102 326 dirt
+setblock 215 103 326 stone
+fill 216 20 326 216 102 326 stone
+fill 216 103 326 216 104 326 dirt
+setblock 216 105 326 stone
+fill 217 20 326 217 104 326 stone
+fill 217 105 326 217 106 326 dirt
+setblock 217 107 326 stone
+fill 218 20 326 218 105 326 stone
+fill 218 106 326 218 107 326 dirt
+setblock 218 108 326 snow
+fill 219 20 326 219 107 326 stone
+fill 219 108 326 219 109 326 dirt
+setblock 219 110 326 snow
+fill 220 20 326 220 109 326 stone
+fill 220 110 326 220 111 326 dirt
+setblock 220 112 326 snow
+fill 221 20 326 221 111 326 stone
+fill 221 112 326 221 113 326 dirt
+setblock 221 114 326 snow
+fill 222 20 326 222 113 326 stone
+fill 222 114 326 222 115 326 dirt
+setblock 222 116 326 snow
+fill 223 20 326 223 115 326 stone
+fill 223 116 326 223 117 326 dirt
+setblock 223 118 326 snow
+fill 224 20 326 224 115 326 stone
+fill 224 116 326 224 117 326 dirt
+setblock 224 118 326 snow
+fill 225 20 326 225 115 326 stone
+fill 225 116 326 225 117 326 dirt
+setblock 225 118 326 snow
+fill 226 20 326 226 115 326 stone
+fill 226 116 326 226 117 326 dirt
+setblock 226 118 326 snow
+fill 227 20 326 227 115 326 stone
+fill 227 116 326 227 117 326 dirt
+setblock 227 118 326 snow
+fill 228 20 326 228 114 326 stone
+fill 228 115 326 228 116 326 dirt
+setblock 228 117 326 snow
+fill 229 20 326 229 112 326 stone
+fill 229 113 326 229 114 326 dirt
+setblock 229 115 326 snow
+fill 230 20 326 230 110 326 stone
+fill 230 111 326 230 112 326 dirt
+setblock 230 113 326 snow
+fill 231 20 326 231 109 326 stone
+fill 231 110 326 231 111 326 dirt
+setblock 231 112 326 snow
+fill 232 20 326 232 107 326 stone
+fill 232 108 326 232 109 326 dirt
+setblock 232 110 326 snow
+fill 233 20 326 233 106 326 stone
+fill 233 107 326 233 108 326 dirt
+setblock 233 109 326 snow
+fill 234 20 326 234 105 326 stone
+fill 234 106 326 234 107 326 dirt
+setblock 234 108 326 snow
+fill 235 20 326 235 105 326 stone
+fill 235 106 326 235 107 326 dirt
+setblock 235 108 326 snow
+fill 236 20 326 236 105 326 stone
+fill 236 106 326 236 107 326 dirt
+setblock 236 108 326 snow
+fill 237 20 326 237 104 326 stone
+fill 237 105 326 237 106 326 dirt
+setblock 237 107 326 stone
+fill 238 20 326 238 104 326 stone
+fill 238 105 326 238 106 326 dirt
+setblock 238 107 326 stone
+fill 239 20 326 239 103 326 stone
+fill 239 104 326 239 105 326 dirt
+setblock 239 106 326 stone
+fill 192 20 325 192 77 325 stone
+fill 192 78 325 192 79 325 dirt
+setblock 192 80 325 grass_block
+fill 193 20 325 193 77 325 stone
+fill 193 78 325 193 79 325 dirt
+setblock 193 80 325 grass_block
+fill 194 20 325 194 78 325 stone
+fill 194 79 325 194 80 325 dirt
+setblock 194 81 325 grass_block
+fill 195 20 325 195 78 325 stone
+fill 195 79 325 195 80 325 dirt
+setblock 195 81 325 grass_block
+fill 196 20 325 196 78 325 stone
+fill 196 79 325 196 80 325 dirt
+setblock 196 81 325 grass_block
+fill 197 20 325 197 79 325 stone
+fill 197 80 325 197 81 325 dirt
+setblock 197 82 325 grass_block
+fill 198 20 325 198 79 325 stone
+fill 198 80 325 198 81 325 dirt
+setblock 198 82 325 grass_block
+fill 199 20 325 199 80 325 stone
+fill 199 81 325 199 82 325 dirt
+setblock 199 83 325 grass_block
+fill 200 20 325 200 80 325 stone
+fill 200 81 325 200 82 325 dirt
+setblock 200 83 325 grass_block
+fill 201 20 325 201 81 325 stone
+fill 201 82 325 201 83 325 dirt
+setblock 201 84 325 grass_block
+fill 202 20 325 202 81 325 stone
+fill 202 82 325 202 83 325 dirt
+setblock 202 84 325 grass_block
+fill 203 20 325 203 82 325 stone
+fill 203 83 325 203 84 325 dirt
+setblock 203 85 325 grass_block
+fill 204 20 325 204 83 325 stone
+fill 204 84 325 204 85 325 dirt
+setblock 204 86 325 grass_block
+fill 205 20 325 205 85 325 stone
+fill 205 86 325 205 87 325 dirt
+setblock 205 88 325 grass_block
+fill 206 20 325 206 86 325 stone
+fill 206 87 325 206 88 325 dirt
+setblock 206 89 325 grass_block
+fill 207 20 325 207 88 325 stone
+fill 207 89 325 207 90 325 dirt
+setblock 207 91 325 grass_block
+fill 208 20 325 208 89 325 stone
+fill 208 90 325 208 91 325 dirt
+setblock 208 92 325 stone
+fill 209 20 325 209 90 325 stone
+fill 209 91 325 209 92 325 dirt
+setblock 209 93 325 stone
+fill 210 20 325 210 91 325 stone
+fill 210 92 325 210 93 325 dirt
+setblock 210 94 325 stone
+fill 211 20 325 211 93 325 stone
+fill 211 94 325 211 95 325 dirt
+setblock 211 96 325 stone
+fill 212 20 325 212 94 325 stone
+fill 212 95 325 212 96 325 dirt
+setblock 212 97 325 stone
+fill 213 20 325 213 95 325 stone
+fill 213 96 325 213 97 325 dirt
+setblock 213 98 325 stone
+fill 214 20 325 214 97 325 stone
+fill 214 98 325 214 99 325 dirt
+setblock 214 100 325 stone
+fill 215 20 325 215 98 325 stone
+fill 215 99 325 215 100 325 dirt
+setblock 215 101 325 stone
+fill 216 20 325 216 100 325 stone
+fill 216 101 325 216 102 325 dirt
+setblock 216 103 325 stone
+fill 217 20 325 217 102 325 stone
+fill 217 103 325 217 104 325 dirt
+setblock 217 105 325 stone
+fill 218 20 325 218 104 325 stone
+fill 218 105 325 218 106 325 dirt
+setblock 218 107 325 stone
+fill 219 20 325 219 106 325 stone
+fill 219 107 325 219 108 325 dirt
+setblock 219 109 325 snow
+fill 220 20 325 220 109 325 stone
+fill 220 110 325 220 111 325 dirt
+setblock 220 112 325 snow
+fill 221 20 325 221 111 325 stone
+fill 221 112 325 221 113 325 dirt
+setblock 221 114 325 snow
+fill 222 20 325 222 113 325 stone
+fill 222 114 325 222 115 325 dirt
+setblock 222 116 325 snow
+fill 223 20 325 223 115 325 stone
+fill 223 116 325 223 117 325 dirt
+setblock 223 118 325 snow
+fill 224 20 325 224 115 325 stone
+fill 224 116 325 224 117 325 dirt
+setblock 224 118 325 snow
+fill 225 20 325 225 115 325 stone
+fill 225 116 325 225 117 325 dirt
+setblock 225 118 325 snow
+fill 226 20 325 226 115 325 stone
+fill 226 116 325 226 117 325 dirt
+setblock 226 118 325 snow
+fill 227 20 325 227 115 325 stone
+fill 227 116 325 227 117 325 dirt
+setblock 227 118 325 snow
+fill 228 20 325 228 113 325 stone
+fill 228 114 325 228 115 325 dirt
+setblock 228 116 325 snow
+fill 229 20 325 229 112 325 stone
+fill 229 113 325 229 114 325 dirt
+setblock 229 115 325 snow
+fill 230 20 325 230 110 325 stone
+fill 230 111 325 230 112 325 dirt
+setblock 230 113 325 snow
+fill 231 20 325 231 109 325 stone
+fill 231 110 325 231 111 325 dirt
+setblock 231 112 325 snow
+fill 232 20 325 232 108 325 stone
+fill 232 109 325 232 110 325 dirt
+setblock 232 111 325 snow
+fill 233 20 325 233 107 325 stone
+fill 233 108 325 233 109 325 dirt
+setblock 233 110 325 snow
+fill 234 20 325 234 107 325 stone
+fill 234 108 325 234 109 325 dirt
+setblock 234 110 325 snow
+fill 235 20 325 235 106 325 stone
+fill 235 107 325 235 108 325 dirt
+setblock 235 109 325 snow
+fill 236 20 325 236 106 325 stone
+fill 236 107 325 236 108 325 dirt
+setblock 236 109 325 snow
+fill 237 20 325 237 106 325 stone
+fill 237 107 325 237 108 325 dirt
+setblock 237 109 325 snow
+fill 238 20 325 238 104 325 stone
+fill 238 105 325 238 106 325 dirt
+setblock 238 107 325 stone
+fill 239 20 325 239 103 325 stone
+fill 239 104 325 239 105 325 dirt
+setblock 239 106 325 stone
+fill 192 20 324 192 77 324 stone
+fill 192 78 324 192 79 324 dirt
+setblock 192 80 324 grass_block
+fill 193 20 324 193 78 324 stone
+fill 193 79 324 193 80 324 dirt
+setblock 193 81 324 grass_block
+fill 194 20 324 194 78 324 stone
+fill 194 79 324 194 80 324 dirt
+setblock 194 81 324 grass_block
+fill 195 20 324 195 78 324 stone
+fill 195 79 324 195 80 324 dirt
+setblock 195 81 324 grass_block
+fill 196 20 324 196 79 324 stone
+fill 196 80 324 196 81 324 dirt
+setblock 196 82 324 grass_block
+fill 197 20 324 197 79 324 stone
+fill 197 80 324 197 81 324 dirt
+setblock 197 82 324 grass_block
+fill 198 20 324 198 80 324 stone
+fill 198 81 324 198 82 324 dirt
+setblock 198 83 324 grass_block
+fill 199 20 324 199 80 324 stone
+fill 199 81 324 199 82 324 dirt
+setblock 199 83 324 grass_block
+fill 200 20 324 200 81 324 stone
+fill 200 82 324 200 83 324 dirt
+setblock 200 84 324 grass_block
+fill 201 20 324 201 82 324 stone
+fill 201 83 324 201 84 324 dirt
+setblock 201 85 324 grass_block
+fill 202 20 324 202 82 324 stone
+fill 202 83 324 202 84 324 dirt
+setblock 202 85 324 grass_block
+fill 203 20 324 203 83 324 stone
+fill 203 84 324 203 85 324 dirt
+setblock 203 86 324 grass_block
+fill 204 20 324 204 84 324 stone
+fill 204 85 324 204 86 324 dirt
+setblock 204 87 324 grass_block
+fill 205 20 324 205 85 324 stone
+fill 205 86 324 205 87 324 dirt
+setblock 205 88 324 grass_block
+fill 206 20 324 206 86 324 stone
+fill 206 87 324 206 88 324 dirt
+setblock 206 89 324 grass_block
+fill 207 20 324 207 88 324 stone
+fill 207 89 324 207 90 324 dirt
+setblock 207 91 324 grass_block
+fill 208 20 324 208 89 324 stone
+fill 208 90 324 208 91 324 dirt
+setblock 208 92 324 stone
+fill 209 20 324 209 90 324 stone
+fill 209 91 324 209 92 324 dirt
+setblock 209 93 324 stone
+fill 210 20 324 210 91 324 stone
+fill 210 92 324 210 93 324 dirt
+setblock 210 94 324 stone
+fill 211 20 324 211 92 324 stone
+fill 211 93 324 211 94 324 dirt
+setblock 211 95 324 stone
+fill 212 20 324 212 93 324 stone
+fill 212 94 324 212 95 324 dirt
+setblock 212 96 324 stone
+fill 213 20 324 213 94 324 stone
+fill 213 95 324 213 96 324 dirt
+setblock 213 97 324 stone
+fill 214 20 324 214 96 324 stone
+fill 214 97 324 214 98 324 dirt
+setblock 214 99 324 stone
+fill 215 20 324 215 97 324 stone
+fill 215 98 324 215 99 324 dirt
+setblock 215 100 324 stone
+fill 216 20 324 216 100 324 stone
+fill 216 101 324 216 102 324 dirt
+setblock 216 103 324 stone
+fill 217 20 324 217 101 324 stone
+fill 217 102 324 217 103 324 dirt
+setblock 217 104 324 stone
+fill 218 20 324 218 104 324 stone
+fill 218 105 324 218 106 324 dirt
+setblock 218 107 324 stone
+fill 219 20 324 219 106 324 stone
+fill 219 107 324 219 108 324 dirt
+setblock 219 109 324 snow
+fill 220 20 324 220 109 324 stone
+fill 220 110 324 220 111 324 dirt
+setblock 220 112 324 snow
+fill 221 20 324 221 111 324 stone
+fill 221 112 324 221 113 324 dirt
+setblock 221 114 324 snow
+fill 222 20 324 222 113 324 stone
+fill 222 114 324 222 115 324 dirt
+setblock 222 116 324 snow
+fill 223 20 324 223 114 324 stone
+fill 223 115 324 223 116 324 dirt
+setblock 223 117 324 snow
+fill 224 20 324 224 115 324 stone
+fill 224 116 324 224 117 324 dirt
+setblock 224 118 324 snow
+fill 225 20 324 225 114 324 stone
+fill 225 115 324 225 116 324 dirt
+setblock 225 117 324 snow
+fill 226 20 324 226 113 324 stone
+fill 226 114 324 226 115 324 dirt
+setblock 226 116 324 snow
+fill 227 20 324 227 112 324 stone
+fill 227 113 324 227 114 324 dirt
+setblock 227 115 324 snow
+fill 228 20 324 228 111 324 stone
+fill 228 112 324 228 113 324 dirt
+setblock 228 114 324 snow
+fill 229 20 324 229 110 324 stone
+fill 229 111 324 229 112 324 dirt
+setblock 229 113 324 snow
+fill 230 20 324 230 109 324 stone
+fill 230 110 324 230 111 324 dirt
+setblock 230 112 324 snow
+fill 231 20 324 231 108 324 stone
+fill 231 109 324 231 110 324 dirt
+setblock 231 111 324 snow
+fill 232 20 324 232 108 324 stone
+fill 232 109 324 232 110 324 dirt
+setblock 232 111 324 snow
+fill 233 20 324 233 107 324 stone
+fill 233 108 324 233 109 324 dirt
+setblock 233 110 324 snow
+fill 234 20 324 234 108 324 stone
+fill 234 109 324 234 110 324 dirt
+setblock 234 111 324 snow
+fill 235 20 324 235 107 324 stone
+fill 235 108 324 235 109 324 dirt
+setblock 235 110 324 snow
+fill 236 20 324 236 107 324 stone
+fill 236 108 324 236 109 324 dirt
+setblock 236 110 324 snow
+fill 237 20 324 237 106 324 stone
+fill 237 107 324 237 108 324 dirt
+setblock 237 109 324 snow
+fill 238 20 324 238 104 324 stone
+fill 238 105 324 238 106 324 dirt
+setblock 238 107 324 stone
+fill 239 20 324 239 102 324 stone
+fill 239 103 324 239 104 324 dirt
+setblock 239 105 324 stone
+fill 192 20 323 192 78 323 stone
+fill 192 79 323 192 80 323 dirt
+setblock 192 81 323 grass_block
+fill 193 20 323 193 79 323 stone
+fill 193 80 323 193 81 323 dirt
+setblock 193 82 323 grass_block
+fill 194 20 323 194 79 323 stone
+fill 194 80 323 194 81 323 dirt
+setblock 194 82 323 grass_block
+fill 195 20 323 195 79 323 stone
+fill 195 80 323 195 81 323 dirt
+setblock 195 82 323 grass_block
+fill 196 20 323 196 79 323 stone
+fill 196 80 323 196 81 323 dirt
+setblock 196 82 323 grass_block
+fill 197 20 323 197 80 323 stone
+fill 197 81 323 197 82 323 dirt
+setblock 197 83 323 grass_block
+fill 198 20 323 198 80 323 stone
+fill 198 81 323 198 82 323 dirt
+setblock 198 83 323 grass_block
+fill 199 20 323 199 81 323 stone
+fill 199 82 323 199 83 323 dirt
+setblock 199 84 323 grass_block
+fill 200 20 323 200 82 323 stone
+fill 200 83 323 200 84 323 dirt
+setblock 200 85 323 grass_block
+fill 201 20 323 201 82 323 stone
+fill 201 83 323 201 84 323 dirt
+setblock 201 85 323 grass_block
+fill 202 20 323 202 83 323 stone
+fill 202 84 323 202 85 323 dirt
+setblock 202 86 323 grass_block
+fill 203 20 323 203 84 323 stone
+fill 203 85 323 203 86 323 dirt
+setblock 203 87 323 grass_block
+fill 204 20 323 204 85 323 stone
+fill 204 86 323 204 87 323 dirt
+setblock 204 88 323 grass_block
+fill 205 20 323 205 85 323 stone
+fill 205 86 323 205 87 323 dirt
+setblock 205 88 323 grass_block
+fill 206 20 323 206 86 323 stone
+fill 206 87 323 206 88 323 dirt
+setblock 206 89 323 grass_block
+fill 207 20 323 207 87 323 stone
+fill 207 88 323 207 89 323 dirt
+setblock 207 90 323 grass_block
+fill 208 20 323 208 88 323 stone
+fill 208 89 323 208 90 323 dirt
+setblock 208 91 323 grass_block
+fill 209 20 323 209 89 323 stone
+fill 209 90 323 209 91 323 dirt
+setblock 209 92 323 stone
+fill 210 20 323 210 90 323 stone
+fill 210 91 323 210 92 323 dirt
+setblock 210 93 323 stone
+fill 211 20 323 211 91 323 stone
+fill 211 92 323 211 93 323 dirt
+setblock 211 94 323 stone
+fill 212 20 323 212 93 323 stone
+fill 212 94 323 212 95 323 dirt
+setblock 212 96 323 stone
+fill 213 20 323 213 94 323 stone
+fill 213 95 323 213 96 323 dirt
+setblock 213 97 323 stone
+fill 214 20 323 214 96 323 stone
+fill 214 97 323 214 98 323 dirt
+setblock 214 99 323 stone
+fill 215 20 323 215 98 323 stone
+fill 215 99 323 215 100 323 dirt
+setblock 215 101 323 stone
+fill 216 20 323 216 100 323 stone
+fill 216 101 323 216 102 323 dirt
+setblock 216 103 323 stone
+fill 217 20 323 217 102 323 stone
+fill 217 103 323 217 104 323 dirt
+setblock 217 105 323 stone
+fill 218 20 323 218 105 323 stone
+fill 218 106 323 218 107 323 dirt
+setblock 218 108 323 snow
+fill 219 20 323 219 107 323 stone
+fill 219 108 323 219 109 323 dirt
+setblock 219 110 323 snow
+fill 220 20 323 220 109 323 stone
+fill 220 110 323 220 111 323 dirt
+setblock 220 112 323 snow
+fill 221 20 323 221 111 323 stone
+fill 221 112 323 221 113 323 dirt
+setblock 221 114 323 snow
+fill 222 20 323 222 112 323 stone
+fill 222 113 323 222 114 323 dirt
+setblock 222 115 323 snow
+fill 223 20 323 223 113 323 stone
+fill 223 114 323 223 115 323 dirt
+setblock 223 116 323 snow
+fill 224 20 323 224 113 323 stone
+fill 224 114 323 224 115 323 dirt
+setblock 224 116 323 snow
+fill 225 20 323 225 112 323 stone
+fill 225 113 323 225 114 323 dirt
+setblock 225 115 323 snow
+fill 226 20 323 226 111 323 stone
+fill 226 112 323 226 113 323 dirt
+setblock 226 114 323 snow
+fill 227 20 323 227 109 323 stone
+fill 227 110 323 227 111 323 dirt
+setblock 227 112 323 snow
+fill 228 20 323 228 108 323 stone
+fill 228 109 323 228 110 323 dirt
+setblock 228 111 323 snow
+fill 229 20 323 229 107 323 stone
+fill 229 108 323 229 109 323 dirt
+setblock 229 110 323 snow
+fill 230 20 323 230 106 323 stone
+fill 230 107 323 230 108 323 dirt
+setblock 230 109 323 snow
+fill 231 20 323 231 106 323 stone
+fill 231 107 323 231 108 323 dirt
+setblock 231 109 323 snow
+fill 232 20 323 232 106 323 stone
+fill 232 107 323 232 108 323 dirt
+setblock 232 109 323 snow
+fill 233 20 323 233 106 323 stone
+fill 233 107 323 233 108 323 dirt
+setblock 233 109 323 snow
+fill 234 20 323 234 107 323 stone
+fill 234 108 323 234 109 323 dirt
+setblock 234 110 323 snow
+fill 235 20 323 235 106 323 stone
+fill 235 107 323 235 108 323 dirt
+setblock 235 109 323 snow
+fill 236 20 323 236 106 323 stone
+fill 236 107 323 236 108 323 dirt
+setblock 236 109 323 snow
+fill 237 20 323 237 105 323 stone
+fill 237 106 323 237 107 323 dirt
+setblock 237 108 323 snow
+fill 238 20 323 238 103 323 stone
+fill 238 104 323 238 105 323 dirt
+setblock 238 106 323 stone
+fill 239 20 323 239 101 323 stone
+fill 239 102 323 239 103 323 dirt
+setblock 239 104 323 stone
+fill 192 20 322 192 80 322 stone
+fill 192 81 322 192 82 322 dirt
+setblock 192 83 322 grass_block
+fill 193 20 322 193 80 322 stone
+fill 193 81 322 193 82 322 dirt
+setblock 193 83 322 grass_block
+fill 194 20 322 194 80 322 stone
+fill 194 81 322 194 82 322 dirt
+setblock 194 83 322 grass_block
+fill 195 20 322 195 80 322 stone
+fill 195 81 322 195 82 322 dirt
+setblock 195 83 322 grass_block
+fill 196 20 322 196 80 322 stone
+fill 196 81 322 196 82 322 dirt
+setblock 196 83 322 grass_block
+fill 197 20 322 197 80 322 stone
+fill 197 81 322 197 82 322 dirt
+setblock 197 83 322 grass_block
+fill 198 20 322 198 81 322 stone
+fill 198 82 322 198 83 322 dirt
+setblock 198 84 322 grass_block
+fill 199 20 322 199 82 322 stone
+fill 199 83 322 199 84 322 dirt
+setblock 199 85 322 grass_block
+fill 200 20 322 200 82 322 stone
+fill 200 83 322 200 84 322 dirt
+setblock 200 85 322 grass_block
+fill 201 20 322 201 83 322 stone
+fill 201 84 322 201 85 322 dirt
+setblock 201 86 322 grass_block
+fill 202 20 322 202 83 322 stone
+fill 202 84 322 202 85 322 dirt
+setblock 202 86 322 grass_block
+fill 203 20 322 203 84 322 stone
+fill 203 85 322 203 86 322 dirt
+setblock 203 87 322 grass_block
+fill 204 20 322 204 84 322 stone
+fill 204 85 322 204 86 322 dirt
+setblock 204 87 322 grass_block
+fill 205 20 322 205 85 322 stone
+fill 205 86 322 205 87 322 dirt
+setblock 205 88 322 grass_block
+fill 206 20 322 206 85 322 stone
+fill 206 86 322 206 87 322 dirt
+setblock 206 88 322 grass_block
+fill 207 20 322 207 86 322 stone
+fill 207 87 322 207 88 322 dirt
+setblock 207 89 322 grass_block
+fill 208 20 322 208 87 322 stone
+fill 208 88 322 208 89 322 dirt
+setblock 208 90 322 grass_block
+fill 209 20 322 209 88 322 stone
+fill 209 89 322 209 90 322 dirt
+setblock 209 91 322 grass_block
+fill 210 20 322 210 89 322 stone
+fill 210 90 322 210 91 322 dirt
+setblock 210 92 322 stone
+fill 211 20 322 211 91 322 stone
+fill 211 92 322 211 93 322 dirt
+setblock 211 94 322 stone
+fill 212 20 322 212 93 322 stone
+fill 212 94 322 212 95 322 dirt
+setblock 212 96 322 stone
+fill 213 20 322 213 94 322 stone
+fill 213 95 322 213 96 322 dirt
+setblock 213 97 322 stone
+fill 214 20 322 214 97 322 stone
+fill 214 98 322 214 99 322 dirt
+setblock 214 100 322 stone
+fill 215 20 322 215 99 322 stone
+fill 215 100 322 215 101 322 dirt
+setblock 215 102 322 stone
+fill 216 20 322 216 101 322 stone
+fill 216 102 322 216 103 322 dirt
+setblock 216 104 322 stone
+fill 217 20 322 217 103 322 stone
+fill 217 104 322 217 105 322 dirt
+setblock 217 106 322 stone
+fill 218 20 322 218 106 322 stone
+fill 218 107 322 218 108 322 dirt
+setblock 218 109 322 snow
+fill 219 20 322 219 108 322 stone
+fill 219 109 322 219 110 322 dirt
+setblock 219 111 322 snow
+fill 220 20 322 220 110 322 stone
+fill 220 111 322 220 112 322 dirt
+setblock 220 113 322 snow
+fill 221 20 322 221 112 322 stone
+fill 221 113 322 221 114 322 dirt
+setblock 221 115 322 snow
+fill 222 20 322 222 112 322 stone
+fill 222 113 322 222 114 322 dirt
+setblock 222 115 322 snow
+fill 223 20 322 223 112 322 stone
+fill 223 113 322 223 114 322 dirt
+setblock 223 115 322 snow
+fill 224 20 322 224 110 322 stone
+fill 224 111 322 224 112 322 dirt
+setblock 224 113 322 snow
+fill 225 20 322 225 109 322 stone
+fill 225 110 322 225 111 322 dirt
+setblock 225 112 322 snow
+fill 226 20 322 226 107 322 stone
+fill 226 108 322 226 109 322 dirt
+setblock 226 110 322 snow
+fill 227 20 322 227 105 322 stone
+fill 227 106 322 227 107 322 dirt
+setblock 227 108 322 snow
+fill 228 20 322 228 104 322 stone
+fill 228 105 322 228 106 322 dirt
+setblock 228 107 322 stone
+fill 229 20 322 229 103 322 stone
+fill 229 104 322 229 105 322 dirt
+setblock 229 106 322 stone
+fill 230 20 322 230 103 322 stone
+fill 230 104 322 230 105 322 dirt
+setblock 230 106 322 stone
+fill 231 20 322 231 103 322 stone
+fill 231 104 322 231 105 322 dirt
+setblock 231 106 322 stone
+fill 232 20 322 232 104 322 stone
+fill 232 105 322 232 106 322 dirt
+setblock 232 107 322 stone
+fill 233 20 322 233 104 322 stone
+fill 233 105 322 233 106 322 dirt
+setblock 233 107 322 stone
+fill 234 20 322 234 105 322 stone
+fill 234 106 322 234 107 322 dirt
+setblock 234 108 322 snow
+fill 235 20 322 235 104 322 stone
+fill 235 105 322 235 106 322 dirt
+setblock 235 107 322 stone
+fill 236 20 322 236 104 322 stone
+fill 236 105 322 236 106 322 dirt
+setblock 236 107 322 stone
+fill 237 20 322 237 103 322 stone
+fill 237 104 322 237 105 322 dirt
+setblock 237 106 322 stone
+fill 238 20 322 238 101 322 stone
+fill 238 102 322 238 103 322 dirt
+setblock 238 104 322 stone
+fill 239 20 322 239 99 322 stone
+fill 239 100 322 239 101 322 dirt
+setblock 239 102 322 stone
+fill 192 20 321 192 81 321 stone
+fill 192 82 321 192 83 321 dirt
+setblock 192 84 321 grass_block
+fill 193 20 321 193 81 321 stone
+fill 193 82 321 193 83 321 dirt
+setblock 193 84 321 grass_block
+fill 194 20 321 194 81 321 stone
+fill 194 82 321 194 83 321 dirt
+setblock 194 84 321 grass_block
+fill 195 20 321 195 81 321 stone
+fill 195 82 321 195 83 321 dirt
+setblock 195 84 321 grass_block
+fill 196 20 321 196 81 321 stone
+fill 196 82 321 196 83 321 dirt
+setblock 196 84 321 grass_block
+fill 197 20 321 197 81 321 stone
+fill 197 82 321 197 83 321 dirt
+setblock 197 84 321 grass_block
+fill 198 20 321 198 81 321 stone
+fill 198 82 321 198 83 321 dirt
+setblock 198 84 321 grass_block
+fill 199 20 321 199 82 321 stone
+fill 199 83 321 199 84 321 dirt
+setblock 199 85 321 grass_block
+fill 200 20 321 200 82 321 stone
+fill 200 83 321 200 84 321 dirt
+setblock 200 85 321 grass_block
+fill 201 20 321 201 83 321 stone
+fill 201 84 321 201 85 321 dirt
+setblock 201 86 321 grass_block
+fill 202 20 321 202 83 321 stone
+fill 202 84 321 202 85 321 dirt
+setblock 202 86 321 grass_block
+fill 203 20 321 203 83 321 stone
+fill 203 84 321 203 85 321 dirt
+setblock 203 86 321 grass_block
+fill 204 20 321 204 84 321 stone
+fill 204 85 321 204 86 321 dirt
+setblock 204 87 321 grass_block
+fill 205 20 321 205 84 321 stone
+fill 205 85 321 205 86 321 dirt
+setblock 205 87 321 grass_block
+fill 206 20 321 206 85 321 stone
+fill 206 86 321 206 87 321 dirt
+setblock 206 88 321 grass_block
+fill 207 20 321 207 85 321 stone
+fill 207 86 321 207 87 321 dirt
+setblock 207 88 321 grass_block
+fill 208 20 321 208 86 321 stone
+fill 208 87 321 208 88 321 dirt
+setblock 208 89 321 grass_block
+fill 209 20 321 209 88 321 stone
+fill 209 89 321 209 90 321 dirt
+setblock 209 91 321 grass_block
+fill 210 20 321 210 89 321 stone
+fill 210 90 321 210 91 321 dirt
+setblock 210 92 321 stone
+fill 211 20 321 211 91 321 stone
+fill 211 92 321 211 93 321 dirt
+setblock 211 94 321 stone
+fill 212 20 321 212 93 321 stone
+fill 212 94 321 212 95 321 dirt
+setblock 212 96 321 stone
+fill 213 20 321 213 95 321 stone
+fill 213 96 321 213 97 321 dirt
+setblock 213 98 321 stone
+fill 214 20 321 214 97 321 stone
+fill 214 98 321 214 99 321 dirt
+setblock 214 100 321 stone
+fill 215 20 321 215 100 321 stone
+fill 215 101 321 215 102 321 dirt
+setblock 215 103 321 stone
+fill 216 20 321 216 102 321 stone
+fill 216 103 321 216 104 321 dirt
+setblock 216 105 321 stone
+fill 217 20 321 217 105 321 stone
+fill 217 106 321 217 107 321 dirt
+setblock 217 108 321 snow
+fill 218 20 321 218 107 321 stone
+fill 218 108 321 218 109 321 dirt
+setblock 218 110 321 snow
+fill 219 20 321 219 109 321 stone
+fill 219 110 321 219 111 321 dirt
+setblock 219 112 321 snow
+fill 220 20 321 220 111 321 stone
+fill 220 112 321 220 113 321 dirt
+setblock 220 114 321 snow
+fill 221 20 321 221 111 321 stone
+fill 221 112 321 221 113 321 dirt
+setblock 221 114 321 snow
+fill 222 20 321 222 111 321 stone
+fill 222 112 321 222 113 321 dirt
+setblock 222 114 321 snow
+fill 223 20 321 223 110 321 stone
+fill 223 111 321 223 112 321 dirt
+setblock 223 113 321 snow
+fill 224 20 321 224 108 321 stone
+fill 224 109 321 224 110 321 dirt
+setblock 224 111 321 snow
+fill 225 20 321 225 105 321 stone
+fill 225 106 321 225 107 321 dirt
+setblock 225 108 321 snow
+fill 226 20 321 226 103 321 stone
+fill 226 104 321 226 105 321 dirt
+setblock 226 106 321 stone
+fill 227 20 321 227 101 321 stone
+fill 227 102 321 227 103 321 dirt
+setblock 227 104 321 stone
+fill 228 20 321 228 100 321 stone
+fill 228 101 321 228 102 321 dirt
+setblock 228 103 321 stone
+fill 229 20 321 229 99 321 stone
+fill 229 100 321 229 101 321 dirt
+setblock 229 102 321 stone
+fill 230 20 321 230 99 321 stone
+fill 230 100 321 230 101 321 dirt
+setblock 230 102 321 stone
+fill 231 20 321 231 100 321 stone
+fill 231 101 321 231 102 321 dirt
+setblock 231 103 321 stone
+fill 232 20 321 232 100 321 stone
+fill 232 101 321 232 102 321 dirt
+setblock 232 103 321 stone
+fill 233 20 321 233 101 321 stone
+fill 233 102 321 233 103 321 dirt
+setblock 233 104 321 stone
+fill 234 20 321 234 102 321 stone
+fill 234 103 321 234 104 321 dirt
+setblock 234 105 321 stone
+fill 235 20 321 235 101 321 stone
+fill 235 102 321 235 103 321 dirt
+setblock 235 104 321 stone
+fill 236 20 321 236 101 321 stone
+fill 236 102 321 236 103 321 dirt
+setblock 236 104 321 stone
+fill 237 20 321 237 100 321 stone
+fill 237 101 321 237 102 321 dirt
+setblock 237 103 321 stone
+fill 238 20 321 238 98 321 stone
+fill 238 99 321 238 100 321 dirt
+setblock 238 101 321 stone
+fill 239 20 321 239 97 321 stone
+fill 239 98 321 239 99 321 dirt
+setblock 239 100 321 stone
+fill 192 20 320 192 82 320 stone
+fill 192 83 320 192 84 320 dirt
+setblock 192 85 320 grass_block
+fill 193 20 320 193 82 320 stone
+fill 193 83 320 193 84 320 dirt
+setblock 193 85 320 grass_block
+fill 194 20 320 194 81 320 stone
+fill 194 82 320 194 83 320 dirt
+setblock 194 84 320 grass_block
+fill 195 20 320 195 81 320 stone
+fill 195 82 320 195 83 320 dirt
+setblock 195 84 320 grass_block
+fill 196 20 320 196 81 320 stone
+fill 196 82 320 196 83 320 dirt
+setblock 196 84 320 grass_block
+fill 197 20 320 197 81 320 stone
+fill 197 82 320 197 83 320 dirt
+setblock 197 84 320 grass_block
+fill 198 20 320 198 81 320 stone
+fill 198 82 320 198 83 320 dirt
+setblock 198 84 320 grass_block
+fill 199 20 320 199 81 320 stone
+fill 199 82 320 199 83 320 dirt
+setblock 199 84 320 grass_block
+fill 200 20 320 200 81 320 stone
+fill 200 82 320 200 83 320 dirt
+setblock 200 84 320 grass_block
+fill 201 20 320 201 82 320 stone
+fill 201 83 320 201 84 320 dirt
+setblock 201 85 320 grass_block
+fill 202 20 320 202 82 320 stone
+fill 202 83 320 202 84 320 dirt
+setblock 202 85 320 grass_block
+fill 203 20 320 203 82 320 stone
+fill 203 83 320 203 84 320 dirt
+setblock 203 85 320 grass_block
+fill 204 20 320 204 83 320 stone
+fill 204 84 320 204 85 320 dirt
+setblock 204 86 320 grass_block
+fill 205 20 320 205 83 320 stone
+fill 205 84 320 205 85 320 dirt
+setblock 205 86 320 grass_block
+fill 206 20 320 206 84 320 stone
+fill 206 85 320 206 86 320 dirt
+setblock 206 87 320 grass_block
+fill 207 20 320 207 84 320 stone
+fill 207 85 320 207 86 320 dirt
+setblock 207 87 320 grass_block
+fill 208 20 320 208 85 320 stone
+fill 208 86 320 208 87 320 dirt
+setblock 208 88 320 grass_block
+fill 209 20 320 209 87 320 stone
+fill 209 88 320 209 89 320 dirt
+setblock 209 90 320 grass_block
+fill 210 20 320 210 89 320 stone
+fill 210 90 320 210 91 320 dirt
+setblock 210 92 320 stone
+fill 211 20 320 211 91 320 stone
+fill 211 92 320 211 93 320 dirt
+setblock 211 94 320 stone
+fill 212 20 320 212 93 320 stone
+fill 212 94 320 212 95 320 dirt
+setblock 212 96 320 stone
+fill 213 20 320 213 95 320 stone
+fill 213 96 320 213 97 320 dirt
+setblock 213 98 320 stone
+fill 214 20 320 214 98 320 stone
+fill 214 99 320 214 100 320 dirt
+setblock 214 101 320 stone
+fill 215 20 320 215 101 320 stone
+fill 215 102 320 215 103 320 dirt
+setblock 215 104 320 stone
+fill 216 20 320 216 103 320 stone
+fill 216 104 320 216 105 320 dirt
+setblock 216 106 320 stone
+fill 217 20 320 217 106 320 stone
+fill 217 107 320 217 108 320 dirt
+setblock 217 109 320 snow
+fill 218 20 320 218 108 320 stone
+fill 218 109 320 218 110 320 dirt
+setblock 218 111 320 snow
+fill 219 20 320 219 110 320 stone
+fill 219 111 320 219 112 320 dirt
+setblock 219 113 320 snow
+fill 220 20 320 220 111 320 stone
+fill 220 112 320 220 113 320 dirt
+setblock 220 114 320 snow
+fill 221 20 320 221 111 320 stone
+fill 221 112 320 221 113 320 dirt
+setblock 221 114 320 snow
+fill 222 20 320 222 109 320 stone
+fill 222 110 320 222 111 320 dirt
+setblock 222 112 320 snow
+fill 223 20 320 223 107 320 stone
+fill 223 108 320 223 109 320 dirt
+setblock 223 110 320 snow
+fill 224 20 320 224 104 320 stone
+fill 224 105 320 224 106 320 dirt
+setblock 224 107 320 stone
+fill 225 20 320 225 101 320 stone
+fill 225 102 320 225 103 320 dirt
+setblock 225 104 320 stone
+fill 226 20 320 226 99 320 stone
+fill 226 100 320 226 101 320 dirt
+setblock 226 102 320 stone
+fill 227 20 320 227 97 320 stone
+fill 227 98 320 227 99 320 dirt
+setblock 227 100 320 stone
+fill 228 20 320 228 96 320 stone
+fill 228 97 320 228 98 320 dirt
+setblock 228 99 320 stone
+fill 229 20 320 229 95 320 stone
+fill 229 96 320 229 97 320 dirt
+setblock 229 98 320 stone
+fill 230 20 320 230 95 320 stone
+fill 230 96 320 230 97 320 dirt
+setblock 230 98 320 stone
+fill 231 20 320 231 96 320 stone
+fill 231 97 320 231 98 320 dirt
+setblock 231 99 320 stone
+fill 232 20 320 232 97 320 stone
+fill 232 98 320 232 99 320 dirt
+setblock 232 100 320 stone
+fill 233 20 320 233 97 320 stone
+fill 233 98 320 233 99 320 dirt
+setblock 233 100 320 stone
+fill 234 20 320 234 98 320 stone
+fill 234 99 320 234 100 320 dirt
+setblock 234 101 320 stone
+fill 235 20 320 235 97 320 stone
+fill 235 98 320 235 99 320 dirt
+setblock 235 100 320 stone
+fill 236 20 320 236 97 320 stone
+fill 236 98 320 236 99 320 dirt
+setblock 236 100 320 stone
+fill 237 20 320 237 96 320 stone
+fill 237 97 320 237 98 320 dirt
+setblock 237 99 320 stone
+fill 238 20 320 238 95 320 stone
+fill 238 96 320 238 97 320 dirt
+setblock 238 98 320 stone
+fill 239 20 320 239 93 320 stone
+fill 239 94 320 239 95 320 dirt
+setblock 239 96 320 stone
+fill 192 20 319 192 82 319 stone
+fill 192 83 319 192 84 319 dirt
+setblock 192 85 319 grass_block
+fill 193 20 319 193 82 319 stone
+fill 193 83 319 193 84 319 dirt
+setblock 193 85 319 grass_block
+fill 194 20 319 194 81 319 stone
+fill 194 82 319 194 83 319 dirt
+setblock 194 84 319 grass_block
+fill 195 20 319 195 80 319 stone
+fill 195 81 319 195 82 319 dirt
+setblock 195 83 319 grass_block
+fill 196 20 319 196 80 319 stone
+fill 196 81 319 196 82 319 dirt
+setblock 196 83 319 grass_block
+fill 197 20 319 197 80 319 stone
+fill 197 81 319 197 82 319 dirt
+setblock 197 83 319 grass_block
+fill 198 20 319 198 80 319 stone
+fill 198 81 319 198 82 319 dirt
+setblock 198 83 319 grass_block
+fill 199 20 319 199 80 319 stone
+fill 199 81 319 199 82 319 dirt
+setblock 199 83 319 grass_block
+fill 200 20 319 200 80 319 stone
+fill 200 81 319 200 82 319 dirt
+setblock 200 83 319 grass_block
+fill 201 20 319 201 81 319 stone
+fill 201 82 319 201 83 319 dirt
+setblock 201 84 319 grass_block
+fill 202 20 319 202 81 319 stone
+fill 202 82 319 202 83 319 dirt
+setblock 202 84 319 grass_block
+fill 203 20 319 203 81 319 stone
+fill 203 82 319 203 83 319 dirt
+setblock 203 84 319 grass_block
+fill 204 20 319 204 81 319 stone
+fill 204 82 319 204 83 319 dirt
+setblock 204 84 319 grass_block
+fill 205 20 319 205 82 319 stone
+fill 205 83 319 205 84 319 dirt
+setblock 205 85 319 grass_block
+fill 206 20 319 206 82 319 stone
+fill 206 83 319 206 84 319 dirt
+setblock 206 85 319 grass_block
+fill 207 20 319 207 83 319 stone
+fill 207 84 319 207 85 319 dirt
+setblock 207 86 319 grass_block
+fill 208 20 319 208 84 319 stone
+fill 208 85 319 208 86 319 dirt
+setblock 208 87 319 grass_block
+fill 209 20 319 209 86 319 stone
+fill 209 87 319 209 88 319 dirt
+setblock 209 89 319 grass_block
+fill 210 20 319 210 88 319 stone
+fill 210 89 319 210 90 319 dirt
+setblock 210 91 319 grass_block
+fill 211 20 319 211 90 319 stone
+fill 211 91 319 211 92 319 dirt
+setblock 211 93 319 stone
+fill 212 20 319 212 93 319 stone
+fill 212 94 319 212 95 319 dirt
+setblock 212 96 319 stone
+fill 213 20 319 213 95 319 stone
+fill 213 96 319 213 97 319 dirt
+setblock 213 98 319 stone
+fill 214 20 319 214 98 319 stone
+fill 214 99 319 214 100 319 dirt
+setblock 214 101 319 stone
+fill 215 20 319 215 101 319 stone
+fill 215 102 319 215 103 319 dirt
+setblock 215 104 319 stone
+fill 216 20 319 216 103 319 stone
+fill 216 104 319 216 105 319 dirt
+setblock 216 106 319 stone
+fill 217 20 319 217 106 319 stone
+fill 217 107 319 217 108 319 dirt
+setblock 217 109 319 snow
+fill 218 20 319 218 108 319 stone
+fill 218 109 319 218 110 319 dirt
+setblock 218 111 319 snow
+fill 219 20 319 219 109 319 stone
+fill 219 110 319 219 111 319 dirt
+setblock 219 112 319 snow
+fill 220 20 319 220 110 319 stone
+fill 220 111 319 220 112 319 dirt
+setblock 220 113 319 snow
+fill 221 20 319 221 109 319 stone
+fill 221 110 319 221 111 319 dirt
+setblock 221 112 319 snow
+fill 222 20 319 222 107 319 stone
+fill 222 108 319 222 109 319 dirt
+setblock 222 110 319 snow
+fill 223 20 319 223 104 319 stone
+fill 223 105 319 223 106 319 dirt
+setblock 223 107 319 stone
+fill 224 20 319 224 101 319 stone
+fill 224 102 319 224 103 319 dirt
+setblock 224 104 319 stone
+fill 225 20 319 225 97 319 stone
+fill 225 98 319 225 99 319 dirt
+setblock 225 100 319 stone
+fill 226 20 319 226 95 319 stone
+fill 226 96 319 226 97 319 dirt
+setblock 226 98 319 stone
+fill 227 20 319 227 93 319 stone
+fill 227 94 319 227 95 319 dirt
+setblock 227 96 319 stone
+fill 228 20 319 228 92 319 stone
+fill 228 93 319 228 94 319 dirt
+setblock 228 95 319 stone
+fill 229 20 319 229 91 319 stone
+fill 229 92 319 229 93 319 dirt
+setblock 229 94 319 stone
+fill 230 20 319 230 91 319 stone
+fill 230 92 319 230 93 319 dirt
+setblock 230 94 319 stone
+fill 231 20 319 231 92 319 stone
+fill 231 93 319 231 94 319 dirt
+setblock 231 95 319 stone
+fill 232 20 319 232 92 319 stone
+fill 232 93 319 232 94 319 dirt
+setblock 232 95 319 stone
+fill 233 20 319 233 93 319 stone
+fill 233 94 319 233 95 319 dirt
+setblock 233 96 319 stone
+fill 234 20 319 234 93 319 stone
+fill 234 94 319 234 95 319 dirt
+setblock 234 96 319 stone
+fill 235 20 319 235 93 319 stone
+fill 235 94 319 235 95 319 dirt
+setblock 235 96 319 stone
+fill 236 20 319 236 92 319 stone
+fill 236 93 319 236 94 319 dirt
+setblock 236 95 319 stone
+fill 237 20 319 237 91 319 stone
+fill 237 92 319 237 93 319 dirt
+setblock 237 94 319 stone
+fill 238 20 319 238 91 319 stone
+fill 238 92 319 238 93 319 dirt
+setblock 238 94 319 stone
+fill 239 20 319 239 90 319 stone
+fill 239 91 319 239 92 319 dirt
+setblock 239 93 319 stone
+fill 192 20 318 192 82 318 stone
+fill 192 83 318 192 84 318 dirt
+setblock 192 85 318 grass_block
+fill 193 20 318 193 81 318 stone
+fill 193 82 318 193 83 318 dirt
+setblock 193 84 318 grass_block
+fill 194 20 318 194 80 318 stone
+fill 194 81 318 194 82 318 dirt
+setblock 194 83 318 grass_block
+fill 195 20 318 195 79 318 stone
+fill 195 80 318 195 81 318 dirt
+setblock 195 82 318 grass_block
+fill 196 20 318 196 79 318 stone
+fill 196 80 318 196 81 318 dirt
+setblock 196 82 318 grass_block
+fill 197 20 318 197 79 318 stone
+fill 197 80 318 197 81 318 dirt
+setblock 197 82 318 grass_block
+fill 198 20 318 198 79 318 stone
+fill 198 80 318 198 81 318 dirt
+setblock 198 82 318 grass_block
+fill 199 20 318 199 79 318 stone
+fill 199 80 318 199 81 318 dirt
+setblock 199 82 318 grass_block
+fill 200 20 318 200 79 318 stone
+fill 200 80 318 200 81 318 dirt
+setblock 200 82 318 grass_block
+fill 201 20 318 201 80 318 stone
+fill 201 81 318 201 82 318 dirt
+setblock 201 83 318 grass_block
+fill 202 20 318 202 80 318 stone
+fill 202 81 318 202 82 318 dirt
+setblock 202 83 318 grass_block
+fill 203 20 318 203 80 318 stone
+fill 203 81 318 203 82 318 dirt
+setblock 203 83 318 grass_block
+fill 204 20 318 204 81 318 stone
+fill 204 82 318 204 83 318 dirt
+setblock 204 84 318 grass_block
+fill 205 20 318 205 81 318 stone
+fill 205 82 318 205 83 318 dirt
+setblock 205 84 318 grass_block
+fill 206 20 318 206 82 318 stone
+fill 206 83 318 206 84 318 dirt
+setblock 206 85 318 grass_block
+fill 207 20 318 207 82 318 stone
+fill 207 83 318 207 84 318 dirt
+setblock 207 85 318 grass_block
+fill 208 20 318 208 84 318 stone
+fill 208 85 318 208 86 318 dirt
+setblock 208 87 318 grass_block
+fill 209 20 318 209 85 318 stone
+fill 209 86 318 209 87 318 dirt
+setblock 209 88 318 grass_block
+fill 210 20 318 210 88 318 stone
+fill 210 89 318 210 90 318 dirt
+setblock 210 91 318 grass_block
+fill 211 20 318 211 90 318 stone
+fill 211 91 318 211 92 318 dirt
+setblock 211 93 318 stone
+fill 212 20 318 212 92 318 stone
+fill 212 93 318 212 94 318 dirt
+setblock 212 95 318 stone
+fill 213 20 318 213 95 318 stone
+fill 213 96 318 213 97 318 dirt
+setblock 213 98 318 stone
+fill 214 20 318 214 97 318 stone
+fill 214 98 318 214 99 318 dirt
+setblock 214 100 318 stone
+fill 215 20 318 215 100 318 stone
+fill 215 101 318 215 102 318 dirt
+setblock 215 103 318 stone
+fill 216 20 318 216 103 318 stone
+fill 216 104 318 216 105 318 dirt
+setblock 216 106 318 stone
+fill 217 20 318 217 105 318 stone
+fill 217 106 318 217 107 318 dirt
+setblock 217 108 318 snow
+fill 218 20 318 218 107 318 stone
+fill 218 108 318 218 109 318 dirt
+setblock 218 110 318 snow
+fill 219 20 318 219 108 318 stone
+fill 219 109 318 219 110 318 dirt
+setblock 219 111 318 snow
+fill 220 20 318 220 108 318 stone
+fill 220 109 318 220 110 318 dirt
+setblock 220 111 318 snow
+fill 221 20 318 221 106 318 stone
+fill 221 107 318 221 108 318 dirt
+setblock 221 109 318 snow
+fill 222 20 318 222 104 318 stone
+fill 222 105 318 222 106 318 dirt
+setblock 222 107 318 stone
+fill 223 20 318 223 101 318 stone
+fill 223 102 318 223 103 318 dirt
+setblock 223 104 318 stone
+fill 224 20 318 224 97 318 stone
+fill 224 98 318 224 99 318 dirt
+setblock 224 100 318 stone
+fill 225 20 318 225 94 318 stone
+fill 225 95 318 225 96 318 dirt
+setblock 225 97 318 stone
+fill 226 20 318 226 91 318 stone
+fill 226 92 318 226 93 318 dirt
+setblock 226 94 318 stone
+fill 227 20 318 227 89 318 stone
+fill 227 90 318 227 91 318 dirt
+setblock 227 92 318 stone
+fill 228 20 318 228 88 318 stone
+fill 228 89 318 228 90 318 dirt
+setblock 228 91 318 grass_block
+fill 229 20 318 229 88 318 stone
+fill 229 89 318 229 90 318 dirt
+setblock 229 91 318 grass_block
+fill 230 20 318 230 88 318 stone
+fill 230 89 318 230 90 318 dirt
+setblock 230 91 318 grass_block
+fill 231 20 318 231 88 318 stone
+fill 231 89 318 231 90 318 dirt
+setblock 231 91 318 grass_block
+fill 232 20 318 232 88 318 stone
+fill 232 89 318 232 90 318 dirt
+setblock 232 91 318 grass_block
+fill 233 20 318 233 88 318 stone
+fill 233 89 318 233 90 318 dirt
+setblock 233 91 318 grass_block
+fill 234 20 318 234 88 318 stone
+fill 234 89 318 234 90 318 dirt
+setblock 234 91 318 grass_block
+fill 235 20 318 235 88 318 stone
+fill 235 89 318 235 90 318 dirt
+setblock 235 91 318 grass_block
+fill 236 20 318 236 88 318 stone
+fill 236 89 318 236 90 318 dirt
+setblock 236 91 318 grass_block
+fill 237 20 318 237 87 318 stone
+fill 237 88 318 237 89 318 dirt
+setblock 237 90 318 grass_block
+fill 238 20 318 238 87 318 stone
+fill 238 88 318 238 89 318 dirt
+setblock 238 90 318 grass_block
+fill 239 20 318 239 86 318 stone
+fill 239 87 318 239 88 318 dirt
+setblock 239 89 318 grass_block
+fill 192 20 317 192 80 317 stone
+fill 192 81 317 192 82 317 dirt
+setblock 192 83 317 grass_block
+fill 193 20 317 193 79 317 stone
+fill 193 80 317 193 81 317 dirt
+setblock 193 82 317 grass_block
+fill 194 20 317 194 79 317 stone
+fill 194 80 317 194 81 317 dirt
+setblock 194 82 317 grass_block
+fill 195 20 317 195 78 317 stone
+fill 195 79 317 195 80 317 dirt
+setblock 195 81 317 grass_block
+fill 196 20 317 196 78 317 stone
+fill 196 79 317 196 80 317 dirt
+setblock 196 81 317 grass_block
+fill 197 20 317 197 78 317 stone
+fill 197 79 317 197 80 317 dirt
+setblock 197 81 317 grass_block
+fill 198 20 317 198 78 317 stone
+fill 198 79 317 198 80 317 dirt
+setblock 198 81 317 grass_block
+fill 199 20 317 199 78 317 stone
+fill 199 79 317 199 80 317 dirt
+setblock 199 81 317 grass_block
+fill 200 20 317 200 78 317 stone
+fill 200 79 317 200 80 317 dirt
+setblock 200 81 317 grass_block
+fill 201 20 317 201 79 317 stone
+fill 201 80 317 201 81 317 dirt
+setblock 201 82 317 grass_block
+fill 202 20 317 202 79 317 stone
+fill 202 80 317 202 81 317 dirt
+setblock 202 82 317 grass_block
+fill 203 20 317 203 79 317 stone
+fill 203 80 317 203 81 317 dirt
+setblock 203 82 317 grass_block
+fill 204 20 317 204 80 317 stone
+fill 204 81 317 204 82 317 dirt
+setblock 204 83 317 grass_block
+fill 205 20 317 205 80 317 stone
+fill 205 81 317 205 82 317 dirt
+setblock 205 83 317 grass_block
+fill 206 20 317 206 81 317 stone
+fill 206 82 317 206 83 317 dirt
+setblock 206 84 317 grass_block
+fill 207 20 317 207 82 317 stone
+fill 207 83 317 207 84 317 dirt
+setblock 207 85 317 grass_block
+fill 208 20 317 208 84 317 stone
+fill 208 85 317 208 86 317 dirt
+setblock 208 87 317 grass_block
+fill 209 20 317 209 85 317 stone
+fill 209 86 317 209 87 317 dirt
+setblock 209 88 317 grass_block
+fill 210 20 317 210 88 317 stone
+fill 210 89 317 210 90 317 dirt
+setblock 210 91 317 grass_block
+fill 211 20 317 211 90 317 stone
+fill 211 91 317 211 92 317 dirt
+setblock 211 93 317 stone
+fill 212 20 317 212 92 317 stone
+fill 212 93 317 212 94 317 dirt
+setblock 212 95 317 stone
+fill 213 20 317 213 94 317 stone
+fill 213 95 317 213 96 317 dirt
+setblock 213 97 317 stone
+fill 214 20 317 214 97 317 stone
+fill 214 98 317 214 99 317 dirt
+setblock 214 100 317 stone
+fill 215 20 317 215 100 317 stone
+fill 215 101 317 215 102 317 dirt
+setblock 215 103 317 stone
+fill 216 20 317 216 102 317 stone
+fill 216 103 317 216 104 317 dirt
+setblock 216 105 317 stone
+fill 217 20 317 217 105 317 stone
+fill 217 106 317 217 107 317 dirt
+setblock 217 108 317 snow
+fill 218 20 317 218 106 317 stone
+fill 218 107 317 218 108 317 dirt
+setblock 218 109 317 snow
+fill 219 20 317 219 107 317 stone
+fill 219 108 317 219 109 317 dirt
+setblock 219 110 317 snow
+fill 220 20 317 220 106 317 stone
+fill 220 107 317 220 108 317 dirt
+setblock 220 109 317 snow
+fill 221 20 317 221 104 317 stone
+fill 221 105 317 221 106 317 dirt
+setblock 221 107 317 stone
+fill 222 20 317 222 101 317 stone
+fill 222 102 317 222 103 317 dirt
+setblock 222 104 317 stone
+fill 223 20 317 223 97 317 stone
+fill 223 98 317 223 99 317 dirt
+setblock 223 100 317 stone
+fill 224 20 317 224 94 317 stone
+fill 224 95 317 224 96 317 dirt
+setblock 224 97 317 stone
+fill 225 20 317 225 91 317 stone
+fill 225 92 317 225 93 317 dirt
+setblock 225 94 317 stone
+fill 226 20 317 226 88 317 stone
+fill 226 89 317 226 90 317 dirt
+setblock 226 91 317 grass_block
+fill 227 20 317 227 86 317 stone
+fill 227 87 317 227 88 317 dirt
+setblock 227 89 317 grass_block
+fill 228 20 317 228 85 317 stone
+fill 228 86 317 228 87 317 dirt
+setblock 228 88 317 grass_block
+fill 229 20 317 229 84 317 stone
+fill 229 85 317 229 86 317 dirt
+setblock 229 87 317 grass_block
+fill 230 20 317 230 84 317 stone
+fill 230 85 317 230 86 317 dirt
+setblock 230 87 317 grass_block
+fill 231 20 317 231 84 317 stone
+fill 231 85 317 231 86 317 dirt
+setblock 231 87 317 grass_block
+fill 232 20 317 232 84 317 stone
+fill 232 85 317 232 86 317 dirt
+setblock 232 87 317 grass_block
+fill 233 20 317 233 84 317 stone
+fill 233 85 317 233 86 317 dirt
+setblock 233 87 317 grass_block
+fill 234 20 317 234 84 317 stone
+fill 234 85 317 234 86 317 dirt
+setblock 234 87 317 grass_block
+fill 235 20 317 235 83 317 stone
+fill 235 84 317 235 85 317 dirt
+setblock 235 86 317 grass_block
+fill 236 20 317 236 82 317 stone
+fill 236 83 317 236 84 317 dirt
+setblock 236 85 317 grass_block
+fill 237 20 317 237 82 317 stone
+fill 237 83 317 237 84 317 dirt
+setblock 237 85 317 grass_block
+fill 238 20 317 238 82 317 stone
+fill 238 83 317 238 84 317 dirt
+setblock 238 85 317 grass_block
+fill 239 20 317 239 82 317 stone
+fill 239 83 317 239 84 317 dirt
+setblock 239 85 317 grass_block
+fill 192 20 316 192 79 316 stone
+fill 192 80 316 192 81 316 dirt
+setblock 192 82 316 grass_block
+fill 193 20 316 193 78 316 stone
+fill 193 79 316 193 80 316 dirt
+setblock 193 81 316 grass_block
+fill 194 20 316 194 77 316 stone
+fill 194 78 316 194 79 316 dirt
+setblock 194 80 316 grass_block
+fill 195 20 316 195 77 316 stone
+fill 195 78 316 195 79 316 dirt
+setblock 195 80 316 grass_block
+fill 196 20 316 196 76 316 stone
+fill 196 77 316 196 78 316 dirt
+setblock 196 79 316 grass_block
+fill 197 20 316 197 77 316 stone
+fill 197 78 316 197 79 316 dirt
+setblock 197 80 316 grass_block
+fill 198 20 316 198 77 316 stone
+fill 198 78 316 198 79 316 dirt
+setblock 198 80 316 grass_block
+fill 199 20 316 199 77 316 stone
+fill 199 78 316 199 79 316 dirt
+setblock 199 80 316 grass_block
+fill 200 20 316 200 77 316 stone
+fill 200 78 316 200 79 316 dirt
+setblock 200 80 316 grass_block
+fill 201 20 316 201 78 316 stone
+fill 201 79 316 201 80 316 dirt
+setblock 201 81 316 grass_block
+fill 202 20 316 202 79 316 stone
+fill 202 80 316 202 81 316 dirt
+setblock 202 82 316 grass_block
+fill 203 20 316 203 79 316 stone
+fill 203 80 316 203 81 316 dirt
+setblock 203 82 316 grass_block
+fill 204 20 316 204 80 316 stone
+fill 204 81 316 204 82 316 dirt
+setblock 204 83 316 grass_block
+fill 205 20 316 205 81 316 stone
+fill 205 82 316 205 83 316 dirt
+setblock 205 84 316 grass_block
+fill 206 20 316 206 82 316 stone
+fill 206 83 316 206 84 316 dirt
+setblock 206 85 316 grass_block
+fill 207 20 316 207 82 316 stone
+fill 207 83 316 207 84 316 dirt
+setblock 207 85 316 grass_block
+fill 208 20 316 208 84 316 stone
+fill 208 85 316 208 86 316 dirt
+setblock 208 87 316 grass_block
+fill 209 20 316 209 86 316 stone
+fill 209 87 316 209 88 316 dirt
+setblock 209 89 316 grass_block
+fill 210 20 316 210 88 316 stone
+fill 210 89 316 210 90 316 dirt
+setblock 210 91 316 grass_block
+fill 211 20 316 211 90 316 stone
+fill 211 91 316 211 92 316 dirt
+setblock 211 93 316 stone
+fill 212 20 316 212 92 316 stone
+fill 212 93 316 212 94 316 dirt
+setblock 212 95 316 stone
+fill 213 20 316 213 95 316 stone
+fill 213 96 316 213 97 316 dirt
+setblock 213 98 316 stone
+fill 214 20 316 214 97 316 stone
+fill 214 98 316 214 99 316 dirt
+setblock 214 100 316 stone
+fill 215 20 316 215 100 316 stone
+fill 215 101 316 215 102 316 dirt
+setblock 215 103 316 stone
+fill 216 20 316 216 102 316 stone
+fill 216 103 316 216 104 316 dirt
+setblock 216 105 316 stone
+fill 217 20 316 217 104 316 stone
+fill 217 105 316 217 106 316 dirt
+setblock 217 107 316 stone
+fill 218 20 316 218 105 316 stone
+fill 218 106 316 218 107 316 dirt
+setblock 218 108 316 snow
+fill 219 20 316 219 105 316 stone
+fill 219 106 316 219 107 316 dirt
+setblock 219 108 316 snow
+fill 220 20 316 220 104 316 stone
+fill 220 105 316 220 106 316 dirt
+setblock 220 107 316 stone
+fill 221 20 316 221 102 316 stone
+fill 221 103 316 221 104 316 dirt
+setblock 221 105 316 stone
+fill 222 20 316 222 98 316 stone
+fill 222 99 316 222 100 316 dirt
+setblock 222 101 316 stone
+fill 223 20 316 223 95 316 stone
+fill 223 96 316 223 97 316 dirt
+setblock 223 98 316 stone
+fill 224 20 316 224 92 316 stone
+fill 224 93 316 224 94 316 dirt
+setblock 224 95 316 stone
+fill 225 20 316 225 89 316 stone
+fill 225 90 316 225 91 316 dirt
+setblock 225 92 316 stone
+fill 226 20 316 226 86 316 stone
+fill 226 87 316 226 88 316 dirt
+setblock 226 89 316 grass_block
+fill 227 20 316 227 84 316 stone
+fill 227 85 316 227 86 316 dirt
+setblock 227 87 316 grass_block
+fill 228 20 316 228 83 316 stone
+fill 228 84 316 228 85 316 dirt
+setblock 228 86 316 grass_block
+fill 229 20 316 229 82 316 stone
+fill 229 83 316 229 84 316 dirt
+setblock 229 85 316 grass_block
+fill 230 20 316 230 81 316 stone
+fill 230 82 316 230 83 316 dirt
+setblock 230 84 316 grass_block
+fill 231 20 316 231 81 316 stone
+fill 231 82 316 231 83 316 dirt
+setblock 231 84 316 grass_block
+fill 232 20 316 232 81 316 stone
+fill 232 82 316 232 83 316 dirt
+setblock 232 84 316 grass_block
+fill 233 20 316 233 80 316 stone
+fill 233 81 316 233 82 316 dirt
+setblock 233 83 316 grass_block
+fill 234 20 316 234 80 316 stone
+fill 234 81 316 234 82 316 dirt
+setblock 234 83 316 grass_block
+fill 235 20 316 235 79 316 stone
+fill 235 80 316 235 81 316 dirt
+setblock 235 82 316 grass_block
+fill 236 20 316 236 79 316 stone
+fill 236 80 316 236 81 316 dirt
+setblock 236 82 316 grass_block
+fill 237 20 316 237 79 316 stone
+fill 237 80 316 237 81 316 dirt
+setblock 237 82 316 grass_block
+fill 238 20 316 238 79 316 stone
+fill 238 80 316 238 81 316 dirt
+setblock 238 82 316 grass_block
+fill 239 20 316 239 79 316 stone
+fill 239 80 316 239 81 316 dirt
+setblock 239 82 316 grass_block
+fill 192 20 315 192 77 315 stone
+fill 192 78 315 192 79 315 dirt
+setblock 192 80 315 grass_block
+fill 193 20 315 193 76 315 stone
+fill 193 77 315 193 78 315 dirt
+setblock 193 79 315 grass_block
+fill 194 20 315 194 76 315 stone
+fill 194 77 315 194 78 315 dirt
+setblock 194 79 315 grass_block
+fill 195 20 315 195 75 315 stone
+fill 195 76 315 195 77 315 dirt
+setblock 195 78 315 grass_block
+fill 196 20 315 196 75 315 stone
+fill 196 76 315 196 77 315 dirt
+setblock 196 78 315 grass_block
+fill 197 20 315 197 75 315 stone
+fill 197 76 315 197 77 315 dirt
+setblock 197 78 315 grass_block
+fill 198 20 315 198 76 315 stone
+fill 198 77 315 198 78 315 dirt
+setblock 198 79 315 grass_block
+fill 199 20 315 199 76 315 stone
+fill 199 77 315 199 78 315 dirt
+setblock 199 79 315 grass_block
+fill 200 20 315 200 77 315 stone
+fill 200 78 315 200 79 315 dirt
+setblock 200 80 315 grass_block
+fill 201 20 315 201 77 315 stone
+fill 201 78 315 201 79 315 dirt
+setblock 201 80 315 grass_block
+fill 202 20 315 202 78 315 stone
+fill 202 79 315 202 80 315 dirt
+setblock 202 81 315 grass_block
+fill 203 20 315 203 79 315 stone
+fill 203 80 315 203 81 315 dirt
+setblock 203 82 315 grass_block
+fill 204 20 315 204 80 315 stone
+fill 204 81 315 204 82 315 dirt
+setblock 204 83 315 grass_block
+fill 205 20 315 205 81 315 stone
+fill 205 82 315 205 83 315 dirt
+setblock 205 84 315 grass_block
+fill 206 20 315 206 82 315 stone
+fill 206 83 315 206 84 315 dirt
+setblock 206 85 315 grass_block
+fill 207 20 315 207 84 315 stone
+fill 207 85 315 207 86 315 dirt
+setblock 207 87 315 grass_block
+fill 208 20 315 208 85 315 stone
+fill 208 86 315 208 87 315 dirt
+setblock 208 88 315 grass_block
+fill 209 20 315 209 87 315 stone
+fill 209 88 315 209 89 315 dirt
+setblock 209 90 315 grass_block
+fill 210 20 315 210 89 315 stone
+fill 210 90 315 210 91 315 dirt
+setblock 210 92 315 stone
+fill 211 20 315 211 91 315 stone
+fill 211 92 315 211 93 315 dirt
+setblock 211 94 315 stone
+fill 212 20 315 212 93 315 stone
+fill 212 94 315 212 95 315 dirt
+setblock 212 96 315 stone
+fill 213 20 315 213 96 315 stone
+fill 213 97 315 213 98 315 dirt
+setblock 213 99 315 stone
+fill 214 20 315 214 98 315 stone
+fill 214 99 315 214 100 315 dirt
+setblock 214 101 315 stone
+fill 215 20 315 215 101 315 stone
+fill 215 102 315 215 103 315 dirt
+setblock 215 104 315 stone
+fill 216 20 315 216 103 315 stone
+fill 216 104 315 216 105 315 dirt
+setblock 216 106 315 stone
+fill 217 20 315 217 104 315 stone
+fill 217 105 315 217 106 315 dirt
+setblock 217 107 315 stone
+fill 218 20 315 218 105 315 stone
+fill 218 106 315 218 107 315 dirt
+setblock 218 108 315 snow
+fill 219 20 315 219 104 315 stone
+fill 219 105 315 219 106 315 dirt
+setblock 219 107 315 stone
+fill 220 20 315 220 103 315 stone
+fill 220 104 315 220 105 315 dirt
+setblock 220 106 315 stone
+fill 221 20 315 221 101 315 stone
+fill 221 102 315 221 103 315 dirt
+setblock 221 104 315 stone
+fill 222 20 315 222 97 315 stone
+fill 222 98 315 222 99 315 dirt
+setblock 222 100 315 stone
+fill 223 20 315 223 93 315 stone
+fill 223 94 315 223 95 315 dirt
+setblock 223 96 315 stone
+fill 224 20 315 224 91 315 stone
+fill 224 92 315 224 93 315 dirt
+setblock 224 94 315 stone
+fill 225 20 315 225 88 315 stone
+fill 225 89 315 225 90 315 dirt
+setblock 225 91 315 grass_block
+fill 226 20 315 226 85 315 stone
+fill 226 86 315 226 87 315 dirt
+setblock 226 88 315 grass_block
+fill 227 20 315 227 84 315 stone
+fill 227 85 315 227 86 315 dirt
+setblock 227 87 315 grass_block
+fill 228 20 315 228 82 315 stone
+fill 228 83 315 228 84 315 dirt
+setblock 228 85 315 grass_block
+fill 229 20 315 229 81 315 stone
+fill 229 82 315 229 83 315 dirt
+setblock 229 84 315 grass_block
+fill 230 20 315 230 80 315 stone
+fill 230 81 315 230 82 315 dirt
+setblock 230 83 315 grass_block
+fill 231 20 315 231 79 315 stone
+fill 231 80 315 231 81 315 dirt
+setblock 231 82 315 grass_block
+fill 232 20 315 232 79 315 stone
+fill 232 80 315 232 81 315 dirt
+setblock 232 82 315 grass_block
+fill 233 20 315 233 78 315 stone
+fill 233 79 315 233 80 315 dirt
+setblock 233 81 315 grass_block
+fill 234 20 315 234 77 315 stone
+fill 234 78 315 234 79 315 dirt
+setblock 234 80 315 grass_block
+fill 235 20 315 235 76 315 stone
+fill 235 77 315 235 78 315 dirt
+setblock 235 79 315 grass_block
+fill 236 20 315 236 76 315 stone
+fill 236 77 315 236 78 315 dirt
+setblock 236 79 315 grass_block
+fill 237 20 315 237 75 315 stone
+fill 237 76 315 237 77 315 dirt
+setblock 237 78 315 grass_block
+fill 238 20 315 238 75 315 stone
+fill 238 76 315 238 77 315 dirt
+setblock 238 78 315 grass_block
+fill 239 20 315 239 76 315 stone
+fill 239 77 315 239 78 315 dirt
+setblock 239 79 315 grass_block
+fill 192 20 314 192 75 314 stone
+fill 192 76 314 192 77 314 dirt
+setblock 192 78 314 grass_block
+fill 193 20 314 193 75 314 stone
+fill 193 76 314 193 77 314 dirt
+setblock 193 78 314 grass_block
+fill 194 20 314 194 74 314 stone
+fill 194 75 314 194 76 314 dirt
+setblock 194 77 314 grass_block
+fill 195 20 314 195 74 314 stone
+fill 195 75 314 195 76 314 dirt
+setblock 195 77 314 grass_block
+fill 196 20 314 196 74 314 stone
+fill 196 75 314 196 76 314 dirt
+setblock 196 77 314 grass_block
+fill 197 20 314 197 75 314 stone
+fill 197 76 314 197 77 314 dirt
+setblock 197 78 314 grass_block
+fill 198 20 314 198 75 314 stone
+fill 198 76 314 198 77 314 dirt
+setblock 198 78 314 grass_block
+fill 199 20 314 199 76 314 stone
+fill 199 77 314 199 78 314 dirt
+setblock 199 79 314 grass_block
+fill 200 20 314 200 76 314 stone
+fill 200 77 314 200 78 314 dirt
+setblock 200 79 314 grass_block
+fill 201 20 314 201 77 314 stone
+fill 201 78 314 201 79 314 dirt
+setblock 201 80 314 grass_block
+fill 202 20 314 202 79 314 stone
+fill 202 80 314 202 81 314 dirt
+setblock 202 82 314 grass_block
+fill 203 20 314 203 80 314 stone
+fill 203 81 314 203 82 314 dirt
+setblock 203 83 314 grass_block
+fill 204 20 314 204 81 314 stone
+fill 204 82 314 204 83 314 dirt
+setblock 204 84 314 grass_block
+fill 205 20 314 205 82 314 stone
+fill 205 83 314 205 84 314 dirt
+setblock 205 85 314 grass_block
+fill 206 20 314 206 84 314 stone
+fill 206 85 314 206 86 314 dirt
+setblock 206 87 314 grass_block
+fill 207 20 314 207 85 314 stone
+fill 207 86 314 207 87 314 dirt
+setblock 207 88 314 grass_block
+fill 208 20 314 208 87 314 stone
+fill 208 88 314 208 89 314 dirt
+setblock 208 90 314 grass_block
+fill 209 20 314 209 89 314 stone
+fill 209 90 314 209 91 314 dirt
+setblock 209 92 314 stone
+fill 210 20 314 210 90 314 stone
+fill 210 91 314 210 92 314 dirt
+setblock 210 93 314 stone
+fill 211 20 314 211 92 314 stone
+fill 211 93 314 211 94 314 dirt
+setblock 211 95 314 stone
+fill 212 20 314 212 94 314 stone
+fill 212 95 314 212 96 314 dirt
+setblock 212 97 314 stone
+fill 213 20 314 213 97 314 stone
+fill 213 98 314 213 99 314 dirt
+setblock 213 100 314 stone
+fill 214 20 314 214 99 314 stone
+fill 214 100 314 214 101 314 dirt
+setblock 214 102 314 stone
+fill 215 20 314 215 101 314 stone
+fill 215 102 314 215 103 314 dirt
+setblock 215 104 314 stone
+fill 216 20 314 216 104 314 stone
+fill 216 105 314 216 106 314 dirt
+setblock 216 107 314 stone
+fill 217 20 314 217 105 314 stone
+fill 217 106 314 217 107 314 dirt
+setblock 217 108 314 snow
+fill 218 20 314 218 105 314 stone
+fill 218 106 314 218 107 314 dirt
+setblock 218 108 314 snow
+fill 219 20 314 219 104 314 stone
+fill 219 105 314 219 106 314 dirt
+setblock 219 107 314 stone
+fill 220 20 314 220 102 314 stone
+fill 220 103 314 220 104 314 dirt
+setblock 220 105 314 stone
+fill 221 20 314 221 100 314 stone
+fill 221 101 314 221 102 314 dirt
+setblock 221 103 314 stone
+fill 222 20 314 222 97 314 stone
+fill 222 98 314 222 99 314 dirt
+setblock 222 100 314 stone
+fill 223 20 314 223 93 314 stone
+fill 223 94 314 223 95 314 dirt
+setblock 223 96 314 stone
+fill 224 20 314 224 91 314 stone
+fill 224 92 314 224 93 314 dirt
+setblock 224 94 314 stone
+fill 225 20 314 225 88 314 stone
+fill 225 89 314 225 90 314 dirt
+setblock 225 91 314 grass_block
+fill 226 20 314 226 85 314 stone
+fill 226 86 314 226 87 314 dirt
+setblock 226 88 314 grass_block
+fill 227 20 314 227 84 314 stone
+fill 227 85 314 227 86 314 dirt
+setblock 227 87 314 grass_block
+fill 228 20 314 228 82 314 stone
+fill 228 83 314 228 84 314 dirt
+setblock 228 85 314 grass_block
+fill 229 20 314 229 80 314 stone
+fill 229 81 314 229 82 314 dirt
+setblock 229 83 314 grass_block
+fill 230 20 314 230 79 314 stone
+fill 230 80 314 230 81 314 dirt
+setblock 230 82 314 grass_block
+fill 231 20 314 231 78 314 stone
+fill 231 79 314 231 80 314 dirt
+setblock 231 81 314 grass_block
+fill 232 20 314 232 77 314 stone
+fill 232 78 314 232 79 314 dirt
+setblock 232 80 314 grass_block
+fill 233 20 314 233 76 314 stone
+fill 233 77 314 233 78 314 dirt
+setblock 233 79 314 grass_block
+fill 234 20 314 234 75 314 stone
+fill 234 76 314 234 77 314 dirt
+setblock 234 78 314 grass_block
+fill 235 20 314 235 74 314 stone
+fill 235 75 314 235 76 314 dirt
+setblock 235 77 314 grass_block
+fill 236 20 314 236 73 314 stone
+fill 236 74 314 236 75 314 dirt
+setblock 236 76 314 grass_block
+fill 237 20 314 237 73 314 stone
+fill 237 74 314 237 75 314 dirt
+setblock 237 76 314 grass_block
+fill 238 20 314 238 73 314 stone
+fill 238 74 314 238 75 314 dirt
+setblock 238 76 314 grass_block
+fill 239 20 314 239 73 314 stone
+fill 239 74 314 239 75 314 dirt
+setblock 239 76 314 grass_block
+fill 192 20 313 192 74 313 stone
+fill 192 75 313 192 76 313 dirt
+setblock 192 77 313 grass_block
+fill 193 20 313 193 74 313 stone
+fill 193 75 313 193 76 313 dirt
+setblock 193 77 313 grass_block
+fill 194 20 313 194 74 313 stone
+fill 194 75 313 194 76 313 dirt
+setblock 194 77 313 grass_block
+fill 195 20 313 195 74 313 stone
+fill 195 75 313 195 76 313 dirt
+setblock 195 77 313 grass_block
+fill 196 20 313 196 74 313 stone
+fill 196 75 313 196 76 313 dirt
+setblock 196 77 313 grass_block
+fill 197 20 313 197 74 313 stone
+fill 197 75 313 197 76 313 dirt
+setblock 197 77 313 grass_block
+fill 198 20 313 198 75 313 stone
+fill 198 76 313 198 77 313 dirt
+setblock 198 78 313 grass_block
+fill 199 20 313 199 75 313 stone
+fill 199 76 313 199 77 313 dirt
+setblock 199 78 313 grass_block
+fill 200 20 313 200 76 313 stone
+fill 200 77 313 200 78 313 dirt
+setblock 200 79 313 grass_block
+fill 201 20 313 201 77 313 stone
+fill 201 78 313 201 79 313 dirt
+setblock 201 80 313 grass_block
+fill 202 20 313 202 79 313 stone
+fill 202 80 313 202 81 313 dirt
+setblock 202 82 313 grass_block
+fill 203 20 313 203 80 313 stone
+fill 203 81 313 203 82 313 dirt
+setblock 203 83 313 grass_block
+fill 204 20 313 204 82 313 stone
+fill 204 83 313 204 84 313 dirt
+setblock 204 85 313 grass_block
+fill 205 20 313 205 84 313 stone
+fill 205 85 313 205 86 313 dirt
+setblock 205 87 313 grass_block
+fill 206 20 313 206 85 313 stone
+fill 206 86 313 206 87 313 dirt
+setblock 206 88 313 grass_block
+fill 207 20 313 207 87 313 stone
+fill 207 88 313 207 89 313 dirt
+setblock 207 90 313 grass_block
+fill 208 20 313 208 89 313 stone
+fill 208 90 313 208 91 313 dirt
+setblock 208 92 313 stone
+fill 209 20 313 209 90 313 stone
+fill 209 91 313 209 92 313 dirt
+setblock 209 93 313 stone
+fill 210 20 313 210 92 313 stone
+fill 210 93 313 210 94 313 dirt
+setblock 210 95 313 stone
+fill 211 20 313 211 93 313 stone
+fill 211 94 313 211 95 313 dirt
+setblock 211 96 313 stone
+fill 212 20 313 212 96 313 stone
+fill 212 97 313 212 98 313 dirt
+setblock 212 99 313 stone
+fill 213 20 313 213 98 313 stone
+fill 213 99 313 213 100 313 dirt
+setblock 213 101 313 stone
+fill 214 20 313 214 101 313 stone
+fill 214 102 313 214 103 313 dirt
+setblock 214 104 313 stone
+fill 215 20 313 215 103 313 stone
+fill 215 104 313 215 105 313 dirt
+setblock 215 106 313 stone
+fill 216 20 313 216 105 313 stone
+fill 216 106 313 216 107 313 dirt
+setblock 216 108 313 snow
+fill 217 20 313 217 106 313 stone
+fill 217 107 313 217 108 313 dirt
+setblock 217 109 313 snow
+fill 218 20 313 218 106 313 stone
+fill 218 107 313 218 108 313 dirt
+setblock 218 109 313 snow
+fill 219 20 313 219 105 313 stone
+fill 219 106 313 219 107 313 dirt
+setblock 219 108 313 snow
+fill 220 20 313 220 103 313 stone
+fill 220 104 313 220 105 313 dirt
+setblock 220 106 313 stone
+fill 221 20 313 221 101 313 stone
+fill 221 102 313 221 103 313 dirt
+setblock 221 104 313 stone
+fill 222 20 313 222 97 313 stone
+fill 222 98 313 222 99 313 dirt
+setblock 222 100 313 stone
+fill 223 20 313 223 94 313 stone
+fill 223 95 313 223 96 313 dirt
+setblock 223 97 313 stone
+fill 224 20 313 224 91 313 stone
+fill 224 92 313 224 93 313 dirt
+setblock 224 94 313 stone
+fill 225 20 313 225 89 313 stone
+fill 225 90 313 225 91 313 dirt
+setblock 225 92 313 stone
+fill 226 20 313 226 87 313 stone
+fill 226 88 313 226 89 313 dirt
+setblock 226 90 313 grass_block
+fill 227 20 313 227 85 313 stone
+fill 227 86 313 227 87 313 dirt
+setblock 227 88 313 grass_block
+fill 228 20 313 228 83 313 stone
+fill 228 84 313 228 85 313 dirt
+setblock 228 86 313 grass_block
+fill 229 20 313 229 81 313 stone
+fill 229 82 313 229 83 313 dirt
+setblock 229 84 313 grass_block
+fill 230 20 313 230 80 313 stone
+fill 230 81 313 230 82 313 dirt
+setblock 230 83 313 grass_block
+fill 231 20 313 231 78 313 stone
+fill 231 79 313 231 80 313 dirt
+setblock 231 81 313 grass_block
+fill 232 20 313 232 77 313 stone
+fill 232 78 313 232 79 313 dirt
+setblock 232 80 313 grass_block
+fill 233 20 313 233 76 313 stone
+fill 233 77 313 233 78 313 dirt
+setblock 233 79 313 grass_block
+fill 234 20 313 234 75 313 stone
+fill 234 76 313 234 77 313 dirt
+setblock 234 78 313 grass_block
+fill 235 20 313 235 73 313 stone
+fill 235 74 313 235 75 313 dirt
+setblock 235 76 313 grass_block
+fill 236 20 313 236 72 313 stone
+fill 236 73 313 236 74 313 dirt
+setblock 236 75 313 grass_block
+fill 237 20 313 237 72 313 stone
+fill 237 73 313 237 74 313 dirt
+setblock 237 75 313 grass_block
+fill 238 20 313 238 71 313 stone
+fill 238 72 313 238 73 313 dirt
+setblock 238 74 313 grass_block
+fill 239 20 313 239 71 313 stone
+fill 239 72 313 239 73 313 dirt
+setblock 239 74 313 grass_block
+schedule delay add taiwan/load_032 1

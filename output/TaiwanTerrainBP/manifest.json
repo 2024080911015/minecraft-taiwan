@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Taiwan Terrain Generator",
+    "description": "Run /function taiwan/generate in a flat Bedrock world.",
+    "uuid": "95e412ff-1849-4330-9a6e-de31e1f36c9f",
+    "version": [1, 0, 4],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "109d1e73-cee9-44a3-af6b-7ea45a99c399",
+      "version": [1, 0, 4]
+    }
+  ]
+}
